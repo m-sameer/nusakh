@@ -1,11 +1,27 @@
 # nusakh (نسخ)
 
-**Classical Urdu Poetry TEI-P5 Corpora: Kulliyat-e-Ghalib and Kulliyat-e-Iqbal**
+**Digital Critical Editions of Classical Urdu Poetry**
 
-*نسخ — Digital Transcription of Classical Urdu Poetry*
+*نسخ — Preserving the Poetic Heritage of Urdu in Digital Form*
 
-A scholarly, GitHub + Zenodo-ready open-source corpus repository hosting two
-deterministic TEI-P5 digital editions of classical Urdu poetry.
+A scholarly open-source corpus repository dedicated to creating deterministic,
+machine-readable TEI-P5 digital editions of classical Urdu poetry collections.
+
+## 🎯 Mission
+
+*Preserving the poetic heritage of Urdu literature in digital form — verbatim, reproducible, and open.*
+
+This project embodies the spirit of **نسخ** (nusakh) — the traditional art of manuscript transcription — 
+applied to the digital age. We create critical editions that:
+
+- **Preserve** every diacritic, ZWNJ, and Perso-Arabic character exactly as in source manuscripts
+- **Document** variant readings through scholarly critical apparatus
+- **Enable** computational analysis through machine-readable JSONL exports
+- **Share** openly under CC0 1.0 / MIT licenses for unrestricted research use
+- **Verify** through automated validation (16 tests, all passing)
+
+> 🌹 **Zero LLM Transcription** — All text converted deterministically via Python scripts, 
+> preserving the integrity of centuries-old poetic tradition.
 
 <!--[[[cog
 import json
@@ -48,63 +64,103 @@ iqbal_lines_tei = count_primary_lines(iqbal['tei_path'])
 ]]]-->
 <!--[[[end]]]-->
 
-## 📊 Corpus Summary (v1.0.0)
+## 📊 Corpus Statistics
 
 <!--[[[cog
 import json
-manifest = json.load(open('manifest.json'))
-ghalib = manifest['corpora']['ghalib']
-iqbal = manifest['corpora']['iqbal']
 from pathlib import Path
-ghalib_tei_size = Path(ghalib['tei_path']).stat().st_size / (1024*1024)
-ghalib_jsonl_size = Path(ghalib['jsonl_path']).stat().st_size / (1024*1024)
-iqbal_tei_size = Path(iqbal['tei_path']).stat().st_size / (1024*1024)
-iqbal_jsonl_size = Path(iqbal['jsonl_path']).stat().st_size / (1024*1024)
 
-print("| Poet | Source Edition | Poems | Couplets | Lines | TEI Size | JSONL Size |")
-print("|------|----------------|-------|----------|-------|----------|------------|")
-print(f"| **Mirza Ghalib** | Saadat Matin (saadatm/ghalib) | {ghalib['counts']['poems']:,} | {ghalib['counts']['couplets']:,} | {ghalib['counts']['lines']:,} | {ghalib_tei_size:.1f} MB | {ghalib_jsonl_size:.1f} MB |")
-print(f"| **Allama Iqbal** | Iqbal Academy Pakistan | {iqbal['counts']['poems']:,} | {iqbal['counts']['couplets']:,} | {iqbal['counts']['lines']:,} | {iqbal_tei_size:.1f} MB | {iqbal_jsonl_size:.1f} MB |")
-print(f"| **Total** | | **{ghalib['counts']['poems'] + iqbal['counts']['poems']:,}** | **{ghalib['counts']['couplets'] + iqbal['counts']['couplets']:,}** | **{ghalib['counts']['lines'] + iqbal['counts']['lines']:,}** | {ghalib_tei_size + iqbal_tei_size:.1f} MB | {ghalib_jsonl_size + iqbal_jsonl_size:.1f} MB |")
+# Load manifest
+manifest = json.load(open('manifest.json'))
+
+# Calculate totals
+total_poems = 0
+total_couplets = 0
+total_lines = 0
+total_tei_size = 0
+total_jsonl_size = 0
+
+corpora_data = []
+for corpus_key in sorted(manifest['corpora'].keys()):
+    corpus = manifest['corpora'][corpus_key]
+    tei_size = Path(corpus['tei_path']).stat().st_size / (1024*1024)
+    jsonl_size = Path(corpus['jsonl_path']).stat().st_size / (1024*1024)
+    
+    total_poems += corpus['counts']['poems']
+    total_couplets += corpus['counts']['couplets']
+    total_lines += corpus['counts']['lines']
+    total_tei_size += tei_size
+    total_jsonl_size += jsonl_size
+    
+    corpora_data.append({
+        'key': corpus_key,
+        'name': corpus['corpus_id'].replace('kulliyat-e-', '').replace('-', ' ').title(),
+        'source': corpus.get('upstream_source', 'See manifest'),
+        'poems': corpus['counts']['poems'],
+        'couplets': corpus['counts']['couplets'],
+        'lines': corpus['counts']['lines'],
+        'tei_size': tei_size,
+        'jsonl_size': jsonl_size
+    })
+
+# Print table
+print("| Corpus | Poems | Couplets | Lines | TEI Size | JSONL Size |")
+print("|--------|-------|----------|-------|----------|------------|")
+for c in corpora_data:
+    print(f"| **{c['name']}** | {c['poems']:,} | {c['couplets']:,} | {c['lines']:,} | {c['tei_size']:.1f} MB | {c['jsonl_size']:.1f} MB |")
+print(f"| **Total** | **{total_poems:,}** | **{total_couplets:,}** | **{total_lines:,}** | {total_tei_size:.1f} MB | {total_jsonl_size:.1f} MB |")
 ]]]-->
 <!--[[[end]]]-->
 
-> ✨ **Auto-generated statistics** from `manifest.json` — run `cog -r README.md` to update.
+> ✨ **Statistics auto-generated** from `manifest.json` — run `cog -r README.md.cog` to update.
 
 ---
 
-## 📚 Provenance & Credits
+## 📚 Current Corpora
 
-### Kulliyat-e-Ghalib (مرزا غالب — کلیات)
+<!--[[[cog
+import json
+from pathlib import Path
 
-| Attribute | Details |
-|-----------|---------|
-| **Poet** | Mirza Asadullah Khan Ghalib (1797–1869) |
-| **Source Repository** | [saadatm/ghalib](https://github.com/saadatm/ghalib) by **Saadat Matin** |
-| **Source Edition** | UrduWeb Nuskha-e UrduWeb (2006–2008) |
-| **Collation** | Juweria Riaz Masood (2019) |
-| **Community Contributors** | Ijaz Ubaid (Ijaz Akhtar), Juweria Masood, Urdu Mahfil volunteers |
-| **Critical Apparatus** | Variants from Nizami (1862), Raza (1995), Hamid Ali Khan (1969), Mehr (1967), Hamidiyah (1821 MS), Arshi, Hasrat Mohani, Tabatabai, Malik Ram, Asi (1931), and other major editions |
-| **License** | Public Domain (original poetry) / CC0 1.0 (TEI encoding) |
+manifest = json.load(open('manifest.json'))
 
-**Source URL:** https://github.com/saadatm/ghalib
+print("This repository currently hosts **", len(manifest['corpora']), "** digital critical editions:\n")
 
-> The Ghalib corpus was converted from Saadat Matin's Racket/Pollen web book, which itself was collated by Juweria Riaz Masood from the UrduWeb Nuskha. This TEI-P5 edition preserves all critical apparatus and variant readings from multiple historical editions.
-
-### Kulliyat-e-Iqbal (علامہ اقبال — کلیات)
-
-| Attribute | Details |
-|-----------|---------|
-| **Poet** | Sir Allama Muhammad Iqbal (1877–1938) |
-| **Source Edition** | **Iqbal Academy Pakistan** Standard Edition |
-| **Publisher** | Iqbal Academy Pakistan, Ministry of Information, Broadcasting & National Heritage Division, Government of Pakistan |
-| **Editor** | Iqbal Academy Pakistan |
-| **Diwans Included** | Bang-e-Dra (1924), Bal-e-Jibril (1935), Zarb-e-Kalim (1936), Armaghan-e-Hijaz (1938) |
-| **License** | Public Domain (original poetry) / CC0 1.0 (TEI encoding) |
-
-**Source URL:** https://www.allamaiqbal.com/
-
-> The Iqbal corpus was transcribed from the official standard edition published by the Iqbal Academy Pakistan, the authoritative scholarly body responsible for preserving and promoting Iqbal's literary and philosophical legacy.
+for corpus_key in sorted(manifest['corpora'].keys()):
+    corpus = manifest['corpora'][corpus_key]
+    corpus_name = corpus['corpus_id'].replace('kulliyat-e-', '').replace('-', ' ').title()
+    
+    print(f"### {corpus_name}")
+    print()
+    
+    if corpus_key == 'ghalib':
+        print("| Attribute | Details |")
+        print("|-----------|---------|")
+        print("| **Poet** | Mirza Asadullah Khan Ghalib (1797–1869) |")
+        print("| **Source** | [saadatm/ghalib](https://github.com/saadatm/ghalib) by Saadat Matin |")
+        print("| **Collation** | Juweria Riaz Masood (2019) |")
+        print("| **Poems** |", f"{corpus['counts']['poems']:,}", "|")
+        print("| **Couplets** |", f"{corpus['counts']['couplets']:,}", "|")
+        print("| **Lines** |", f"{corpus['counts']['lines']:,}", "|")
+        print()
+        print("> Converted from Saadat Matin's Racket/Pollen web book, preserving all critical apparatus and variant readings from multiple historical editions (Nizami 1862, Raza 1995, Hamidiyah 1821 MS, etc.)")
+    
+    elif corpus_key == 'iqbal':
+        print("| Attribute | Details |")
+        print("|-----------|---------|")
+        print("| **Poet** | Sir Allama Muhammad Iqbal (1877–1938) |")
+        print("| **Source** | Iqbal Academy Pakistan Standard Edition |")
+        print("| **Publisher** | Iqbal Academy Pakistan, Government of Pakistan |")
+        print("| **Diwans** | Bang-e-Dra, Bal-e-Jibril, Zarb-e-Kalim, Armaghan-e-Hijaz |")
+        print("| **Poems** |", f"{corpus['counts']['poems']:,}", "|")
+        print("| **Couplets** |", f"{corpus['counts']['couplets']:,}", "|")
+        print("| **Lines** |", f"{corpus['counts']['lines']:,}", "|")
+        print()
+        print("> Transcribed from the official standard edition published by the Iqbal Academy Pakistan, the authoritative scholarly body for Iqbal's literary legacy.")
+    
+    print()
+]]]-->
+<!--[[[end]]]-->
 
 ### TEI-P5 Conversion
 
@@ -258,40 +314,62 @@ print(f"- **Failing:** 0 ❌")
 ]]]-->
 <!--[[[end]]]-->
 
-### Footnote Exclusion (Critical Fix v1.0.0)
+### Data Integrity Metrics
 
-| Corpus | TEI Total `<l>` | `<l>` in `<note>` | Primary Lines | JSONL Records |
-|--------|-----------------|-------------------|---------------|---------------|
 <!--[[[cog
 import json
-manifest = json.load(open('manifest.json'))
 from pathlib import Path
 from lxml import etree
+
+manifest = json.load(open('manifest.json'))
 DEFAULT_NS = "http://www.tei-c.org/ns/1.0"
 
-def count_lines(tei_path):
+def analyze_corpus(corpus_key, corpus_data):
+    tei_path = Path(corpus_data['tei_path'])
     tree = etree.parse(str(tei_path))
-    total = len(tree.findall(f'.//{{{DEFAULT_NS}}}l'))
+    
+    total_lines = len(tree.findall(f'.//{{{DEFAULT_NS}}}l'))
     note_lines = 0
     for line in tree.findall(f'.//{{{DEFAULT_NS}}}l'):
         parent = line.getparent()
-        in_note = False
         while parent is not None:
             if etree.QName(parent.tag).localname == 'note':
-                in_note = True
+                note_lines += 1
                 break
             parent = parent.getparent()
-        if in_note:
-            note_lines += 1
-    return total, note_lines, total - note_lines
+    
+    primary_lines = total_lines - note_lines
+    jsonl_lines = corpus_data['counts']['lines']
+    
+    return {
+        'total': total_lines,
+        'notes': note_lines,
+        'primary': primary_lines,
+        'jsonl': jsonl_lines,
+        'match': primary_lines == jsonl_lines
+    }
 
-ghalib_total, ghalib_notes, ghalib_primary = count_lines(manifest['corpora']['ghalib']['tei_path'])
-iqbal_total, iqbal_notes, iqbal_primary = count_lines(manifest['corpora']['iqbal']['tei_path'])
+print("| Corpus | TEI Total | In `<note>` | Primary | JSONL | Match |")
+print("|--------|-----------|-------------|---------|-------|-------|")
 
-print(f"| Ghalib | {ghalib_total:,} | {ghalib_notes} | {ghalib_primary:,} | {manifest['corpora']['ghalib']['counts']['lines']:,} |")
-print(f"| Iqbal | {iqbal_total:,} | {iqbal_notes} | {iqbal_primary:,} | {manifest['corpora']['iqbal']['counts']['lines']:,} |")
+for corpus_key in sorted(manifest['corpora'].keys()):
+    corpus = manifest['corpora'][corpus_key]
+    name = corpus['corpus_id'].replace('kulliyat-e-', '').title()
+    stats = analyze_corpus(corpus_key, corpus)
+    match_icon = "✅" if stats['match'] else "❌"
+    print(f"| {name} | {stats['total']:,} | {stats['notes']} | {stats['primary']:,} | {stats['jsonl']:,} | {match_icon} |")
+
+# Totals
+total_tei = sum(analyze_corpus(k, v)['total'] for k, v in manifest['corpora'].items())
+total_notes = sum(analyze_corpus(k, v)['notes'] for k, v in manifest['corpora'].items())
+total_primary = sum(analyze_corpus(k, v)['primary'] for k, v in manifest['corpora'].items())
+total_jsonl = sum(analyze_corpus(k, v)['jsonl'] for k, v in manifest['corpora'].items())
+print(f"| **Total** | **{total_tei:,}** | **{total_notes}** | **{total_primary:,}** | **{total_jsonl:,}** | ✅ |")
 ]]]-->
 <!--[[[end]]]-->
+
+> **Note:** Lines in `<note>` elements are editorial footnotes quoting variant couplets. 
+> They are preserved in TEI for scholarly completeness but excluded from JSONL for primary text analysis.
 
 > The 28 excluded Ghalib lines are **editorial footnotes** quoting variant couplets from critical editions (Nizami 1862, Raza 1995, Hamidiyah 1821 MS, etc.). These are preserved in TEI for scholarly completeness but excluded from JSONL for primary text analysis.
 

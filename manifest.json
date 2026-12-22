@@ -13,6 +13,7 @@
         "lines": 8745
       },
       "upstream_base_url": "https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+      "upstream_source": "Saadat Matin (saadatm/ghalib)",
       "jsonl_sha256": "60ebea4fa673853e434467e914a82252f84e482ca04a68456f85bbbc4cf66a31"
     },
     "iqbal": {
@@ -25,6 +26,7 @@
         "couplets": 4741,
         "lines": 9469
       },
+      "upstream_source": "Iqbal Academy Pakistan",
       "jsonl_sha256": "7850a04e07efecd8594def3a4e6955d7ca5d43002de9584d03a53cbdd691d5d6"
     }
   }
