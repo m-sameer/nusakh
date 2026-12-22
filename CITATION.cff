@@ -5,7 +5,7 @@
 
 cff-version: 1.2.0
 type: dataset
-title: "Classical Urdu Poetry TEI-P5 Corpora: Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
+title: "nusakh (نسخ): Classical Urdu Poetry TEI-P5 Corpora — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
 abstract: |
   This dataset contains two deterministic TEI-P5 digital editions of classical
   Urdu poetry: (1) Kulliyat-e-Ghalib, collated by Juweria Riaz Masood from the
