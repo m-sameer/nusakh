@@ -4,19 +4,7 @@
 repos:
   - repo: local
     hooks:
-      # Auto-generate README.md with dynamic statistics
-      - id: generate-readme
-        name: Generate README with dynamic stats
-        entry: python3 generate_readme.py
-        language: system
-        pass_filenames: false
-        always_run: true
-        files: \.(md|json|py|xml|jsonl)$
-        description: "Automatically generates README.md with dynamic statistics from manifest.json"
-
-  # Optional: Run validation before commit
-  - repo: local
-    hooks:
+      # Validate CITATION.cff before commit
       - id: validate-citation
         name: Validate CITATION.cff
         entry: cffconvert --validate

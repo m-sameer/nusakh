@@ -4,15 +4,13 @@
 
 *نسخ — Preserving the Poetic Heritage of Urdu in Digital Form*
 
-A scholarly open-source corpus repository dedicated to creating deterministic,
-machine-readable TEI-P5 digital editions of classical Urdu poetry collections.
+A scholarly open-source corpus repository dedicated to creating deterministic, machine-readable TEI-P5 digital editions of classical Urdu poetry collections.
 
 ## 🎯 Mission
 
 *Preserving the poetic heritage of Urdu literature in digital form — verbatim, reproducible, and open.*
 
-This project embodies the spirit of **نسخ** (nusakh) — the traditional art of manuscript transcription — 
-applied to the digital age. We create critical editions that:
+This project embodies the spirit of **نسخ** (nusakh) — the traditional art of manuscript transcription — applied to the digital age. We create critical editions that:
 
 - **Preserve** every diacritic, ZWNJ, and Perso-Arabic character exactly as in source manuscripts
 - **Document** variant readings through scholarly critical apparatus
@@ -20,8 +18,7 @@ applied to the digital age. We create critical editions that:
 - **Share** openly under CC0 1.0 / MIT licenses for unrestricted research use
 - **Verify** through automated validation (16 tests, all passing)
 
-> 🌹 **Zero LLM Transcription** — All text converted deterministically via Python scripts, 
-> preserving the integrity of centuries-old poetic tradition.
+> 🌹 **Zero LLM Transcription** — All text converted deterministically via Python scripts, preserving the integrity of centuries-old poetic tradition.
 
 ## 📊 Corpus Statistics
 
@@ -31,7 +28,7 @@ applied to the digital age. We create critical editions that:
 | **Iqbal** | 627 | 4,741 | 9,469 | 1.9 MB | 4.6 MB |
 | **Total** | **1,139** | **9,012** | **18,214** | 3.8 MB | 10.7 MB |
 
-> ✨ **Statistics auto-generated** from `manifest.json`
+> ✨ Statistics auto-generated from `manifest.json` — run `python3 scripts/export_jsonl.py --update-manifest` to update.
 
 ---
 
@@ -68,7 +65,7 @@ This repository currently hosts **2** digital critical editions:
 
 ---
 
-## 🔍 Data Integrity Metrics
+## 🔍 Data Integrity
 
 | Corpus | TEI Total | In `<note>` | Primary | JSONL | Match |
 |--------|-----------|-------------|---------|-------|-------|
@@ -76,8 +73,7 @@ This repository currently hosts **2** digital critical editions:
 | Iqbal | 9,469 | 0 | 9,469 | 9,469 | ✅ |
 | **Total** | **18,242** | **28** | **18,214** | **18,214** | ✅ |
 
-> **Note:** Lines in `<note>` elements are editorial footnotes quoting variant couplets. 
-> They are preserved in TEI for scholarly completeness but excluded from JSONL for primary text analysis.
+> **Note:** Lines in `<note>` elements are editorial footnotes quoting variant couplets. They are preserved in TEI for scholarly completeness but excluded from JSONL for primary text analysis.
 
 ---
 
@@ -108,10 +104,10 @@ This repository currently hosts **2** digital critical editions:
 - **Release:** 1.0.0
 
 **Checksums:**
-- **Ghalib TEI:** `13125424fe4a48053742384c6c628655d2f531f675b42ffc4f6f65da23bf4bfd`
-- **Ghalib JSONL:** `60ebea4fa673853e434467e914a82252f84e482ca04a68456f85bbbc4cf66a31`
-- **Iqbal TEI:** `fa93c0ced971e710fd2037ee1ab5142c898a7391bc48b74844feba82f3824562`
-- **Iqbal JSONL:** `7850a04e07efecd8594def3a4e6955d7ca5d43002de9584d03a53cbdd691d5d6`
+- **Ghalib TEI SHA-256:** `13125424fe4a48053742384c6c628655d2f531f675b42ffc4f6f65da23bf4bfd`
+- **Ghalib JSONL SHA-256:** `60ebea4fa673853e434467e914a82252f84e482ca04a68456f85bbbc4cf66a31`
+- **Iqbal TEI SHA-256:** `fa93c0ced971e710fd2037ee1ab5142c898a7391bc48b74844feba82f3824562`
+- **Iqbal JSONL SHA-256:** `7850a04e07efecd8594def3a4e6955d7ca5d43002de9584d03a53cbdd691d5d6`
 
 ---
 
@@ -145,9 +141,6 @@ cd nusakh
 pip install -r requirements-dev.txt
 pre-commit install
 
-# Generate README (auto-run by pre-commit)
-cog -r README.md.cog
-
 # Run validation
 python3 scripts/validate_tei.py
 ```
@@ -173,7 +166,5 @@ python3 scripts/validate_tei.py
 
 ---
 
-**Last Generated:** 2026-12-22 17:13:19 UTC
-
-> This README is **dynamically generated** using `generate_readme.py`.  
-> To regenerate: `python3 generate_readme.py`
+**Repository:** `m-sameer/nusakh` (نسخ)  
+**Archived:** Zenodo DOI 10.5281/zenodo.25534149
