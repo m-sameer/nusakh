@@ -44,3 +44,6 @@ htmlcov/
 
 # Generator scripts
 generate_browser.py
+
+# OCR workspace (raw PDFs, images, draft outputs - not for repository)
+ocr-workspace/

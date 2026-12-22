@@ -32,6 +32,10 @@ MANIFEST_PATH = PROJECT_ROOT / "manifest.json"
 ZENODO_PATH = PROJECT_ROOT / ".zenodo.json"
 CITATION_PATH = PROJECT_ROOT / "CITATION.cff"
 
+# Dagh corpus paths (new)
+DAGH_VERIFIED_XML = PROJECT_ROOT / "corpora" / "dagh" / "verified_xml"
+DAGH_TEI_DIR = PROJECT_ROOT / "corpora" / "dagh" / "tei"
+
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
 DEFAULT_NS = "http://www.tei-c.org/ns/1.0"
 TEI_NS = "http://www.tei-c.org/ns/1.0"
@@ -711,6 +715,54 @@ def run_all_validations(schema_path=None):
     passed, _ = validate_manifest_counts()
     results.append(("[metadata] Manifest Counts", passed))
     all_passed = all_passed and passed
+    
+    # Dagh corpus validation (if exists)
+    if DAGH_TEI_DIR.exists():
+        dagh_tei_files = list(DAGH_TEI_DIR.glob("*.xml"))
+        if dagh_tei_files:
+            print(f"\n{'=' * 80}")
+            print("DAGH CORPUS VALIDATION")
+            print(f"{'=' * 80}")
+            
+            for tei_file in dagh_tei_files:
+                corpus_name = tei_file.stem  # e.g., kulliyat-e-dagh-vol1
+                print(f"\n{'=' * 80}")
+                print(f"VALIDATING: {corpus_name.upper()}")
+                print(f"{'=' * 80}")
+                
+                # Test 1: XML well-formedness
+                passed, _ = validate_xml_wellformedness(tei_file)
+                results.append((f"[{corpus_name}] XML Well-formedness", passed))
+                all_passed = all_passed and passed
+                
+                # Test 2: RelaxNG (if schema available)
+                if schema_path:
+                    passed, _ = validate_relaxng(tei_file, schema_path)
+                    results.append((f"[{corpus_name}] RelaxNG Schema", passed))
+                    all_passed = all_passed and passed
+                
+                # Test 3: ID integrity
+                passed, _ = validate_id_integrity(tei_file)
+                results.append((f"[{corpus_name}] ID Integrity", passed))
+                all_passed = all_passed and passed
+                
+                # Test 4: Line counts (skip if no JSONL yet)
+                jsonl_path = DAGH_TEI_DIR.parent / 'derived' / f"{tei_file.stem}.jsonl"
+                if jsonl_path.exists():
+                    passed, _ = validate_line_counts(tei_file, jsonl_path)
+                    results.append((f"[{corpus_name}] Line Counts", passed))
+                    all_passed = all_passed and passed
+                
+                # Test 5: Non-empty lines
+                passed, _ = validate_line_text_nonempty(tei_file)
+                results.append((f"[{corpus_name}] Non-Empty Lines", passed))
+                all_passed = all_passed and passed
+                
+                # Test 6: No note leakage (if JSONL exists)
+                if jsonl_path.exists():
+                    passed, _ = validate_no_note_leakage(tei_file, jsonl_path)
+                    results.append((f"[{corpus_name}] No Note Leakage", passed))
+                    all_passed = all_passed and passed
     
     # Summary
     print("\n" + "=" * 80)
