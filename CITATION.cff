@@ -20,22 +20,18 @@ authors:
     given-names: Mohammad
     orcid: https://orcid.org/0009-0006-7954-3949
     affiliation: Universität Osnabrück
-
-contributors:
   - family-names: Masood
     given-names: Juweria Riaz
-    type: editor
-  - type: editor
-    family-names: Ubaid
+    affiliation: UrduWeb Community
+  - family-names: Ubaid
     given-names: Ijaz
-  - type: data-cur
-    family-names: Mateen
-    given-names: Saadat
-  - type: other
-    name: Iqbal Academy Pakistan
+  - name: Saadat Matin
+  - name: Iqbal Academy Pakistan
+
+message: "If you use this dataset, please cite it using the metadata from this file."
 
 license: CC0-1.0
-repository-code: https://github.com/m-sameer/urdu-poetry-tei
+repository-code: https://github.com/m-sameer/nusakh
 url: https://zenodo.org/communities/urdu-poetry-tei  # ← Replace with Zenodo community URL
 
 keywords:
@@ -50,8 +46,3 @@ keywords:
 
 version: 1.0.0
 date-released: 2026-12-22
-
-preferred-citation: |
-  Sameer, Mohammad. (2026). Classical Urdu Poetry TEI-P5 Corpora:
-  Kulliyat-e-Ghalib and Kulliyat-e-Iqbal [Dataset] (Version 1.0.0).
-  Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX  # ← Replace with actual DOI
