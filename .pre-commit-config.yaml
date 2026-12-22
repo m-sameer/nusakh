@@ -4,15 +4,15 @@
 repos:
   - repo: local
     hooks:
-      # Auto-generate README.md from README.md.cog using cogapp
+      # Auto-generate README.md with dynamic statistics
       - id: generate-readme
-        name: Generate README from cog template
-        entry: cog -r README.md.cog
+        name: Generate README with dynamic stats
+        entry: python3 generate_readme.py
         language: system
         pass_filenames: false
         always_run: true
-        files: \.(md|cog|json|py|xml|jsonl)$
-        description: "Automatically generates README.md from README.md.cog template using cogapp"
+        files: \.(md|json|py|xml|jsonl)$
+        description: "Automatically generates README.md with dynamic statistics from manifest.json"
 
   # Optional: Run validation before commit
   - repo: local

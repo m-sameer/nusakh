@@ -23,47 +23,6 @@ applied to the digital age. We create critical editions that:
 > 🌹 **Zero LLM Transcription** — All text converted deterministically via Python scripts, 
 > preserving the integrity of centuries-old poetic tradition.
 
-<!--[[[cog
-import json
-from pathlib import Path
-from lxml import etree
-
-# Load manifest
-manifest = json.load(open('manifest.json'))
-
-# Corpus stats
-ghalib = manifest['corpora']['ghalib']
-iqbal = manifest['corpora']['iqbal']
-
-# File sizes
-ghalib_tei_size = Path(ghalib['tei_path']).stat().st_size / (1024*1024)
-ghalib_jsonl_size = Path(ghalib['jsonl_path']).stat().st_size / (1024*1024)
-iqbal_tei_size = Path(iqbal['tei_path']).stat().st_size / (1024*1024)
-iqbal_jsonl_size = Path(iqbal['jsonl_path']).stat().st_size / (1024*1024)
-
-# TEI line counts (for verification)
-DEFAULT_NS = "http://www.tei-c.org/ns/1.0"
-
-def count_primary_lines(tei_path):
-    tree = etree.parse(str(tei_path))
-    count = 0
-    for line in tree.findall(f'.//{{{DEFAULT_NS}}}l'):
-        parent = line.getparent()
-        in_note = False
-        while parent is not None:
-            if etree.QName(parent.tag).localname == 'note':
-                in_note = True
-                break
-            parent = parent.getparent()
-        if not in_note:
-            count += 1
-    return count
-
-ghalib_lines_tei = count_primary_lines(ghalib['tei_path'])
-iqbal_lines_tei = count_primary_lines(iqbal['tei_path'])
-]]]-->
-<!--[[[end]]]-->
-
 ## 📊 Corpus Statistics
 
 <!--[[[cog
