@@ -237,7 +237,10 @@ def clean_text_for_validation(elem):
 
 
 def validate_line_counts(tei_path, jsonl_path):
-    """Test 4: Validate JSONL record count matches non-empty <l> count in TEI."""
+    """Test 4: Validate JSONL record count matches primary <l> count in TEI.
+    
+    CRITICAL: Excludes lines inside <note> elements (editorial footnotes).
+    """
     print("\n" + "=" * 80)
     print("TEST 4: TEI Line Count vs JSONL Record Count")
     print("=" * 80)
@@ -249,13 +252,37 @@ def validate_line_counts(tei_path, jsonl_path):
     tree = etree.parse(str(tei_path), parser)
     tei_line_count = len(tree.findall(f'.//{{{DEFAULT_NS}}}l'))
     
-    # Count non-empty lines (with cleaned text content, same as exporter)
-    tei_non_empty_lines = 0
+    # Count lines in <note> (editorial footnotes - should be excluded)
+    tei_note_lines = 0
+    for line in tree.findall(f'.//{{{DEFAULT_NS}}}l'):
+        parent = line.getparent()
+        in_note = False
+        while parent is not None:
+            if etree.QName(parent.tag).localname == 'note':
+                in_note = True
+                break
+            parent = parent.getparent()
+        if in_note:
+            tei_note_lines += 1
+    
+    # Count non-empty primary lines (excluding note lines, same as exporter)
+    tei_primary_lines = 0
     empty_line_ids = []
     for line in tree.findall(f'.//{{{DEFAULT_NS}}}l'):
+        # Skip lines in notes
+        parent = line.getparent()
+        in_note = False
+        while parent is not None:
+            if etree.QName(parent.tag).localname == 'note':
+                in_note = True
+                break
+            parent = parent.getparent()
+        if in_note:
+            continue
+        
         text = clean_text_for_validation(line)
         if text:
-            tei_non_empty_lines += 1
+            tei_primary_lines += 1
         else:
             line_id = line.get('{http://www.w3.org/XML/1998/namespace}id', 'unknown')
             empty_line_ids.append(line_id)
@@ -266,17 +293,16 @@ def validate_line_counts(tei_path, jsonl_path):
         with open(jsonl_path, 'r', encoding='utf-8') as f:
             jsonl_record_count = sum(1 for _ in f)
     
-    print(f"TEI <l> elements: {tei_line_count}")
-    print(f"TEI non-empty <l> (cleaned): {tei_non_empty_lines}")
-    print(f"TEI empty <l> (notes only): {len(empty_line_ids)}")
+    print(f"TEI total <l> elements: {tei_line_count}")
+    print(f"TEI <l> in <note> (excluded): {tei_note_lines}")
+    print(f"TEI primary <l> (non-empty): {tei_primary_lines}")
+    print(f"TEI empty primary <l>: {len(empty_line_ids)}")
     print(f"JSONL records: {jsonl_record_count}")
     
-    # JSONL should match non-empty lines exactly
-    if tei_non_empty_lines != jsonl_record_count:
-        errors.append(f"Line count mismatch: TEI non-empty={tei_non_empty_lines}, JSONL={jsonl_record_count}")
+    # JSONL should match primary non-empty lines exactly
+    if tei_primary_lines != jsonl_record_count:
+        errors.append(f"Line count mismatch: TEI primary={tei_primary_lines}, JSONL={jsonl_record_count}")
         print(f"❌ Line count mismatch")
-        if empty_line_ids:
-            print(f"   Empty lines (notes only): {empty_line_ids[:5]}...")
     else:
         print("✅ Line counts match exactly")
     
@@ -306,11 +332,59 @@ def validate_line_text_nonempty(tei_path):
             print(f"  - {line_id}")
         if len(empty_lines) > 10:
             print(f"  ... and {len(empty_lines) - 10} more")
-        # This is informational, not an error - some lines genuinely contain only notes
         return True, []
     else:
         print("✅ All <l> elements have verse text")
         return True, []
+
+
+def validate_no_note_leakage(tei_path, jsonl_path):
+    """Test 6: CRITICAL - Verify zero <l> elements from <note> in JSONL."""
+    print("\n" + "=" * 80)
+    print("TEST 6: CRITICAL - No Footnote Leakage to JSONL")
+    print("=" * 80)
+    
+    # Count lines in TEI that are inside <note>
+    parser = etree.XMLParser(encoding='UTF-8', recover=True)
+    tree = etree.parse(str(tei_path), parser)
+    
+    note_lines_tei = 0
+    for line in tree.findall(f'.//{{{DEFAULT_NS}}}l'):
+        parent = line.getparent()
+        in_note = False
+        while parent is not None:
+            if etree.QName(parent.tag).localname == 'note':
+                in_note = True
+                break
+            parent = parent.getparent()
+        if in_note:
+            note_lines_tei += 1
+    
+    # Count lines in JSONL
+    jsonl_line_count = 0
+    if jsonl_path.exists():
+        with open(jsonl_path, 'r', encoding='utf-8') as f:
+            jsonl_line_count = sum(1 for _ in f)
+    
+    # Count primary lines (total - note lines)
+    total_lines = len(tree.findall(f'.//{{{DEFAULT_NS}}}l'))
+    primary_lines = total_lines - note_lines_tei
+    
+    print(f"TEI total <l>: {total_lines}")
+    print(f"TEI <l> in <note>: {note_lines_tei}")
+    print(f"TEI primary <l>: {primary_lines}")
+    print(f"JSONL records: {jsonl_line_count}")
+    
+    if note_lines_tei > 0:
+        print(f"\n⚠️  TEI contains {note_lines_tei} lines in <note> (editorial footnotes)")
+    
+    if jsonl_line_count == primary_lines:
+        print("✅ JSONL correctly excludes all <note> lines")
+        return True, []
+    else:
+        error_msg = f"JSONL count ({jsonl_line_count}) != primary TEI lines ({primary_lines})"
+        print(f"❌ MISMATCH: {error_msg}")
+        return False, [error_msg]
 
 
 def validate_zenodo_json():
@@ -514,8 +588,25 @@ def validate_manifest_counts():
         actual_poems += len(tree.findall(f'.//{{{DEFAULT_NS}}}div[@type="rubai"]'))
         actual_poems += len(tree.findall(f'.//{{{DEFAULT_NS}}}div[@type="qita"]'))
         
-        actual_couplets = len(tree.findall(f'.//{{{DEFAULT_NS}}}lg[@type="couplet"]'))
-        actual_lines = len(tree.findall(f'.//{{{DEFAULT_NS}}}l'))
+        # Count only leaf couplets (not nested lg wrappers)
+        actual_couplets = 0
+        for lg in tree.findall(f'.//{{{DEFAULT_NS}}}lg[@type="couplet"]'):
+            child_lgs = lg.findall(f'.//{{{DEFAULT_NS}}}lg')
+            if not child_lgs:
+                actual_couplets += 1
+        
+        # Count lines EXCLUDING those in <note> (matches export logic)
+        actual_lines = 0
+        for line in tree.findall(f'.//{{{DEFAULT_NS}}}l'):
+            parent = line.getparent()
+            in_note = False
+            while parent is not None:
+                if etree.QName(parent.tag).localname == 'note':
+                    in_note = True
+                    break
+                parent = parent.getparent()
+            if not in_note:
+                actual_lines += 1
         
         counts = corpus_data.get('counts', {})
         
@@ -589,6 +680,12 @@ def run_all_validations(schema_path=None):
         passed, _ = validate_line_text_nonempty(tei_path)
         results.append((f"[{corpus_key}] Non-Empty Lines", passed))
         all_passed = all_passed and passed
+        
+        # Test 6: CRITICAL - No note leakage
+        if jsonl_path.exists():
+            passed, _ = validate_no_note_leakage(tei_path, jsonl_path)
+            results.append((f"[{corpus_key}] No Note Leakage", passed))
+            all_passed = all_passed and passed
     
     # Metadata validations (project-level)
     print(f"\n{'=' * 80}")

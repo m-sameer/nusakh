@@ -37,3 +37,10 @@ schemas/*.rnc
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Local browser (not for repository)
+*.html
+!README.md
+
+# Generator scripts
+generate_browser.py

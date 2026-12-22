@@ -5,14 +5,29 @@
 A scholarly, GitHub + Zenodo-ready open-source corpus repository hosting two
 deterministic TEI-P5 digital editions of classical Urdu poetry.
 
-## Corpus Summary
+## Corpus Summary (v1.0.0)
 
-| Poet | Source Edition | Poems | Couplets | Lines | TEI Path | JSONL Path |
+| Poet | Source Edition | Poems | Couplets | Lines | TEI Size | JSONL Size |
 |------|----------------|-------|----------|-------|----------|------------|
-| Mirza Ghalib | Juweria Riaz Masood (saadatm/ghalib) | _see manifest_ | _see manifest_ | _see manifest_ | `corpora/ghalib/tei/kulliyat-e-ghalib.xml` | `corpora/ghalib/derived/kulliyat-e-ghalib.jsonl` |
-| Allama Iqbal | Iqbal Academy Pakistan | _see manifest_ | _see manifest_ | _see manifest_ | `corpora/iqbal/tei/kulliyat-e-iqbal.xml` | `corpora/iqbal/derived/kulliyat-e-iqbal.jsonl` |
+| **Mirza Ghalib** | Juweria Riaz Masood (saadatm/ghalib) | 512 | 4,271 | 8,745 | 1.9 MB | 4.0 MB |
+| **Allama Iqbal** | Iqbal Academy Pakistan | 627 | 4,741 | 9,469 | 2.0 MB | 4.5 MB |
+| **Total** | | **1,139** | **9,012** | **18,214** | 3.9 MB | 8.5 MB |
 
-> Run `python scripts/export_jsonl.py --update-manifest` to populate exact counts.
+### Data Integrity Notes
+
+**Ghalib Corpus:**
+- TEI contains 8,773 total `<l>` elements
+- 28 lines are inside `<note>` elements (editorial footnotes quoting variant verses)
+- JSONL correctly excludes these 28 footnote lines → 8,745 primary verse lines
+- Couplet count (4,271) reflects leaf `<lg type="couplet">` elements only
+
+**Iqbal Corpus:**
+- TEI contains 9,469 `<l>` elements (all primary verses)
+- 13 single-line couplets are legitimate structural features (takhallus, standalone verses)
+- No footnote leakage; JSONL matches TEI exactly
+
+> Run `python scripts/export_jsonl.py --update-manifest` to regenerate JSONL and checksums.
+> Run `python scripts/validate_tei.py` to verify all data integrity constraints.
 
 ## Provenance & Credits
 

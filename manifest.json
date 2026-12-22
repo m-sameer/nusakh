@@ -9,10 +9,11 @@
       "tei_sha256": "13125424fe4a48053742384c6c628655d2f531f675b42ffc4f6f65da23bf4bfd",
       "counts": {
         "poems": 512,
-        "couplets": 4283,
-        "lines": 8773
+        "couplets": 4271,
+        "lines": 8745
       },
-      "jsonl_sha256": "7eb7161c024cc544bd39f45d5ba2666f7bdd8fe4b5a1b079c2d2c8d861ba89d1"
+      "upstream_base_url": "https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+      "jsonl_sha256": "60ebea4fa673853e434467e914a82252f84e482ca04a68456f85bbbc4cf66a31"
     },
     "iqbal": {
       "corpus_id": "kulliyat-e-iqbal",
@@ -24,7 +25,7 @@
         "couplets": 4741,
         "lines": 9469
       },
-      "jsonl_sha256": "8d88af399fff0665aa2c104c572ae3d506f28ad5646cbf351b09ad60c939d783"
+      "jsonl_sha256": "7850a04e07efecd8594def3a4e6955d7ca5d43002de9584d03a53cbdd691d5d6"
     }
   }
 }
