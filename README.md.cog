@@ -184,7 +184,7 @@ print("✅ Checksum verified")
 ### Export JSONL
 
 ```bash
-cd /Users/sameer/Downloads/Library/corpora
+cd /Users/sameer/Downloads/Library/corpora  # nusakh repository
 python3 scripts/export_jsonl.py --update-manifest
 ```
 
@@ -404,7 +404,7 @@ except Exception as e:
 
 If you find textual errors, encoding issues, or missing variants:
 
-1. Open an issue at: https://github.com/m-sameer/corpora/issues
+1. Open an issue at: https://github.com/m-sameer/nusakh/issues
 2. Include:
    - Poem/couplet ID (from `xml_id` field)
    - Description of the issue
@@ -420,6 +420,56 @@ If you have access to critical editions with variant readings not yet included:
    - Edition/source of the variant
    - Affected poem/couplet IDs
    - Rationale for inclusion
+
+---
+
+## 🛠️ Development Setup
+
+### Install Dependencies
+
+```bash
+# Install development dependencies
+pip install -r requirements-dev.txt
+```
+
+### Enable Pre-commit Hooks (Recommended)
+
+This repository uses **pre-commit hooks** to automatically generate `README.md` from `README.md.cog`:
+
+```bash
+# Install pre-commit
+pip install pre-commit
+
+# Install git hooks
+pre-commit install
+
+# Verify installation
+pre-commit --version
+```
+
+**What it does:**
+- Every time you run `git commit`, pre-commit will:
+  1. Auto-generate `README.md` from `README.md.cog` using `cogapp`
+  2. Validate `CITATION.cff` format
+  3. Ensure all statistics and metadata are up-to-date
+
+**Manual generation** (if needed):
+```bash
+cog -r README.md.cog
+```
+
+### Running Validation Locally
+
+```bash
+# Validate all data integrity checks
+python3 scripts/validate_tei.py
+
+# Check JSONL export determinism
+python3 scripts/export_jsonl.py --check
+
+# Validate citation file
+cffconvert --validate
+```
 
 ---
 

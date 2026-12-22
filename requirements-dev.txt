@@ -1,0 +1,11 @@
+# Development dependencies for nusakh
+# Install with: pip install -r requirements-dev.txt
+
+# Required
+lxml>=4.9.0
+PyYAML>=6.0
+
+# Optional but recommended
+cogapp>=3.6.0        # For generating README from template
+pre-commit>=3.0.0    # For git pre-commit hooks
+cffconvert>=2.0.0    # For validating CITATION.cff

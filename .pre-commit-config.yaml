@@ -1,0 +1,26 @@
+# Pre-commit hooks for nusakh repository
+# See https://pre-commit.com for more information
+
+repos:
+  - repo: local
+    hooks:
+      # Auto-generate README.md from README.md.cog using cogapp
+      - id: generate-readme
+        name: Generate README from cog template
+        entry: cog -r README.md.cog
+        language: system
+        pass_filenames: false
+        always_run: true
+        files: \.(md|cog|json|py|xml|jsonl)$
+        description: "Automatically generates README.md from README.md.cog template using cogapp"
+
+  # Optional: Run validation before commit
+  - repo: local
+    hooks:
+      - id: validate-citation
+        name: Validate CITATION.cff
+        entry: cffconvert --validate
+        language: system
+        pass_filenames: false
+        files: ^CITATION\.cff$
+        description: "Validates CITATION.cff file format"
