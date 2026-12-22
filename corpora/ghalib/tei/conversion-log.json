@@ -1,0 +1,440 @@
+{
+  "upstream_url": "https://github.com/saadatm/ghalib",
+  "upstream_commit": "03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+  "stripped_stray_bidi_lines": [
+    {
+      "file": "دیوان/غزلیات/ردیف-ی/دیکھتا-ہوں-وحشت-شوق-خروش-آمادہ-سے.html.pm",
+      "char": "U+200E",
+      "reason": "Stray invisible LEFT-TO-RIGHT MARK on standalone trailing blank line inside poetry tag"
+    }
+  ],
+  "trimmed_trailing_whitespace": [
+    {
+      "file": "سخن-ہائے-گفتنی.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "سخن-ہائے-گفتنی.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "سخن-ہائے-گفتنی.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "دیباچہ.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "دیباچہ.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "دیباچہ.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "دیباچہ.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "دیباچہ.html.pm",
+      "context": "inline"
+    },
+    {
+      "file": "دیوان/غزلیات/ردیف-ن/ممکن-نہیں-کہ-بھول-کے-بھی-آرمیدہ-ہوں.html.pm",
+      "context": "diwan-gh-nun-034-s03-l1"
+    },
+    {
+      "file": "دیوان/غزلیات/ردیف-و/کسی-کو-دے-کے-دل-کوئی-نوا-سنج-فغاں-کیوں-ہو.html.pm",
+      "context": "diwan-gh-wao-009-s01-l1"
+    },
+    {
+      "file": "کتابیات.html.pm",
+      "context": "bibl"
+    }
+  ],
+  "bracket_only_fn_refs": [
+    {
+      "file": "دیوان/غزلیات/ردیف-الف/ہوس-کو-ہے-نشاط-کار-کیا-کیا.html.pm",
+      "key": "قیمت-دل",
+      "raw": "◊ح[\"قیمت-دل\"]"
+    }
+  ],
+  "omitted_pollen_comments": [
+    {
+      "file": "کتابیات.html.pm",
+      "comment": "اسد اللّٰہ خان غالبؔ — \"دیوانِ غالبؔ (نسخۂ شیرانی)\" (◊سال{۱۸۲۶}ء/◊سال{۱۸۲۷}ء میں مرتب کیا گیا) — من و عن فوٹو آفسٹ، لاہور: مجلسِ ترقیٔ ادب، ◊سال{۱۹۶۹}ء۔ ◊ربط[\"http://www.columbia.edu/itc/mealac/pritchett/00ghalib/texts/sherani/index.html\"]{◊انگریزی{A Desertful of Roses}} پر دستیاب۔"
+    }
+  ],
+  "apparatus_entries": [
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/دل-میرا-سوز-نہاں-سے-بے-محابا-جل-گیا.html.pm",
+      "line_id": "diwan-gh-alif-006-s08-l2",
+      "app_id": "diwan-gh-alif-006-n01",
+      "key": "شعلہ-رو",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "شعلہ رو جب ہو گئے گرمِ تماشا، جل گیا",
+      "rdg": "شعلہ رو یاں جب ہوے گرمِ تماشا جل گیا"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/دل-میرا-سوز-نہاں-سے-بے-محابا-جل-گیا.html.pm",
+      "line_id": "diwan-gh-alif-006-s09-l2",
+      "app_id": "diwan-gh-alif-006-n02",
+      "key": "دل-بہ",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "دل بہ سوزِ آتشِ داغِ تمنّا جل گیا",
+      "rdg": "دل ز آتش خیزیٔ داغِ تمنا جل گیا"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/دہر-میں-نقش-وفا-وجہ-تسلی-نہ-ہوا.html.pm",
+      "line_id": "diwan-gh-alif-010-s02-l2",
+      "app_id": "diwan-gh-alif-010-n01",
+      "key": "مصرع",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "صفحۂ آئینہ جولاں گہِ طوطی نہ ہوا",
+      "rdg": "صفحہ آئینہ ہوا، آئینہ طوطی نہ ہوا"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/دہر-میں-نقش-وفا-وجہ-تسلی-نہ-ہوا.html.pm",
+      "line_id": "diwan-gh-alif-010-s09-l1",
+      "app_id": "diwan-gh-alif-010-n03",
+      "key": "مصرع-۲",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "مر گیا صدمۂ یک جنبشِ لب سے غالبؔ",
+      "rdg": "مر گیا صدمۂ آواز سے \"قم\" کے غالبؔ"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/گر-نہ-اندوہ-شب-فرقت-بیاں-ہو-جائے-گا.html.pm",
+      "line_id": "diwan-gh-alif-027-s09-l1",
+      "app_id": "diwan-gh-alif-027-n01",
+      "key": "مصرع",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "گر وہ مستِ ناز دیوے گا صلائے عرضِ حال",
+      "rdg": "گر وہ مستِ نازِ تمکیں دے صلائے عرضِ حال"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/عرض-نیاز-عشق-کے-قابل-نہیں-رہا.html.pm",
+      "line_id": "diwan-gh-alif-044-s09-l1",
+      "app_id": "diwan-gh-alif-044-n03",
+      "key": "مصرع",
+      "wit": [
+        "#mubarak_ali",
+        "#hamidiyah"
+      ],
+      "lem": "ہوں قطرہ زن بہ مرحلۂ یاس روز و شب",
+      "rdg": "ہوں قطرہ زن بوادیٔ حسرت شبانہ روز"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/عرض-نیاز-عشق-کے-قابل-نہیں-رہا.html.pm",
+      "line_id": "diwan-gh-alif-044-s12-l1",
+      "app_id": "diwan-gh-alif-044-n05",
+      "key": "مصرع-۲",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "بیدادِ عشق سے نہیں ڈرتا مگر اسدؔ",
+      "rdg": "اندازِ نالہ یاد ہیں سب مجھ کو پر اسدؔ"
+    },
+    {
+      "scope": "word",
+      "file": "دیوان/غزلیات/ردیف-الف/خلوت-آبلۂ-پا-میں-ہے-جولاں-میرا.html.pm",
+      "line_id": "diwan-gh-alif-048-s10-l2",
+      "app_id": "diwan-gh-alif-048-n03",
+      "key": "ہو-ظاہر",
+      "wit": [
+        "#hasrat"
+      ],
+      "lem": "ہو ظاہر",
+      "rdg": "عیاں ہو"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-الف/رات-دل-گرم-خیال-جلوۂ-جانانہ-تھا.html.pm",
+      "line_id": "diwan-gh-alif-052-s07-l2",
+      "app_id": "diwan-gh-alif-052-n02",
+      "key": "مصرع",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "غالبؔ ایسے گنج کو عیاں یہی ویرانہ تھا",
+      "rdg": "غالبؔ، ایسے گنج کو شایاں یہی ویرانہ تھا"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-ج/گلشن-میں-بند-و-بست-بہ-رنگ-دگر-ہے-آج.html.pm",
+      "line_id": "diwan-gh-jim-001-s03-l2",
+      "app_id": "diwan-gh-jim-001-n02",
+      "key": "مصرع",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "ہر رشتہ تارِ جَیب کا تارِ نظر ہے آج",
+      "rdg": "سر رشتہ چاکِ جیب کا تارِ نظر ہے آج"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-ج/گلشن-میں-بند-و-بست-بہ-رنگ-دگر-ہے-آج.html.pm",
+      "line_id": "diwan-gh-jim-001-s04-l2",
+      "app_id": "diwan-gh-jim-001-n03",
+      "key": "مصرع-۲",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "سیلابِ گریہ درپےِ دیوار و در ہے آج",
+      "rdg": "سیلابِ گریہ دشمنِ دیوار و در ہے آج"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-ک/زخم-پر-چھڑکیں-کہاں-طفلان-بے-پروا-نمک.html.pm",
+      "line_id": "diwan-gh-kaf-001-s01-l1",
+      "app_id": "diwan-gh-kaf-001-n01",
+      "key": "مصرع",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "زخم پر چھڑکیں کہاں طفلانِ بے پروا نمک",
+      "rdg": "زخم پر باندھے ہیں کب طفلانِ بے پروا نمک"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-ن/مانع-دشت-نوردی-کوئی-تدبیر-نہیں.html.pm",
+      "line_id": "diwan-gh-nun-009-s10-l1",
+      "app_id": "diwan-gh-nun-009-n03",
+      "key": "مصرع",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "غالبؔ اپنا یہ عقیدہ ہے بقولِ ناسخ",
+      "rdg": "ریختے کا وہ ظہوری ہے، بقولِ ناسخ"
+    },
+    {
+      "scope": "word",
+      "file": "دیوان/غزلیات/ردیف-ن/ممکن-نہیں-کہ-بھول-کے-بھی-آرمیدہ-ہوں.html.pm",
+      "line_id": "diwan-gh-nun-034-s03-l1",
+      "app_id": "diwan-gh-nun-034-n02",
+      "key": "رابطہ",
+      "wit": [
+        "#mehr"
+      ],
+      "lem": "رابطہ",
+      "rdg": "واسطہ"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-ی/جس-زخم-کی-ہو-سکتی-ہو-تدبیر-رفو-کی.html.pm",
+      "line_id": "diwan-gh-ye-057-s05-l2",
+      "app_id": "diwan-gh-ye-057-n02",
+      "key": "مصرع",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "اتنا تو ہے، رہتی تو ہے تدبیر وضو کی",
+      "rdg": "اتنا ہے کہ رہتی تو ہے تدبیر وضو کی"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/غزلیات/ردیف-ی/آپ-نے-مسنی-الضر-کہا-ہے-تو-سہی.html.pm",
+      "line_id": "diwan-gh-ye-106-s04-l1",
+      "app_id": "diwan-gh-ye-106-n04",
+      "key": "مصرع",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "دوست ہی کوئی نہیں ہے، جو کرے چارہ گری",
+      "rdg": "دوست گر کوئی نہیں ہے، جو کرے چارہ گری"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/قصائد/نواب-یوسف-علی-خاں.html.pm",
+      "line_id": "diwan-qs-008-s15-l1",
+      "app_id": "diwan-qs-008-n02",
+      "key": "مصرع",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "انجمیں چرخ، گوہر آگیں فرش",
+      "rdg": "انجمِ چرخ، گوہر آگیں فرش"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/قصائد/نواب-یوسف-علی-خاں.html.pm",
+      "line_id": "diwan-qs-008-s18-l2",
+      "app_id": "diwan-qs-008-n03",
+      "key": "مصرع-۲",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "کہ جہاں گریہ گر کا نام نہیں",
+      "rdg": "کہ جہاں گدیہ گر کا نام نہیں"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/مرثیہ.html.pm",
+      "line_id": "diwan-marsiya-s03-l5",
+      "app_id": "diwan-marsiya-n02",
+      "key": "مصرع",
+      "wit": [
+        "#mehr"
+      ],
+      "lem": "اب صاعقہ و مہر میں کچھ فرق نہیں ہے",
+      "rdg": "اب مہر میں اور برق میں کچھ فرق نہیں ہے"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/قطعات/روزہ.html.pm",
+      "line_id": "diwan-qt-007-s01-l1",
+      "app_id": "diwan-qt-007-n01",
+      "key": "مصرع",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "افطارِ صوم کی جسے کچھ دستگاہ ہو",
+      "rdg": "افطارِ صوم کی کچھ، اگر، دستگاہ ہو"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/قطعات/گو-ایک-بادشاہ-کے-سب-خانہ-زاد-ہیں.html.pm",
+      "line_id": "diwan-qt-015-s02-l2",
+      "app_id": "diwan-qt-015-n02",
+      "key": "مصرع",
+      "wit": [
+        "#mehr"
+      ],
+      "lem": "اس سے مُراد یہ ہے کہ ہم آشنا نہیں",
+      "rdg": "اس سے ہے یہ مُراد کہ ہم آشنا نہیں"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/قطعات/ایک-اہل-درد-نے-سنسان-جو-دیکھا-قفس.html.pm",
+      "line_id": "diwan-qt-016-s01-l2",
+      "app_id": "diwan-qt-016-n02",
+      "key": "مصرع",
+      "wit": [
+        "#mehr"
+      ],
+      "lem": "یوں کہا آتی نہیں اب کیوں صدائے عندلیب؟",
+      "rdg": "یوں کہا آتی نہیں کیوں اب صدائے عندلیب؟"
+    },
+    {
+      "scope": "line",
+      "file": "دیوان/متفرقات.html.pm",
+      "line_id": "diwan-mutafarriqat-e01-s01-l1",
+      "app_id": "diwan-mutafarriqat-n01",
+      "key": "مصرع",
+      "wit": [
+        "#raza"
+      ],
+      "lem": "جس دن سے کہ ہم خستہ گرفتارِ بلا ہیں",
+      "rdg": "جس دن سے کہ ہم غمزدہ زنجیر بپا ہیں"
+    },
+    {
+      "scope": "line",
+      "file": "ضمیمہ-سوم/غزلیات/ردیف-ے/اک-گرم-آہ-کی-تو-ہزاروں-کے-گھر-جلے.html.pm",
+      "line_id": "z3-gh-bari-ye-007-s02-l1",
+      "app_id": "z3-gh-bari-ye-007-n01",
+      "key": "مصرع",
+      "wit": [
+        "#hamidiyah"
+      ],
+      "lem": "پروانے کا نہ غم ہو تو پھر کس لیے اسدؔ",
+      "rdg": "پروانہ خانہ غم ہو تو پھر کس لیے اسدؔ"
+    }
+  ],
+  "internal_links_resolved": [
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/دیباچہ.html",
+      "target": "#front-dibacha"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/ضمیمہ-اول/index.html",
+      "target": "#z1"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/ضمیمہ-دوم/index.html",
+      "target": "#z2"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/دیوان/index.html",
+      "target": "#diwan"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/ضمیمہ-اول/index.html",
+      "target": "#z1"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/ضمیمہ-دوم/index.html",
+      "target": "#z2"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/ضمیمہ-سوم/index.html",
+      "target": "#z3"
+    },
+    {
+      "from": "سخن-ہائے-گفتنی.html.pm",
+      "raw": "/ضمیمہ-چہارم/index.html",
+      "target": "#z4"
+    },
+    {
+      "from": "دیوان/غزلیات/ردیف-ی/جو-نہ-نقد-داغ-دل-کی-کرے-شعلہ-پاسبانی.html.pm",
+      "raw": "/ضمیمہ-سوم/قصائد/بہ-گمان-قطع-زحمت-نہ-دو-چار-خامشی-ہو.html",
+      "target": "#z3-qs-001"
+    },
+    {
+      "from": "دیوان/غزلیات/ردیف-ی/بازیچۂ-اطفال-ہے-دنیا-مرے-آگے.html.pm",
+      "raw": "/دیوان/غزلیات/ردیف-ی/دیا-ہے-دل-اگر-اس-کو-بشر-ہے-کیا-کہیے.html",
+      "target": "#diwan-gh-ye-072"
+    },
+    {
+      "from": "ضمیمہ-سوم/غزلیات/ردیف-الف/تنگی-رفیق-رہ-تھی-عدم-یا-وجود-تھا.html.pm",
+      "raw": "/دیوان/غزلیات/ردیف-الف/عالم-جہاں-بہ-عرض-بساط-وجود-تھا.html#ح-اشعار",
+      "target": "#diwan-gh-alif-003-n03"
+    },
+    {
+      "from": "ضمیمہ-سوم/قصائد/بہ-گمان-قطع-زحمت-نہ-دو-چار-خامشی-ہو.html.pm",
+      "raw": "/دیوان/غزلیات/ردیف-ی/جو-نہ-نقد-داغ-دل-کی-کرے-شعلہ-پاسبانی.html",
+      "target": "#diwan-gh-ye-039"
+    }
+  ],
+  "counts": {
+    "source_pm_files_processed": 585,
+    "front_divs": 4,
+    "sections": 5,
+    "genres": 13,
+    "radifs": 40,
+    "poems": 560,
+    "subpoems": 7,
+    "stanzas": 4321,
+    "lines": 8745,
+    "footnotes_total": 473,
+    "app_entries": 24,
+    "note_entries": 449,
+    "embedded_fn_couplets": 14,
+    "internal_refs": 12,
+    "external_refs": 20
+  }
+}

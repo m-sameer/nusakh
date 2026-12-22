@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "release": "1.0.0",
+  "corpora": {
+    "ghalib": {
+      "corpus_id": "kulliyat-e-ghalib",
+      "tei_path": "corpora/ghalib/tei/kulliyat-e-ghalib.xml",
+      "jsonl_path": "corpora/ghalib/derived/kulliyat-e-ghalib.jsonl",
+      "tei_sha256": "13125424fe4a48053742384c6c628655d2f531f675b42ffc4f6f65da23bf4bfd",
+      "counts": {
+        "poems": 512,
+        "couplets": 4283,
+        "lines": 8773
+      },
+      "jsonl_sha256": "7eb7161c024cc544bd39f45d5ba2666f7bdd8fe4b5a1b079c2d2c8d861ba89d1"
+    },
+    "iqbal": {
+      "corpus_id": "kulliyat-e-iqbal",
+      "tei_path": "corpora/iqbal/tei/kulliyat-e-iqbal.xml",
+      "jsonl_path": "corpora/iqbal/derived/kulliyat-e-iqbal.jsonl",
+      "tei_sha256": "fa93c0ced971e710fd2037ee1ab5142c898a7391bc48b74844feba82f3824562",
+      "counts": {
+        "poems": 627,
+        "couplets": 4741,
+        "lines": 9469
+      },
+      "jsonl_sha256": "8d88af399fff0665aa2c104c572ae3d506f28ad5646cbf351b09ad60c939d783"
+    }
+  }
+}

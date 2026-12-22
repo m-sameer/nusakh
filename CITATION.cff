@@ -1,0 +1,57 @@
+# CITATION.cff — Cite this dataset
+# After v1.0.0 is published on Zenodo, paste the Concept DOI below
+# cff-version: 1.2.0
+# doi: 10.5281/zenodo.XXXXXXX  # ← Replace with Zenodo Concept DOI after v1.0.0
+
+cff-version: 1.2.0
+type: dataset
+title: "Classical Urdu Poetry TEI-P5 Corpora: Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
+abstract: |
+  This dataset contains two deterministic TEI-P5 digital editions of classical
+  Urdu poetry: (1) Kulliyat-e-Ghalib, collated by Juweria Riaz Masood from the
+  saadatm/ghalib project (based on the 2006–2008 UrduWeb Nuskha-e UrduWeb collation),
+  and (2) Kulliyat-e-Iqbal, from the Iqbal Academy Pakistan standard edition.
+  Both corpora preserve Urdu Unicode verbatim—including diacritics (aerab), izafat,
+  ZWNJ (U+200C), and Perso-Arabic characters (ک, ی, ے)—with zero LLM transcription
+  or manual text modification.
+
+authors:
+  - family-names: Sameer
+    given-names: Mohammad
+      orcid: https://orcid.org/0009-0006-7954-3949
+    affiliation: Universität Osnabrück
+
+contributors:
+  - family-names: Masood
+    given-names: Juweria Riaz
+    type: editor
+  - type: editor
+    family-names: Ubaid
+    given-names: Ijaz
+  - type: data-cur
+    family-names: Mateen
+    given-names: Saadat
+  - type: other
+    name: Iqbal Academy Pakistan
+
+license: CC0-1.0
+repository-code: https://github.com/m-sameer/urdu-poetry-tei
+url: https://zenodo.org/communities/urdu-poetry-tei  # ← Replace with Zenodo community URL
+
+keywords:
+  - "Urdu poetry"
+  - "TEI-P5"
+  - "Digital Humanities"
+  - "Mirza Ghalib"
+  - "Allama Iqbal"
+  - "Computational Prosody"
+  - "Aruuz"
+  - "Corpus Linguistics"
+
+version: 1.0.0
+date-released: 2026-12-22
+
+preferred-citation: |
+  Sameer, Mohammad. (2026). Classical Urdu Poetry TEI-P5 Corpora:
+  Kulliyat-e-Ghalib and Kulliyat-e-Iqbal [Dataset] (Version 1.0.0).
+  Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX  # ← Replace with actual DOI

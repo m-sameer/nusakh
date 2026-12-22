@@ -1,0 +1,130 @@
+{
+  "source_file": "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+  "files_processed": [
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/00-frontmatter/01-peshguftar.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/00-frontmatter/02-muqaddama.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/00-dibacha.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/01-hissa-awwal-nazmein.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/02-hissa-awwal-ghazaliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/03-hissa-dom-nazmein.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/04-hissa-dom-ghazaliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/05-hissa-som-nazmein.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/06-hissa-som-ghazaliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/01-bang-e-dra/07-zarifana.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/02-bal-e-jibril/01-ghazaliyat-awwal.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/02-bal-e-jibril/02-ghazaliyat-dom.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/02-bal-e-jibril/03-rubaiyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/02-bal-e-jibril/04-manzumat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/00-tamheed.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/01-islam-aur-musalman.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/02-taleem-o-tarbiyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/03-aurat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/04-adabiyat-funoon-e-latifa.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/05-siyasiyat-e-mashriq-o-maghrib.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/03-zarb-e-kalim/06-mehrab-gul-afghan.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/04-armaghan-e-hijaz/01-urdu-nazmein.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/04-armaghan-e-hijaz/02-rubaiyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/04-armaghan-e-hijaz/03-mulla-zada-zaigham.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/04-armaghan-e-hijaz/04-mutafarriqat.xml",
+    "/Users/sameer/Downloads/Library/kulliyat-e-iqbal/content/kulliyat.xml"
+  ],
+  "stats": {
+    "source": {
+      "poems": 1254,
+      "bayt": 9483,
+      "misra": 18940,
+      "stanza": 262,
+      "paragraphs": 38,
+      "hashiya": 52,
+      "sections": 46,
+      "diwans": 4,
+      "notes": 0,
+      "couplets": 0
+    },
+    "tei": {
+      "diwans": 4,
+      "sections": 23,
+      "poems": 627,
+      "stanzas": 730,
+      "couplets": 4741,
+      "lines": 9469,
+      "paragraphs": 32,
+      "notes": 27
+    },
+    "total_files": 51,
+    "trimmed_count": 0,
+    "orthographic_audit": {
+      "urdu_letters": {
+        "YEH BARREE": 12522,
+        "HEH GOAL": 16984,
+        "CHEH": 1468,
+        "PEH": 2905,
+        "HEH DOCHASHMEE": 4315
+      },
+      "arabic_letters": {},
+      "diacritics": {
+        "KASRA": 6555,
+        "DAMMA": 4663,
+        "FATHA": 1479,
+        "SHADDA": 1227,
+        "SUKUN": 45,
+        "FATHATAN": 3
+      },
+      "zwnj": 25,
+      "takhallus_count": 59,
+      "takhallus_values": {
+        "اقبال": 59
+      },
+      "control_chars": {}
+    }
+  },
+  "trimmed_characters": [],
+  "orthographic_audit": {
+    "urdu_letters": {
+      "YEH BARREE": 12522,
+      "HEH GOAL": 16984,
+      "CHEH": 1468,
+      "PEH": 2905,
+      "HEH DOCHASHMEE": 4315
+    },
+    "arabic_letters": {},
+    "diacritics": {
+      "KASRA": 6555,
+      "DAMMA": 4663,
+      "FATHA": 1479,
+      "SHADDA": 1227,
+      "SUKUN": 45,
+      "FATHATAN": 3
+    },
+    "zwnj": 25,
+    "takhallus": {
+      "اقبال": 59
+    },
+    "control_chars": {}
+  }
+}

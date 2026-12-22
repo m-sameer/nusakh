@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Temporary files
+*.log
+*.bak
+
+# Schemas (downloaded temporarily for validation)
+schemas/*.rng
+schemas/*.rnc
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,106 @@
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+    HEREUNDER.
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights (defined below) upon the creator
+and subsequent owner(s) (each and all, an "owner") of an original work of
+authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for
+the purpose of contributing to a commons of deliberate, publicly available
+works and information that can be freely copied, modified, distributed,
+and performed without permission under applicable copyright law.
+
+The purpose of this Creative Commons CC0 1.0 Universal Public Domain
+Dedication is to enable persons to waive all their copyright and related
+rights in a Work and dedicate it to the public domain, thereby enabling
+others to freely use the Work for any purpose, including commercial
+purposes, without asking permission.
+
+CC0 1.0 Universal Public Domain Dedication
+
+Creative Commons has drafted this CC0 1.0 Universal Public Domain Dedication
+to enable owners of copyright and related rights to waive those rights and
+dedicate their Works to the public domain.
+
+CC0 is a legal tool for waiving copyright and related rights in a Work.
+It is not a license. A license is used when an owner wishes to retain
+copyright while granting permissions to others to use the Work under
+certain conditions. CC0 is used when an owner wishes to waive all rights
+and dedicate the Work to the public domain.
+
+Waiver
+
+The owner of a Work, using CC0, hereby waives all copyright and related
+rights in the Work, to the fullest extent permitted by applicable law.
+
+This waiver covers:
+
+1. Copyright and related rights, including:
+   - The right to reproduce, distribute, publicly perform, publicly display,
+     and make derivative works of the Work
+   - Moral rights, including the right of attribution and the right of
+     integrity
+   - Database rights (sui generis rights)
+   - Neighboring rights (performers' rights, phonogram producers' rights,
+     broadcasting organizations' rights)
+
+2. Any other rights that may apply to the Work under applicable law
+
+The waiver applies worldwide and covers the entire duration of the rights.
+
+License
+
+If the waiver is not effective for any reason, the owner hereby grants
+everyone a perpetual, irrevocable, worldwide, non-exclusive, royalty-free
+license to use the Work in any way, for any purpose, including commercial
+purposes.
+
+This license covers:
+
+1. Reproduction, distribution, public performance, public display, and
+   creation of derivative works
+2. Any other use of the Work
+
+The license is non-exclusive and royalty-free. It cannot be revoked.
+
+No Endorsement
+
+The owner does not endorse any use of the Work or any derivative works.
+No trademark rights are granted.
+
+Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS
+IN THE WORK.
+
+Limitation of Liability
+
+Except as required by applicable law, the owner of the Work shall not be
+liable for any damages arising from the use of the Work.
+
+Additional Terms
+
+This CC0 1.0 Universal Public Domain Dedication is governed by the laws
+of the jurisdiction in which the owner is domiciled, unless otherwise
+specified.
+
+For more information:
+https://creativecommons.org/publicdomain/zero/1.0/

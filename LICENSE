@@ -1,0 +1,51 @@
+# Dual Licensing for urdu-poetry-tei
+
+This repository uses a dual-licensing structure to respect the public domain status
+of classical Urdu poetry while providing clear terms for the digital editions and
+conversion tooling.
+
+## Original Poetry (Public Domain)
+
+The original Urdu poetry by **Mirza Asadullah Khan Ghalib** (d. 1869) and
+**Allama Muhammad Iqbal** (d. 1938) is in the **public domain** in Pakistan:
+- Ghalib's poetry: Public domain worldwide (life + 150+ years)
+- Iqbal's poetry: Public domain in Pakistan per Copyright Ordinance 1962 (life + 50 years)
+
+## TEI-P5 XML Editions, Conversion Logs, and Derived JSONL Corpora
+
+The TEI-P5 XML editions (`corpora/*/tei/*.xml`), conversion logs
+(`corpora/*/tei/conversion-log.json`), and derived JSONL corpora
+(`corpora/*/derived/*.jsonl`) are dedicated to the public domain under the
+**Creative Commons CC0 1.0 Universal** license.
+
+See [`LICENSES/CC0-1.0.txt`](LICENSES/CC0-1.0.txt) for the full license text.
+
+## Conversion, Export, and Validation Scripts
+
+The conversion pipeline, export scripts, and validation tooling (`scripts/**`,
+`.github/**`) are licensed under the **MIT License**.
+
+See [`LICENSES/MIT.txt`](LICENSES/MIT.txt) for the full license text.
+
+---
+
+## Summary
+
+| Component                              | License        |
+|----------------------------------------|----------------|
+| Original poetry (Ghalib, Iqbal)        | Public Domain  |
+| TEI-P5 XML editions                    | CC0 1.0        |
+| Conversion logs                        | CC0 1.0        |
+| Derived JSONL corpora                  | CC0 1.0        |
+| Scripts (export, validate, CI/CD)      | MIT            |
+
+## Attribution
+
+While not legally required for public domain or CC0 materials, scholarly attribution
+is expected:
+
+- **Kulliyat-e-Ghalib**: Collated by Juweria Riaz Masood, based on the UrduWeb
+  Nuskha-e UrduWeb (2006–2008) volunteer collation (Ijaz Ubaid, Juweria Masood,
+  et al.), sourced from saadatm/ghalib.
+- **Kulliyat-e-Iqbal**: Iqbal Academy Pakistan standard edition.
+- **TEI-P5 conversion**: Mohammad Sameer, Universität Osnabrück.
