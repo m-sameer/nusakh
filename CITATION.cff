@@ -1,7 +1,7 @@
 # CITATION.cff — Cite this dataset
 # After v1.0.0 is published on Zenodo, paste the Concept DOI below
 # cff-version: 1.2.0
-# doi: 10.5281/zenodo.XXXXXXX  # ← Replace with Zenodo Concept DOI after v1.0.0
+doi: 10.5281/zenodo.25534149
 
 cff-version: 1.2.0
 type: dataset

@@ -324,7 +324,7 @@ See `LICENSE`, `LICENSES/CC0-1.0.txt`, and `LICENSES/MIT.txt` for full license t
   year      = {2026},
   publisher = {Zenodo},
   version   = {v1.0.0},
-  doi       = {10.5281/zenodo.XXXXXXX},
+  doi       = {10.5281/zenodo.25534149},
   url       = {https://github.com/m-sameer/nusakh},
   note      = {Kulliyat-e-Ghalib source: Saadat Matin (saadatm/ghalib); Kulliyat-e-Iqbal source: Iqbal Academy Pakistan}
 }
@@ -520,7 +520,8 @@ print(f"- **Iqbal JSONL SHA-256:** `{manifest['corpora']['iqbal']['jsonl_sha256'
 **Last Generated:** <!--[[[cog
 from datetime import datetime
 print(datetime.now().strftime("%Y-%m-%d %H:%M:%S UTC"))
-]]]--><!--[[[end]]]-->
+]]]-->
+<!--[[[end]]]-->
 
 > This README is **dynamically generated** using [cogapp](https://pypi.org/project/cogapp/).  
 > To regenerate: `cog -r README.md`

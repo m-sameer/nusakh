@@ -49,7 +49,10 @@ Both corpora preserve Urdu Unicode verbatim—including diacritics (aerab), izaf
 
 **License:** CC0 1.0 (data), MIT (scripts)""",
             "publication_date": "2026-12-22",
-            "publication_type": "dataset",
+            "resource_type": {
+                "type": "dataset",
+                "title": "Dataset"
+            },
             "language": "urd",
             "keywords": [
                 "Urdu poetry",
@@ -109,29 +112,58 @@ Both corpora preserve Urdu Unicode verbatim—including diacritics (aerab), izaf
     return deposition
 
 def upload_files(deposition_id, files_to_upload):
-    """Upload files to the deposition."""
+    """Upload files to the deposition with retry logic."""
     print(f"\nUploading {len(files_to_upload)} files...")
+    
+    failed_uploads = []
     
     for file_path in files_to_upload:
         filename = file_path.name
-        print(f"  Uploading: {filename}...")
+        max_retries = 3
+        success = False
         
-        with open(file_path, 'rb') as f:
-            files = {'file': f}
-            data = {'name': filename}
-            response = requests.post(
-                f"{ZENODO_API}/deposit/depositions/{deposition_id}/files",
-                files=files,
-                data=data,
-                headers=HEADERS
-            )
+        for attempt in range(max_retries):
+            print(f"  Uploading: {filename} (attempt {attempt+1}/{max_retries})...")
+            
+            try:
+                with open(file_path, 'rb') as f:
+                    files = {'file': f}
+                    data = {'name': filename}
+                    response = requests.post(
+                        f"{ZENODO_API}/deposit/depositions/{deposition_id}/files",
+                        files=files,
+                        data=data,
+                        headers=HEADERS,
+                        timeout=120  # 2 minute timeout
+                    )
+                
+                if response.status_code == 201:
+                    print(f"  ✅ Uploaded: {filename}")
+                    success = True
+                    break
+                elif response.status_code in [504, 503, 502]:
+                    print(f"  ⚠️  Timeout/Server error, retrying...")
+                    import time
+                    time.sleep(5 * (attempt + 1))  # Exponential backoff
+                else:
+                    print(f"  ❌ Failed: {response.status_code} - {response.text[:200]}")
+                    break
+            except requests.exceptions.Timeout:
+                print(f"  ⚠️  Connection timeout, retrying...")
+                import time
+                time.sleep(5 * (attempt + 1))
+            except Exception as e:
+                print(f"  ❌ Error: {e}")
+                break
         
-        if response.status_code != 201:
-            print(f"  ❌ Failed to upload {filename}: {response.status_code}")
-        else:
-            print(f"  ✅ Uploaded: {filename}")
+        if not success:
+            failed_uploads.append(filename)
     
-    return True
+    if failed_uploads:
+        print(f"\n⚠️  Failed uploads: {failed_uploads}")
+        print(f"   You can manually upload these files at: https://zenodo.org/deposit/{deposition_id}")
+    
+    return len(failed_uploads) == 0
 
 def publish_deposition(deposition_id):
     """Publish the deposition."""
