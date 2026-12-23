@@ -37,4 +37,4 @@ Version 1.0.0 of this corpus is defective. The converter discarded any text that
 
 ## 1.0.0 (2026-12-22)
 
-First release. Superseded.
+First release. Withdrawn from Zenodo on 23 December 2026 because of the text loss in the Iqbal corpus. Its DOI, 10.5281/zenodo.25534149, now leads to a notice of deletion.

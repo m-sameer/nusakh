@@ -10,13 +10,6 @@ authors:
     affiliation: Universität Osnabrück
 abstract: >-
   TEI P5 encodings, with derived line-level JSONL, of two published digital texts: Kulliyat-e-Ghalib, from the web edition saadatm/ghalib (text collated by Juweria Riaz Masood, with contributions by Ijaz Ubaid and Urdu Mahfil volunteers), and Kulliyat-e-Iqbal, from e-text no. 2332 of the Iqbal Cyber Library (Iqbal Academy Pakistan). The conversion is scripted and can be repeated from the sources. The texts have not been collated anew against printed editions or manuscripts. Version 1.0.0 of the Iqbal corpus lost text in 59 verse lines and omitted 4 verse lines and 106 labels; it should not be used.
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.25534148
-    description: All versions
-  - type: doi
-    value: 10.5281/zenodo.25534149
-    description: Version 1.0.0 (superseded; the Iqbal corpus is defective)
 repository-code: https://github.com/m-sameer/nusakh
 license:
   - CC0-1.0
