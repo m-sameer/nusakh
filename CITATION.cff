@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this dataset and the source editions listed under references."
 type: dataset
 title: "nusakh (نسخ): TEI P5 Corpora of Urdu Poetry — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
-version: 1.1.0.dev0
+version: 1.1.0
+date-released: 2026-12-23
 authors:
   - family-names: Sameer
     given-names: Mohammad
