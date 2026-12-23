@@ -1,22 +1,5 @@
-# OCR Processing Dependencies
-# Install with: pip3 install -r requirements-ocr.txt
-
-# PDF rendering (choose one)
-PyMuPDF>=1.23.0        # Faster, no external dependencies (recommended)
-# pdf2image>=1.16.0    # Alternative, requires poppler: brew install poppler
-
-# Image processing
-Pillow>=10.0.0         # Required for image manipulation
-opencv-python>=4.8.0   # Optional, for deskewing (requires numpy)
-numpy>=1.24.0          # Required by OpenCV
-
-# OCR engine
-kraken>=5.0.0          # Kraken OCR engine
-
-# Optional: GPU support for Kraken (requires CUDA)
-# kraken[gpu]>=5.0.0
-
-# Notes:
-# - PyMuPDF is recommended over pdf2image (no poppler dependency)
-# - OpenCV is optional, only needed for --deskew option
-# - Kraken can be installed separately if you prefer
+# For preparing page images. Kraken runs in its own environment (docs/OCR-WORKFLOW.md).
+PyMuPDF>=1.23
+Pillow>=10.0
+numpy>=1.24
+opencv-python>=4.8   # only for prepare_pages.py --deskew

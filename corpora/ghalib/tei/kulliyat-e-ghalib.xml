@@ -41,7 +41,7 @@
         </respStmt>
       </titleStmt>
       <editionStmt>
-        <edition xml:lang="en">TEI-P5 Digital Critical Edition converted deterministically from saadatm/ghalib (commit 03fcabc).</edition>
+        <edition xml:lang="en">TEI P5 encoding of the collated text and notes published in saadatm/ghalib (commit 03fcabc).</edition>
       </editionStmt>
       <publicationStmt>
         <publisher xml:lang="en">Kulliyat-e Ghalib TEI-P5 Edition Project</publisher>

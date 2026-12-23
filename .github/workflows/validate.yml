@@ -1,68 +1,40 @@
-name: Validate TEI-P5 Corpora
+name: Validate
 
 on:
   push:
     branches: [main]
     tags: ['v*']
   pull_request:
-    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   validate:
     runs-on: ubuntu-latest
-    
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
-    
-    - name: Set up Python
-      uses: actions/setup-python@v5
-      with:
-        python-version: '3.12'
-    
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install lxml pyyaml cffconvert
-    
-    - name: Download TEI-P5 RelaxNG schema
-      run: |
-        mkdir -p schemas
-        # Try primary source (TEIC GitHub)
-        curl -fL -o schemas/tei_all.rng \
-          https://raw.githubusercontent.com/TEIC/TEI/refs/heads/dev/P5/tei_all.rng || \
-        # Fallback to TEI-C website
-        curl -fL -o schemas/tei_all.rng \
-          https://www.tei-c.org/release/xml/tei/tei_all.rng || \
-        echo "Warning: Could not download schema, skipping RelaxNG validation"
-    
-    - name: Validate .zenodo.json
-      run: python -m json.tool .zenodo.json > /dev/null
-    
-    - name: Validate manifest.json
-      run: python -m json.tool manifest.json > /dev/null
-    
-    - name: Validate CITATION.cff
-      run: cffconvert --validate
-    
-    - name: Export JSONL (determinism check)
-      run: |
-        python scripts/export_jsonl.py
-        python scripts/export_jsonl.py --check
-    
-    - name: Update manifest and verify checksums
-      run: python scripts/export_jsonl.py --update-manifest
-    
-    - name: Run TEI-P5 validation suite
-      run: |
-        if [ -f schemas/tei_all.rng ] && [ -s schemas/tei_all.rng ]; then
-          python scripts/validate_tei.py --schema schemas/tei_all.rng
-        else
-          echo "Schema not available, running validation without RelaxNG"
-          python scripts/validate_tei.py
-        fi
-    
-    - name: Verify JSONL line counts
-      run: |
-        echo "Ghalib JSONL lines: $(wc -l < corpora/ghalib/derived/kulliyat-e-ghalib.jsonl)"
-        echo "Iqbal JSONL lines: $(wc -l < corpora/iqbal/derived/kulliyat-e-iqbal.jsonl)"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Fetch the pinned Ghalib source
+        run: python -m nusakh fetch
+      # Read-only: compares the committed files with fresh builds and never rewrites them.
+      - name: Validate
+        run: python -m nusakh validate
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Check release conditions
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: python -m nusakh validate --release
+
+  citation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install cffconvert==2.0.0
+      - run: cffconvert --validate

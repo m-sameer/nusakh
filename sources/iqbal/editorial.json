@@ -1,0 +1,54 @@
+{
+  "note": "Editorial decisions applied by nusakh/iqbal/to_tei.py. No reading is changed here.",
+  "divided_couplets": [
+    {
+      "initial": "bal-e-jibril-bj-manzumat-024-c3473",
+      "final": "bal-e-jibril-bj-manzumat-024-c3474",
+      "reason": "Jibril speaks the first hemistich and Iblis the second; same metre and rhyme (bu / arzu)."
+    },
+    {
+      "initial": "zarb-e-kalim-zk-islam-043-c3831",
+      "final": "zarb-e-kalim-zk-islam-043-c3832",
+      "reason": "Yazdan asks 'before the refusal or after?' and Iblis answers 'after'; one couplet divided between two speakers."
+    }
+  ],
+  "separated_poems": [
+    {
+      "id": "bal-e-jibril-bj-rubaiyat-toc01",
+      "subtype": "rubai",
+      "after_poem": "bal-e-jibril-bj-ghazal-1-002",
+      "couplets": [
+        "bal-e-jibril-bj-ghazal-1-002-c2484",
+        "bal-e-jibril-bj-ghazal-1-002-c2485"
+      ],
+      "reason": "No. 1 of the quatrains in the table of contents of the e-text. It is printed after ghazal 2 without a heading, in another metre and rhyme."
+    },
+    {
+      "id": "bal-e-jibril-bj-rubaiyat-toc02",
+      "subtype": "rubai",
+      "after_poem": "bal-e-jibril-bj-ghazal-1-005",
+      "couplets": [
+        "bal-e-jibril-bj-ghazal-1-005-c2505",
+        "bal-e-jibril-bj-ghazal-1-005-c2506"
+      ],
+      "reason": "No. 2 of the quatrains in the table of contents of the e-text. It is printed after ghazal 5 without a heading, in another metre and rhyme."
+    }
+  ],
+  "restored_notes": [
+    {
+      "poem": "bang-e-dra-bd-1-nazm-004",
+      "text": "ویمر: جرمنی کا مشہور شاعر گوئٹے اس جگہ مدفون ہے",
+      "reason": "Line 11285 of the e-text; the segmentation rules missed it."
+    }
+  ],
+  "restored_headnotes": [
+    {
+      "poem": "bal-e-jibril-bj-ghazal-2-001",
+      "text": [
+        "ا علیٰحضرت شہید امیرالمومنین نادر شاہ غازی رحمتہ اﷲ علیہ کے لطف و کرم سے نومبر۱۹۳۳ء میں مصنّف کو حکیم سنائی غزنوی ؒکے مزارِ مقدس کی زیارت نصیب ہوئی۔ یہ چند افکارِ پریشاں جن میں حکیم ہی کے ایک مشہور قصیدے کی پیروی کی گئی ہے، اس روزِ سعید کی یادگار میں سپرد قلم کیے گئے:",
+        "’ ما از پیٔ سنائی ؔو عطّارؔ آمدیم‘"
+      ],
+      "reason": "Lines 6112-6113 of the e-text, Iqbal's headnote; the segmentation rules missed it."
+    }
+  ]
+}

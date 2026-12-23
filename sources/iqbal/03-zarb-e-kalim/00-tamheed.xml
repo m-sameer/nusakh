@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="zk-tamheed" genre="nazm" xml:lang="ur">
+  <heading role="title">تمہید</heading>
+  <poem id="zk-tamheed-p001" genre="nazm">
+    <heading role="title">اعلیٰحضرت نوّاب سر حمید اﷲ خاں فرمانروائے بھوپال کی خدمت میں</heading>
+    <bayt>
+      <misra pos="1">زمانہ با اُمَمِ ایشیا چہ کرد و کند</misra>
+      <misra pos="2">کسے نہ بود کہ ایں داستاں فرو خواند</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تو صاحبِ نظری آنچہ در ضمیرِ من است</misra>
+      <misra pos="2">دل تو بیند و اندیشۀ تو می داند</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بگیر ایں ہمہ سرمایۀ بہار از من</misra>
+      <misra pos="2">’کہ گُل بدستِ تو از شاخِ تازہ تر ماند‘</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-tamheed-p002" genre="nazm">
+    <heading role="title">ناظرین سے</heading>
+    <bayt>
+      <misra pos="1">جب تک نہ زندگی کے حقائق پہ ہو نظر</misra>
+      <misra pos="2">تیرا زُجاج ہو نہ سکے گا حریفِ سنگ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہ زورِ دست و ضربتِ کاری کا ہے مقام</misra>
+      <misra pos="2">میدانِ جنگ میں نہ طلب کر نوائے چنگ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خُونِ دل و جگر سے ہے سرمایۀ حیات</misra>
+      <misra pos="2">فطرت، لہُو ترنگ، ہے غافل! نہ، جل ترنگ</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-tamheed-p003" genre="nazm">
+    <heading role="title">تمہید</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">نہ دیر میں نہ حرم میں خودی کی بیداری</misra>
+        <misra pos="2">کہ خاوراں میں ہے قوموں کی رُوح تریاکی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اگر نہ سہل ہوں تجھ پر زمیں کے ہنگامے</misra>
+        <misra pos="2">بُری ہے مستیِ اندیشہ ہائے افلاکی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تری نجات غمِ مرگ سے نہیں ممکن</misra>
+        <misra pos="2">کہ تُو خودی کو سمجھتا ہے پیکرِ خاکی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">زمانہ اپنے حوادث چھُپا نہیں سکتا</misra>
+        <misra pos="2">ترا حِجاب ہے قلب و نظر کی ناپاکی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">عطا ہُوا خس و خاشاکِ ایشیا مجھ کو</misra>
+        <misra pos="2">کہ میرے شُعلے میں ہے سرکشی و بے باکی!</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(۲)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">ترا گُناہ ہے <takhallus>اقبالؔ</takhallus>! مجلس آرائی</misra>
+        <misra pos="2">اگرچہ تُو ہے مثالِ زمانہ کم پیوند</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جو کوکنار کے خُوگر تھے، اُن غریبوں کو</misra>
+        <misra pos="2">تری نَوا نے دیا ذوقِ جذبہ ہائے بلند</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تڑپ رہے ہیں فضاہائے نیلگوں کے لیے</misra>
+        <misra pos="2">وہ پَر شکستہ کہ صحنِ سرا میں تھے خورسند</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تری سزا ہے نوائے سَحر سے محرومی</misra>
+        <misra pos="2">مقامِ شوق و سروُر و نظر سے محرومی</misra>
+      </bayt>
+    </stanza>
+  </poem>
+</section>

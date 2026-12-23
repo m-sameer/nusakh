@@ -1,49 +1,20 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
 .venv/
 venv/
-ENV/
-env/
-*.egg-info/
-dist/
-build/
-*.egg
-
-# IDE
+.DS_Store
 .idea/
 .vscode/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-*.tmp
-
-# Temporary files
 *.log
-*.bak
-
-# Schemas (downloaded temporarily for validation)
-schemas/*.rng
-schemas/*.rnc
-
-# Test artifacts
-.pytest_cache/
+*.tmp
 .coverage
-htmlcov/
 
-# Local browser (not for repository)
-*.html
-!README.md
+# Fetched or restricted sources (docs/PROVENANCE.md)
+sources/ghalib/upstream/
+sources/iqbal/raw/
 
-# Generator scripts
-generate_browser.py
-
-# OCR workspace (raw PDFs, images, draft outputs - not for repository)
+# OCR working files: scans, drafts, models
 ocr-workspace/
+
+# Local reading copy
+/urdu-poetry-browser-offline.html

@@ -1,9 +1,9 @@
 {
-  "title": "nusakh (نسخ): Classical Urdu Poetry TEI-P5 Corpora — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal",
+  "title": "nusakh (نسخ): TEI P5 Corpora of Urdu Poetry — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal",
+  "version": "1.1.0.dev0",
   "upload_type": "dataset",
   "language": "urd",
   "access_right": "open",
-  "license": "cc-zero",
   "creators": [
     {
       "name": "Sameer, Mohammad",
@@ -23,21 +23,15 @@
     {
       "name": "Mateen, Saadat",
       "type": "DataCurator"
-    },
-    {
-      "name": "Iqbal Academy Pakistan",
-      "type": "Other"
     }
   ],
   "keywords": [
     "Urdu poetry",
-    "TEI-P5",
-    "Digital Humanities",
+    "TEI P5",
+    "digital humanities",
     "Mirza Ghalib",
-    "Allama Iqbal",
-    "Computational Prosody",
-    "Aruuz",
-    "Corpus Linguistics"
+    "Muhammad Iqbal",
+    "corpus linguistics"
   ],
   "related_identifiers": [
     {
@@ -46,10 +40,12 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://www.allamaiqbal.com/newworks/en/index.php",
+      "identifier": "https://iqbalcyberlibrary.net/txt/2332.txt",
       "relation": "isDerivedFrom",
       "scheme": "url"
     }
   ],
-  "description": "This dataset contains two deterministic TEI-P5 digital editions of classical Urdu poetry: (1) Kulliyat-e-Ghalib, collated by Juweria Riaz Masood from the saadatm/ghalib project (based on the 2006–2008 UrduWeb Nuskha-e UrduWeb collation), and (2) Kulliyat-e-Iqbal, from the Iqbal Academy Pakistan standard edition. Both corpora preserve Urdu Unicode verbatim—including diacritics (aerab), izafat, ZWNJ (U+200C), and Perso-Arabic characters (ک, ی, ے)—with zero LLM transcription or manual text modification. The TEI-P5 XML files include critical apparatus (<app>, <note>, <rdg>) for variant readings. Derived JSONL corpora provide line-level access for computational analysis. Conversion was performed deterministically via Python scripts (scripts/export_jsonl.py, scripts/validate_tei.py); AI coding assistance was used transparently for script development only."
+  "notes": "Licences differ by component; see docs/RIGHTS.md. The poems are in the public domain; the prefaces of the Iqbal source edition are in copyright and are not included.",
+  "description": "TEI P5 encodings, with derived line-level JSONL, of two published digital texts: Kulliyat-e-Ghalib, from the web edition saadatm/ghalib (text collated by Juweria Riaz Masood, with contributions by Ijaz Ubaid and Urdu Mahfil volunteers), and Kulliyat-e-Iqbal, from e-text no. 2332 of the Iqbal Cyber Library (Iqbal Academy Pakistan). The conversion is scripted and can be repeated from the sources. The texts have not been collated anew against printed editions or manuscripts. Version 1.0.0 of the Iqbal corpus lost text in 59 verse lines and omitted 4 verse lines and 106 labels; it should not be used.",
+  "license": "cc-zero"
 }

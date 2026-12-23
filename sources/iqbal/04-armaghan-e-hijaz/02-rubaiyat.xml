@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="ah-rubaiyat" genre="rubaiyat" xml:lang="ur">
+  <heading role="title">رُباعیات</heading>
+  <poem id="ah-rubaiyat-p001" genre="rubai">
+    <bayt>
+      <misra pos="1">مری شاخِ اَمل کا ہے ثمر کیا</misra>
+      <misra pos="2">تری تقدیر کی مجھ کو خبر کیا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کلی گُل کی ہے محتاجِ کشود آج</misra>
+      <misra pos="2">نسیمِ صبحِ فردا پر نظر کیا!</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p002" genre="rubai">
+    <bayt>
+      <misra pos="1">فراغت دے اُسے کارِ جہاں سے</misra>
+      <misra pos="2">کہ چھُوٹے ہر نفَس کے امتحاں سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہُوا پِیری سے شیطاں کُہنہ اندیش</misra>
+      <misra pos="2">گُناہِ تازہ تر لائے کہاں سے!</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p003" genre="rubai">
+    <bayt>
+      <misra pos="1">دِگرگُوں عالمِ شام و سَحر کر</misra>
+      <misra pos="2">جہانِ خشک و تر زیر و زبر کر</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">رہے تیری خدائی داغ سے پاک</misra>
+      <misra pos="2">مرے بے ذوق سجدوں سے حذَر کر</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p004" genre="rubai">
+    <bayt>
+      <misra pos="1">غریبی میں ہُوں محسودِ امیری</misra>
+      <misra pos="2">کہ غیرت مند ہے میری فقیری</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حذر اُس فقر و درویشی سے، جس نے</misra>
+      <misra pos="2">مسلماں کو سِکھا دی سر بزیری!</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p005" genre="rubai">
+    <bayt>
+      <misra pos="1">خرد کی تنگ دامانی سے فریاد</misra>
+      <misra pos="2">تجلّی کی فراوانی سے فریاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گوارا ہے اسے نظّارۀ غیر</misra>
+      <misra pos="2">نِگہ کی نا مسلمانی سے فریاد!</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p006" genre="rubai">
+    <bayt>
+      <misra pos="1">کہا <takhallus>اقبالؔ</takhallus> نے شیخِ حرم سے</misra>
+      <misra pos="2">تہِ محرابِ مسجد سو گیا کون</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نِدا مسجد کی دیواروں سے آئی</misra>
+      <misra pos="2">فرنگی بُت کدے میں کھو گیا کون؟</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p007" genre="rubai">
+    <bayt>
+      <misra pos="1">کُہن ہنگامہ ہائے آرزو سرد</misra>
+      <misra pos="2">کہ ہے مردِ مسلماں کا لہُو سرد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بُتوں کو میری لادینی مبارک</misra>
+      <misra pos="2">کہ ہے آج آتشِ ’اَللہ ھُو، سرد</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p008" genre="rubai">
+    <bayt>
+      <misra pos="1">حدیثِ بندۀ مومن دل آویز</misra>
+      <misra pos="2">جِگر پُرخوں، نفَس روشن، نِگہ تیز</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میَسّر ہو کسے دیدار اُس کا</misra>
+      <misra pos="2">کہ ہے وہ رونقِ محفل کم آمیز</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p009" genre="rubai">
+    <bayt>
+      <misra pos="1">تمیزِ خار و گُل سے آشکارا</misra>
+      <misra pos="2">نسیمِ صُبح کی رَوشن ضمیری</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حفاظت پھُول کی ممکن نہیں ہے</misra>
+      <misra pos="2">اگر کانٹے میں ہو خُوئے حریری</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p010" genre="rubai">
+    <bayt>
+      <misra pos="1">نہ کر ذکرِ فراق و آشنائی</misra>
+      <misra pos="2">کہ اصلِ زندگی ہے خود نُمائی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ دریا کا زیاں ہے، نے گُہر کا</misra>
+      <misra pos="2">دلِ دریا سے گوہر کی جُدائی</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p011" genre="rubai">
+    <bayt>
+      <misra pos="1">ترے دریا میں طوفاں کیوں نہیں ہے</misra>
+      <misra pos="2">خودی تیری مسلماں کیوں نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">عبَث ہے شکوۀ تقدیرِ یزداں</misra>
+      <misra pos="2">تو خود تقدیرِ یزداں کیوں نہیں ہے؟</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p012" genre="rubai">
+    <bayt>
+      <misra pos="1">خِرد دیکھے اگر دل کی نگہ سے</misra>
+      <misra pos="2">جہاں رَوشن ہے نُورِ ’لا اِلہ‘ سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">فقط اک گردشِ شام و سحر ہے</misra>
+      <misra pos="2">اگر دیکھیں فروغِ مہر و مہ سے</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-rubaiyat-p013" genre="rubai">
+    <bayt>
+      <misra pos="1">کبھی دریا سے مثلِ موج ابھر کر</misra>
+      <misra pos="2">کبھی دریا کے سینے میں اُتر کر</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کبھی دریا کے ساحل سے گزر کر</misra>
+      <misra pos="2">مقام اپنی خودی کا فاش تر کر!</misra>
+    </bayt>
+  </poem>
+</section>

@@ -1,0 +1,438 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="bd-zarifana" genre="zarifana" xml:lang="ur">
+  <heading role="title">ظریفانہ</heading>
+  <poem id="bd-zarifana-p001" genre="zarifana">
+    <bayt>
+      <misra pos="1">مشرق میں اصول دین بن جاتے ہیں</misra>
+      <misra pos="2">مغرب میں مگر مشین بن جاتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">رہتا نہیں ایک بھی ہمارے پلّے</misra>
+      <misra pos="2">واں ایک کے تین تین بن جاتے ہیں</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p002" genre="zarifana">
+    <bayt>
+      <misra pos="1">لڑکیاں پڑھ رہی ہیں انگریزی</misra>
+      <misra pos="2">ڈھُونڈ لی قوم نے فلاح کی راہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">روشِ مغربی ہے مدِّنظر</misra>
+      <misra pos="2">وضعِ مشرق کو جانتے ہیں گُناہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہ ڈراما دِکھائے گا کیا سِین</misra>
+      <misra pos="2">پردہ اُٹھنے کی منتظرِ ہے نگاہ</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p003" genre="zarifana">
+    <bayt>
+      <misra pos="1">شیخ صاحب بھی تو پردے کے کوئی حامی نہیں</misra>
+      <misra pos="2">مفت میں کالج کے لڑکے ان سے بدظن ہو گئے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">وعظ میں فرما دیا کل آپ نے یہ صاف صاف</misra>
+      <misra pos="2">“پروہ آخر کس سے ہو جب مرد ہی زن ہو گئے”</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p004" genre="zarifana">
+    <bayt>
+      <misra pos="1">یہ کوئی دن کی بات ہے اے مردِ ہوش مند!</misra>
+      <misra pos="2">غیرت نہ تجھ میں ہو گی، نہ زن اوٹ چاہے گی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">آتا ہے اب وہ دَور کہ اولاد کے عوض</misra>
+      <misra pos="2">کونسل کی ممبری کے لیے ووٹ چاہے گی</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p005" genre="zarifana">
+    <bayt>
+      <misra pos="1">تعلیمِ مغربی ہے بہت جُرأت آفریں</misra>
+      <misra pos="2">پہلا سبق ہے، بیٹھ کے کالج میں مار ڈِینگ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بستے ہیں ہند میں جو خریدار ہی فقط</misra>
+      <misra pos="2">آغا بھی لے کے آتے ہیں اپنے وطن سے ہِینگ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میرا یہ حال، بُوٹ کی ٹو چاٹتا ہوں میں</misra>
+      <misra pos="2">اُن کا یہ حکم، دیکھ! مرے فرش پر نہ رِینگ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کہنے لگے کہ اُونٹ ہے بھدّا سا جانور</misra>
+      <misra pos="2">اچھی ہے گائے، رکھتی ہے کیا نوک دار سِینگ</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p006" genre="zarifana">
+    <bayt>
+      <misra pos="1">کچھ غم نہیں جو حضرتِ واعظ ہیں تنگ دست</misra>
+      <misra pos="2">تہذیبِ نَو کے سامنے سر اپنا خم کریں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ردِّ جہاد میں تو بہت کچھ لِکھا گیا</misra>
+      <misra pos="2">تردیدِ حج میں کوئی رسالہ رقم کریں</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p007" genre="zarifana">
+    <bayt>
+      <misra pos="1">تہذیب کے مریض کو گولی سے فائدہ!</misra>
+      <misra pos="2">دفعِ مَرض کے واسطے پِل پیش کیجیے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تھے وہ بھی دن کہ خدمتِ استاد کے عوض</misra>
+      <misra pos="2">دل چاہتا تھا ہدیۀ دِل پیش کیجیے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بدلا زمانہ ایسا کہ لڑکا پس از سبَق</misra>
+      <misra pos="2">کہتا ہے ماسٹر سے کہ “بِل پیش کیجیے!”</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p008" genre="zarifana">
+    <bayt>
+      <misra pos="1">انتہا بھی اس کی ہے؟ آخر خریدیں کب تلک</misra>
+      <misra pos="2">چھتریاں، رُومال، مفلر، پیرہن جاپان سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اپنی غفلت کی یہی حالت اگر قائم رہی</misra>
+      <misra pos="2">آئیں گے غسّال کابل سے،کفن جاپان سے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p009" genre="zarifana">
+    <bayt>
+      <misra pos="1">ہم مشرق کے مسکینوں کا دل مغرب میں جا اٹکا ہے</misra>
+      <misra pos="2">واں کنڑ سب بلّوری ہیں یاں ایک پُرانا مٹکا ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اس دَور میں سب مٹ جائیں گے، ہاں! باقی وہ رہ جائے گا</misra>
+      <misra pos="2">جو قائم اپنی راہ پہ ہے اور پکّا اپنی ہَٹ کا ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اے شیخ و برہمن، سُنتے ہو! کیا اہلِ بصیرت کہتے ہیں</misra>
+      <misra pos="2">گردُوں نے کتنی بلندی سے ان قوموں کو دے پٹکا ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یا باہم پیار کے جلسے تھے، دستورِ محبت قائم تھا</misra>
+      <misra pos="2">یا بحث میں اُردو ہندی ہے یا قربانی یا جھٹکا ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p010" genre="zarifana">
+    <bayt>
+      <misra pos="1">“اصلِ شہود و شاہد و مشہود ایک ہے”</misra>
+      <misra pos="2">غالبؔ کا قول سچ ہے تو پھر ذکرِ غیر کیا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کیوں اے جنابِ شیخ! سُنا آپ نے بھی کچھ</misra>
+      <misra pos="2">کہتے تھے کعبے والوں سے کل اہلِ دَیر کیا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہم پُوچھتے ہیں مسلمِ عاشق مزاج سے</misra>
+      <misra pos="2">اُلفت بُتوں سے ہے تو بَرہمن سے بَیر کیا!</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p011" genre="zarifana">
+    <bayt>
+      <misra pos="1">ہاتھوں سے اپنے دامن دُنیا نکل گیا</misra>
+      <misra pos="2">رُخصت ہُوا دلوں سے خیالِ معاد بھی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">قانونِ وقف کے لیے لڑتے تھے شیخ جی</misra>
+      <misra pos="2">پُوچھو تو، وقف کے لیے ہے جائداد بھی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p012" genre="zarifana">
+    <bayt>
+      <misra pos="1">وہ مِس بولی اِرادہ خودکشی کا جب کِیا میں نے</misra>
+      <misra pos="2">مہذّب ہے تو اے عاشق! قدم باہر نہ دھر حد سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ جُرأت ہے، نہ خنجر ہے تو قصدِ خودکُشی کیسا</misra>
+      <misra pos="2">یہ مانا دردِ ناکامی گیا تیرا گزر حد سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کہا میں نے کہ اے جانِ جہاں کچھ نقد دِلوا دو</misra>
+      <misra pos="2">کرائے پر منگالوں گا کوئی افغان سرحد سے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p013" genre="zarifana">
+    <bayt>
+      <misra pos="1">ناداں تھے اس قدر کہ نہ جانی عرب کی قدر</misra>
+      <misra pos="2">حاصل ہوا یہی، نہ بچے مار پِیٹ سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مغرب میں ہے جہازِ بیاباں شُتَر کا نام</misra>
+      <misra pos="2">تُرکوں نے کام کچھ نہ لیا اس فلیِٹ سے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p014" genre="zarifana">
+    <bayt>
+      <misra pos="1">ہندوستاں میں جزوِ حکومت ہیں کونسلیں</misra>
+      <misra pos="2">آغاز ہے ہمارے سیاسی کمال کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہم تو فقیر تھے ہی، ہمارا تو کام تھا</misra>
+      <misra pos="2">سِیکھیں سلیقہ اب اُمَرا بھی ’سوال‘ کا</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p015" genre="zarifana">
+    <bayt>
+      <misra pos="1">ممبری امپِیریَل کونسل کی کچھ مشکل نہیں</misra>
+      <misra pos="2">ووٹ تو مِل جائیں گے، پیسے بھی دِلوائیں گے کیا؟</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میرزا غالبؔ خُدا بخشے، بجا فرما گئے</misra>
+      <misra pos="2">“ہم نے یہ ماناکہ دِلّی میں رہیں، کھائیں گے کیا؟”</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p016" genre="zarifana">
+    <bayt>
+      <misra pos="1">دلیلِ مہر و وفا اس سے بڑھ کے کیا ہوگی</misra>
+      <misra pos="2">نہ ہو حضور سے اُلفت تو یہ ستم نہ سہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مُصِر ہے حلقہ، کمیٹی میں کچھ کہیں ہم بھی</misra>
+      <misra pos="2">مگر رضائے کلکٹر کو بھانپ لیں تو کہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">سنَد تو لیجیے، لڑکوں کے کام آئے گی</misra>
+      <misra pos="2">وہ مہربان ہیں اب، پھر رہیں، رہیں نہ رہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">زمین پر تو نہیں ہندیوں کو جا ملتی</misra>
+      <misra pos="2">مگر جہاں میں ہیں خالی سمندروں کی تہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مثالِ کشتیِ بے حس مطیعِ فرماں ہیں</misra>
+      <misra pos="2">کہو تو بستۀ ساحل رہیں، کہو تو بہیں</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p017" genre="zarifana">
+    <bayt>
+      <misra pos="1">فرما رہے تھے شیخ طریقِ عمل پہ وعظ</misra>
+      <misra pos="2">کُفّار ہند کے ہیں تجارت میں سخت کوش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مُشرک ہیں وہ جو رکھتے ہیں مُشرک سے لین دین</misra>
+      <misra pos="2">لیکن ہماری قوم ہے محرومِ عقل و ہوش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ناپاک چیز ہوتی ہے کافر کے ہاتھ کی</misra>
+      <misra pos="2">سُن لے، اگر ہے گوش مُسلماں کا حق نیوش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اک بادہ کش بھی وعظ کی محفل میں تھا شریک</misra>
+      <misra pos="2">جس کے لیے نصیحتِ واعظ تھی بارِ گوش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کہنے لگا ستم ہے کہ ایسے قیود کی</misra>
+      <misra pos="2">پابند ہو تجارتِ سامانِ خورد و نوش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میں نے کہا کہ آپ کو مشکل نہیں کوئی</misra>
+      <misra pos="2">ہندوستاں میں ہیں کِلمہ گو بھی مے فروش</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p018" genre="zarifana">
+    <bayt>
+      <misra pos="1">دیکھئے چلتی ہے مشرق کی تجارت کب تک</misra>
+      <misra pos="2">شیشۀ دِیں کے عَوض جام و سبُو لیتا ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہے مداوائے جنُون نشترِ تعلیمِ جدید</misra>
+      <misra pos="2">میرا سرجن رگِ ملّت سے لہُو لیتا ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p019" genre="zarifana">
+    <bayt>
+      <misra pos="1">گائے اک روز ہوئی اُونٹ سے یوں گرمِ سخن</misra>
+      <misra pos="2">نہیں اک حال پہ دنیا میں کسی شے کو قرار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مَیں تو بدنام ہُوئی توڑ کے رسّی اپنی</misra>
+      <misra pos="2">سُنتی ہوں آپ نے بھی توڑکے رکھ دی ہے مہار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہند میں آپ تو از رُوئے سیاست ہیں اہم</misra>
+      <misra pos="2">ریل چلنے سے مگر دشتِ عرب میں بیکار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کل تلک آپ کو تھا گائے کی محفل سے حذَر</misra>
+      <misra pos="2">تھی لٹکتے ہُوئے ہونٹوں پہ صدائے زنہار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">آج یہ کیا ہے کہ ہم پر ہے عنایت اتنی</misra>
+      <misra pos="2">نہ رہا آئنۀ دل میں وہ دیرینہ غبار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جب یہ تقریر سُنی اونٹ نے، شرما کے کہا</misra>
+      <misra pos="2">ہے ترے چاہنے والوں میں ہمارا بھی شمار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">رشکِ صد غمزۀ اُشترُ ہے تری ایک کُلیل</misra>
+      <misra pos="2">ہم تو ہیں ایسی کُلیلوں کے پُرانے بیمار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ترے ہنگاموں کی تاثیر یہ پھیلی بَن میں</misra>
+      <misra pos="2">بے زبانوں میں بھی پیدا ہے مذاقِ گفتار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ایک ہی بَن میں ہے مدّت سے بسیرا اپنا</misra>
+      <misra pos="2">گرچہ کچھ پاس نہیں، چارا بھی کھاتے ہیں اُدھار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گوسفند و شُتَر و گاو و پلنگ و خِرلنگ</misra>
+      <misra pos="2">ایک ہی رنگ میں رنگیں ہوں تو ہے اپنا وقار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">باغباں ہو سبَق آموز جو یکرنگی کا</misra>
+      <misra pos="2">ہمزباں ہو کے رہیں کیوں نہ طیورِ گُلزار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">دے وہی جام ہمیں بھی کہ مناسب ہے یہی</misra>
+      <misra pos="2">تُو بھی سرشار ہو، تیرے رُفَقا بھی سرشار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">“دلقِ حافظؔ بچہ ارزد بہ میَش رنگیں کن</misra>
+      <misra pos="2">وانگہش مست و خراب از رہِ بازار بیار”</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p020" genre="zarifana">
+    <bayt>
+      <misra pos="1">رات مچھّر نے کہہ دیا مجھ سے</misra>
+      <misra pos="2">ماجرا اپنی ناتمامی کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مجھ کو دیتے ہیں ایک بُوند لہُو</misra>
+      <misra pos="2">صِلہ شب بھر کی تشنہ کامی کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اور یہ بِسوہ دار، بے زحمت</misra>
+      <misra pos="2">پی گیا سب لہُو اسامی کا</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p021" genre="zarifana">
+    <bayt>
+      <misra pos="1">یہ آیۀ نو، جیل سے نازل ہوئی مجھ پر</misra>
+      <misra pos="2">گیتا میں ہے قرآن تو قرآن میں گیتا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کیا خوب ہُوئی آشتیِ شیخ و بَرہمن</misra>
+      <misra pos="2">اس جنگ میں آخر نہ یہ ہارا نہ وہ جیتا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مندر سے تو بیزار تھا پہلے ہی سے ’بدری‘</misra>
+      <misra pos="2">مسجد سے نکلتا نہیں، ضدّی ہے مَسیتا‘</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p022" genre="zarifana">
+    <bayt>
+      <misra pos="1">جان جائے ہاتھ سے جائے نہ ست</misra>
+      <misra pos="2">ہے یہی اک بات ہر مذہب کا تت</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">چَٹّے بَٹّے ایک ہی تھیلی کے ہیں</misra>
+      <misra pos="2">ساہُو کاری، بِسوہ داری، سلطنت</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p023" genre="zarifana">
+    <bayt>
+      <misra pos="1">محنت و سرمایہ دنیا میں صف آرا ہو گئے</misra>
+      <misra pos="2">دیکھئے ہوتا ہے کس کس کی تمنّاؤں کا خُون</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حکمت و تدبیر سے یہ فتنۀ آشوب خیز</misra>
+      <misra pos="2">ٹل نہیں سکتا، وَقَدْ کُنْتُمْ بِہٖ تَسْتَعْجِلُوْنْ،</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">’کھُل گئے، یاجوج اور ماجوج کے لشکر تمام</misra>
+      <misra pos="2">چشمِ مسلم دیکھ لے تفسیرِ حرفِ ’یَنْسِلُوْنْ‘</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p024" genre="zarifana">
+    <bayt>
+      <misra pos="1">شام کی سرحد سے رُخصت ہے وہ رندِ لم یزل</misra>
+      <misra pos="2">رکھ کے میخانے کے سارے قاعدے بالائے طاق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہ اگر سچ ہے تو ہے کس درجہ عبرت کا مقام</misra>
+      <misra pos="2">رنگ اک پَل میں بدل جاتا ہے یہ نیلی رِواق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حضرتِ کرزن کو اب فکرِ مداوا ہے ضرور</misra>
+      <misra pos="2">حُکم برداری کے معدے میں ہے دردِ لایُطاق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">وفد ہندُستاں سے کرتے ہیں سرآغا خاں طلب</misra>
+      <misra pos="2">کیا یہ چُورن ہے پیٔ ہضمِ فلسطین و عراق؟</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p025" genre="zarifana">
+    <bayt>
+      <misra pos="1">تکرار تھی مزارع و مالک میں ایک روز</misra>
+      <misra pos="2">دونوں یہ کہہ رہے تھے، مرا مال ہے زمیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کہتا تھا وہ، کرے جو زراعت اُسی کا کھیت</misra>
+      <misra pos="2">کہتا تھا یہ کہ عقل ٹھکانے تری نہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">پُوچھا زمیں سے مَیں نے کہ ہے کس کا مال تُو</misra>
+      <misra pos="2">بولی مجھے تو ہے فقط اس بات کا یقیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مالک ہے یا مزارعِ شوریدہ حال ہے</misra>
+      <misra pos="2">جو زیرِ آسماں ہے، وہ دھَرتی کا مال ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p026" genre="zarifana">
+    <bayt>
+      <misra pos="1">اُٹھا کر پھینک دو باہر گلی میں</misra>
+      <misra pos="2">نئی تہذیب کے انڈے ہیں گندے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">الکشن، ممبری، کونسل، صدارت</misra>
+      <misra pos="2">بنائے خوب آزادی نے پھندے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میاں نجّار بھی چھیلے گئے ساتھ</misra>
+      <misra pos="2">نہایت تیز ہیں یورپ کے رندے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p027" genre="zarifana">
+    <bayt>
+      <misra pos="1">کارخانے کا ہے مالک مَردکِ ناکردہ کار</misra>
+      <misra pos="2">عیش کا پُتلا ہے، محنت ہے اسے ناسازگار</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حکم حق ہے لَیْسَ لِلْاِنْسَانِ اِلَّا مَاسَعیٰ</misra>
+      <misra pos="2">کھائے کیوں مزدور کی محنت کا پھل سرمایہ دار</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p028" genre="zarifana">
+    <bayt>
+      <misra pos="1">سُنا ہے مَیں نے، کل یہ گفتگو تھی کارخانے میں</misra>
+      <misra pos="2">پُرانے جھونپڑوں میں ہے ٹھکانا دست کاروں کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مگر سرکار نے کیا خوب کونسل ہال بنوایا</misra>
+      <misra pos="2">کوئی اس شہر میں تکیہ نہ تھا سرمایہ داروں کا</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-zarifana-p029" genre="zarifana">
+    <bayt>
+      <misra pos="1">مسجد تو بنا دی شب بھر میں ایماں کی حرارت والوں نے</misra>
+      <misra pos="2">من اپنا پُرانا پاپی ہے، برسوں میں نمازی بن نہ سکا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کیا خوب امیرِ فیصل کو سَنّوسی نے پیغام دیا</misra>
+      <misra pos="2">تُو نام و نَسب کا حجازی ہے پر دل کا حجازی بن نہ سکا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تر آنکھیں تو ہو جاتی ہیں، پر کیا لذّت اس رونے میں</misra>
+      <misra pos="2">جب خُونِ جگر کی آمیزش سے اشک پیازی بن نہ سکا</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1"><takhallus>اقبالؔ</takhallus> بڑا اُپدیشک ہے من باتوں میں موہ لیتا ہے</misra>
+      <misra pos="2">گفتارکا یہ غازی تو بنا،کردار کا غازی بن نہ سکا</misra>
+    </bayt>
+  </poem>
+</section>

@@ -1,48 +1,48 @@
-# CITATION.cff — Cite this dataset
-# After v1.0.0 is published on Zenodo, paste the Concept DOI below
-# cff-version: 1.2.0
-doi: 10.5281/zenodo.25534149
-
 cff-version: 1.2.0
+message: "Please cite this dataset and the source editions listed under references."
 type: dataset
-title: "nusakh (نسخ): Classical Urdu Poetry TEI-P5 Corpora — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
-abstract: |
-  This dataset contains two deterministic TEI-P5 digital editions of classical
-  Urdu poetry: (1) Kulliyat-e-Ghalib, collated by Juweria Riaz Masood from the
-  saadatm/ghalib project (based on the 2006–2008 UrduWeb Nuskha-e UrduWeb collation),
-  and (2) Kulliyat-e-Iqbal, from the Iqbal Academy Pakistan standard edition.
-  Both corpora preserve Urdu Unicode verbatim—including diacritics (aerab), izafat,
-  ZWNJ (U+200C), and Perso-Arabic characters (ک, ی, ے)—with zero LLM transcription
-  or manual text modification.
-
+title: "nusakh (نسخ): TEI P5 Corpora of Urdu Poetry — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
+version: 1.1.0.dev0
 authors:
   - family-names: Sameer
     given-names: Mohammad
     orcid: https://orcid.org/0009-0006-7954-3949
     affiliation: Universität Osnabrück
-  - family-names: Masood
-    given-names: Juweria Riaz
-    affiliation: UrduWeb Community
-  - family-names: Ubaid
-    given-names: Ijaz
-  - name: Saadat Matin
-  - name: Iqbal Academy Pakistan
-
-message: "If you use this dataset, please cite it using the metadata from this file."
-
-license: CC0-1.0
+abstract: >-
+  TEI P5 encodings, with derived line-level JSONL, of two published digital texts: Kulliyat-e-Ghalib, from the web edition saadatm/ghalib (text collated by Juweria Riaz Masood, with contributions by Ijaz Ubaid and Urdu Mahfil volunteers), and Kulliyat-e-Iqbal, from e-text no. 2332 of the Iqbal Cyber Library (Iqbal Academy Pakistan). The conversion is scripted and can be repeated from the sources. The texts have not been collated anew against printed editions or manuscripts. Version 1.0.0 of the Iqbal corpus lost text in 59 verse lines and omitted 4 verse lines and 106 labels; it should not be used.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25534148
+    description: All versions
+  - type: doi
+    value: 10.5281/zenodo.25534149
+    description: Version 1.0.0 (superseded; the Iqbal corpus is defective)
 repository-code: https://github.com/m-sameer/nusakh
-url: https://zenodo.org/communities/urdu-poetry-tei  # ← Replace with Zenodo community URL
-
+license:
+  - CC0-1.0
+  - MIT
 keywords:
-  - "Urdu poetry"
-  - "TEI-P5"
-  - "Digital Humanities"
-  - "Mirza Ghalib"
-  - "Allama Iqbal"
-  - "Computational Prosody"
-  - "Aruuz"
-  - "Corpus Linguistics"
-
-version: 1.0.0
-date-released: 2026-12-22
+  - Urdu poetry
+  - TEI P5
+  - digital humanities
+references:
+  - type: website
+    title: Kulliyat-e-Ghalib (web book)
+    authors:
+      - family-names: Mateen
+        given-names: Saadat
+    editors:
+      - family-names: Masood
+        given-names: Juweria Riaz
+    url: https://saadatm.github.io/ghalib/
+    repository-code: https://github.com/saadatm/ghalib
+    commit: 03fcabc61d8b00dc7415aeaddc009957688e4f8c
+  - type: book
+    title: Kulliyat-e-Iqbal (Urdu)
+    authors:
+      - family-names: Iqbal
+        given-names: Muhammad
+    publisher:
+      name: Iqbal Academy Pakistan
+    isbn: 969-416-000-6
+    url: https://iqbalcyberlibrary.net/txt/2332.txt

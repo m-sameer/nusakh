@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<kulliyat id="kulliyat-e-iqbal-ur" dir="rtl" xml:lang="ur">
+  <metadata>
+    <title xml:lang="ur">کُلیّاتِ اِقبال</title>
+    <subtitle>اُردو</subtitle>
+    <author takhallus="اقبال">علاّمہ محمد اِقبالؒ</author>
+    <colophon-meta>
+      <item>ناشر</item>
+      <item>محمدسہیل عمر</item>
+      <item>ناظم</item>
+      <item>اقبال اکادمی پاکستان</item>
+      <item>چھٹی منزل، ایوان اقبال، لاہور</item>
+      <item>Tel: [+92-42] 36314-510</item>
+      <item>Fax: [+92-42] 3631-4496</item>
+      <item>Email: info@iap.gov.pk</item>
+      <item>Website: www.allmaiqbal.com</item>
+      <item>ISBN 969-416-000-6</item>
+      <item>اشاعت اول ۱۹۹۰ء</item>
+      <item>اشاعت دوم ۱۹۹۴ء</item>
+      <item>اشاعت سوم ۲۰۰۰ء</item>
+      <item>تعداد ۱۰۰۰</item>
+      <item>قیمت ۔؍۴۵۰</item>
+      <item>طابع پرنٹ ایکسپرٹ، لاہور</item>
+      <item>محل فروخت۔۔۔۔ ۱۱۶ میکلوڈ روڈ، لاہور۔ فون ۳7357214</item>
+    </colophon-meta>
+  </metadata>
+  <frontmatter>
+    <shamsa-dedication>
+      <p xml:lang="ar">بسم اللہ الرحمن الرحیم</p>
+      <p>کُلیّاتِ اِقبال (اُردو)</p>
+      <p>علاّمہ محمد اِقبالؒ</p>
+    </shamsa-dedication>
+  </frontmatter>
+  <corpus>
+    <book id="bang-e-dra" type="diwan">
+      <heading role="title">بانگِ درا</heading>
+      <include src="01-bang-e-dra/00-dibacha.xml"/>
+      <include src="01-bang-e-dra/01-hissa-awwal-nazmein.xml"/>
+      <include src="01-bang-e-dra/02-hissa-awwal-ghazaliyat.xml"/>
+      <include src="01-bang-e-dra/03-hissa-dom-nazmein.xml"/>
+      <include src="01-bang-e-dra/04-hissa-dom-ghazaliyat.xml"/>
+      <include src="01-bang-e-dra/05-hissa-som-nazmein.xml"/>
+      <include src="01-bang-e-dra/06-hissa-som-ghazaliyat.xml"/>
+      <include src="01-bang-e-dra/07-zarifana.xml"/>
+    </book>
+    <book id="bal-e-jibril" type="diwan">
+      <heading role="title">بالِ جبریل</heading>
+      <epigraph>
+        <bayt>
+          <misra pos="1">اُٹھ کہ خورشید کا سامانِ سفر تازہ کریں</misra>
+          <misra pos="2">نفَسِ سوختۀ شام و سحر تازہ کریں</misra>
+        </bayt>
+      </epigraph>
+      <include src="02-bal-e-jibril/01-ghazaliyat-awwal.xml"/>
+      <include src="02-bal-e-jibril/02-ghazaliyat-dom.xml"/>
+      <include src="02-bal-e-jibril/03-rubaiyat.xml"/>
+      <include src="02-bal-e-jibril/04-manzumat.xml"/>
+    </book>
+    <book id="zarb-e-kalim" type="diwan">
+      <heading role="title">ضربِ کلیم</heading>
+      <subtitle>یعنی اعلانِ جنگ، دَورِ حاضر کے خلاف</subtitle>
+      <epigraph>
+        <bayt>
+          <misra pos="1">نہیں مقام کی خُوگر طبیعتِ آزاد</misra>
+          <misra pos="2">ہُوائے سیر مثالِ نسیم پیدا کر</misra>
+        </bayt>
+        <bayt>
+          <misra pos="1">ہزار چشمہ ترے سنگِ راہ سے پھُوٹے</misra>
+          <misra pos="2">خودی میں ڈُوب کے ضربِ کلیم پیدا کر</misra>
+        </bayt>
+      </epigraph>
+      <include src="03-zarb-e-kalim/00-tamheed.xml"/>
+      <include src="03-zarb-e-kalim/01-islam-aur-musalman.xml"/>
+      <include src="03-zarb-e-kalim/02-taleem-o-tarbiyat.xml"/>
+      <include src="03-zarb-e-kalim/03-aurat.xml"/>
+      <include src="03-zarb-e-kalim/04-adabiyat-funoon-e-latifa.xml"/>
+      <include src="03-zarb-e-kalim/05-siyasiyat-e-mashriq-o-maghrib.xml"/>
+      <include src="03-zarb-e-kalim/06-mehrab-gul-afghan.xml"/>
+    </book>
+    <book id="armaghan-e-hijaz" type="diwan">
+      <heading role="title">ارمغانِ حجاز (اردو)</heading>
+      <include src="04-armaghan-e-hijaz/01-urdu-nazmein.xml"/>
+      <include src="04-armaghan-e-hijaz/02-rubaiyat.xml"/>
+      <include src="04-armaghan-e-hijaz/03-mulla-zada-zaigham.xml"/>
+      <include src="04-armaghan-e-hijaz/04-mutafarriqat.xml"/>
+    </book>
+  </corpus>
+</kulliyat>

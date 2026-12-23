@@ -1,0 +1,9 @@
+{
+  "title": "کلیاتِ داغ",
+  "editor": "سعید خان (ترتیب و پیشکش)",
+  "publisher": null,
+  "date": null,
+  "file_sha256": "39f5de3acb3537da1108ec349be8600ac64653d0c1e04030d0cb9cb4e2837821",
+  "blank_pages": [],
+  "note": "Title and editor are read from the title page of volume 1. Publisher and date are unknown: the file is a web compilation, not a scan of an identified printed edition. The converter refuses to run until every field is filled. See docs/OCR-WORKFLOW.md."
+}
