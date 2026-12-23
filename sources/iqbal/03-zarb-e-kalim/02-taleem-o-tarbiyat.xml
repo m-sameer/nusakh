@@ -1,0 +1,608 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="zk-taleem" genre="nazm" xml:lang="ur">
+  <heading role="title">تعلیم و تربیت</heading>
+  <poem id="zk-taleem-p001" genre="nazm">
+    <heading role="title">مقصود</heading>
+    <subtitle>(سپنوِزا)</subtitle>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">نظر حیات پہ رکھتا ہے مردِ دانش مند</misra>
+        <misra pos="2">حیات کیا ہے، حضور و سُرور و نُور و وجود</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(فلاطُوں)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">نگاہ موت پہ رکھتا ہے مردِ دانش مند</misra>
+        <misra pos="2">حیات ہے شبِ تاریک میں شرر کی نمود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">حیات و موت نہیں التفات کے لائق</misra>
+        <misra pos="2">فقط خودی ہے خودی کی نگاہ کا مقصود</misra>
+      </bayt>
+    </stanza>
+    <hashiya target="zk-taleem-p001" type="historical">ریاض منزل (دولت کدہ ٔسرراس مسعود) بھوپال میں لکھے گئے )</hashiya>
+  </poem>
+  <poem id="zk-taleem-p002" genre="nazm">
+    <heading role="title">زمانہ ٔ حاضر کاانسان</heading>
+    <bayt>
+      <misra pos="1">’عشق ناپید و خرد میگزدش صُورتِ مار‘</misra>
+      <misra pos="2">عقل کو تابعِ فرمانِ نظر کر نہ سکا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ڈھُونڈنے والا ستاروں کی گزرگاہوں کا</misra>
+      <misra pos="2">اپنے افکار کی دُنیا میں سفر کر نہ سکا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اپنی حِکمت کے خم و پیچ میں اُلجھا ایسا</misra>
+      <misra pos="2">آج تک فیصلۀ نفع و ضرر کر نہ سکا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جس نے سورج کی شُعاعوں کو گرفتار کیا</misra>
+      <misra pos="2">زندگی کی شبِ تاریک سحر کر نہ سکا!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p003" genre="nazm">
+    <heading role="title">اقوامِ مشرق</heading>
+    <bayt>
+      <misra pos="1">نظر آتے نہیں بے پردہ حقائق اُن کو</misra>
+      <misra pos="2">آنکھ جن کی ہوئی محکومی و تقلید سے کور</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">زندہ کر سکتی ہے ایران و عرب کو کیونکر</misra>
+      <misra pos="2">یہ فرنگی مَدنیّت کہ جو ہے خود لبِ گور!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p004" genre="nazm">
+    <heading role="title">آگاہی</heading>
+    <bayt>
+      <misra pos="1">نظر سپہر پہ رکھتا ہے جو ستارہ شناس</misra>
+      <misra pos="2">نہیں ہے اپنی خودی کے مقام سے آگاہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خودی کو جس نے فلک سے بلند تر دیکھا</misra>
+      <misra pos="2">وہی ہے مملکتِ صبح و شام سے آگاہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">وہی نگاہ کے ناخُوب و خُوب سے محرم</misra>
+      <misra pos="2">وہی ہے دل کے حلال و حرام سے آگاہ</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p005" genre="nazm">
+    <heading role="title">مصلحین مشرق</heading>
+    <bayt>
+      <misra pos="1">میں ہُوں نومِید تیرے ساقیانِ سامری فن سے</misra>
+      <misra pos="2">کہ بزمِ خاوراں میں لے کے آئے ساتگیں خالی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نئی بجلی کہاں ان بادلوں کے جیب و دامن میں</misra>
+      <misra pos="2">پرانی بجلیوں سے بھی ہے جن کی آستیں خالی!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p006" genre="nazm">
+    <heading role="title">مغربی تہذیب</heading>
+    <bayt>
+      <misra pos="1">فسادِ قلب و نظر ہے فرنگ کی تہذیب</misra>
+      <misra pos="2">کہ رُوح اس مَدنِیّت کی رہ سکی نہ عفیف</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">رہے نہ رُوح میں پاکیزگی تو ہے ناپید</misra>
+      <misra pos="2">ضمیرِ پاک و خیالِ بلند و ذوقِ لطیف</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p007" genre="nazm">
+    <heading role="title">اسرارِ پیدا</heading>
+    <bayt>
+      <misra pos="1">اُس قوم کو شمشیر کی حاجت نہیں رہتی</misra>
+      <misra pos="2">ہو جس کے جوانوں کی خودی صُورتِ فولاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ناچیز جہانِ مہ و پرویں ترے آگے</misra>
+      <misra pos="2">وہ عالَم مجبور ہے، تُو عالَمِ آزاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">موجوں کی تپِش کیا ہے، فقط ذوقِ طلب ہے</misra>
+      <misra pos="2">پنہاں جو صَدف میں ہے، وہ دولت ہے خدا داد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">شاہیں کبھی پرواز سے تھک کر نہیں گِرتا</misra>
+      <misra pos="2">پُر دَم ہے اگر تُو تو نہیں خطرۀ اُفتاد</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p008" genre="nazm">
+    <heading role="title">سلطان ٹیپو کی وصیّت</heading>
+    <bayt>
+      <misra pos="1">تُو رہ نوردِ شوق ہے، منزل نہ کر قبول</misra>
+      <misra pos="2">لیلیٰ بھی ہم نشیں ہو تو محمل نہ کر قبول</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اے جُوئے آب بڑھ کے ہو دریائے تُند و تیز</misra>
+      <misra pos="2">ساحل تجھے عطا ہو تو ساحل نہ کر قبول</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کھویا نہ جا صَنم کدۀ کائنات میں</misra>
+      <misra pos="2">محفل گداز! گرمیِ محفل نہ کر قبول</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">صُبحِ ازل یہ مجھ سے کہا جِبرئیل نے</misra>
+      <misra pos="2">جو عقل کا غلام ہو، وہ دِل نہ کر قبول</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">باطل دُوئی پسند ہے، حق لا شریک ہے</misra>
+      <misra pos="2">شِرکت میانۀ حق و باطل نہ کر قبول!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p009" genre="nazm">
+    <heading role="title">غزل(نہ میں اعجمی نہ ہندی نہ عراقی و حجازی)</heading>
+    <bayt>
+      <misra pos="1">نہ میں اعجمی نہ ہندی، نہ عراقی و حجازی</misra>
+      <misra pos="2">کہ خودی سے مَیں نے سِیکھی دوجہاں سے بے نیازی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تو مری نظر میں کافر، میں تری نظر میں کافر</misra>
+      <misra pos="2">ترا دِیں نفَس شماری، مرا دِیں نفَس گدازی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تو بدل گیا تو بہتر کہ بدل گئی شریعت</misra>
+      <misra pos="2">کہ موافقِ تدَرواں نہیں دینِ شاہبازی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ترے دشت و در میں مجھ کو وہ جُنوں نظر نہ آیا</misra>
+      <misra pos="2">کہ سِکھا سکے خرد کو رہ و رسم کارسازی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ جُدا رہے نَوا گر تب و تابِ زندگی سے</misra>
+      <misra pos="2">کہ ہلاکیِ اُمَم ہے یہ طریقِ نَے نوازی</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p010" genre="nazm">
+    <heading role="title">بیداری</heading>
+    <bayt>
+      <misra pos="1">جس بندۀ حق بیں کی خودی ہوگئی بیدار</misra>
+      <misra pos="2">شمشیر کی مانند ہے بُرَّندہ و برّاق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اُس کی نگہِ شوخ پہ ہوتی ہے نمودار</misra>
+      <misra pos="2">ہر ذرّے میں پوشیدہ ہے جو قُوّتِ اشراق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اُس مردِ خدا سے کوئی نسبت نہیں تجھ کو</misra>
+      <misra pos="2">تُو بندۀ آفاق ہے، وہ صاحبِ آفاق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تجھ میں ابھی پیدا نہیں ساحل کی طلب بھی</misra>
+      <misra pos="2">وہ پاکیِ فطرت سے ہوا محرمِ اعماق</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p011" genre="nazm">
+    <heading role="title">خودی کی تربیت</heading>
+    <bayt>
+      <misra pos="1">خودی کی پرورش و تربیَت پہ ہے موقوف</misra>
+      <misra pos="2">کہ مُشتِ خاک میں پیدا ہو آتشِ ہمہ سوز</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہی ہے سِرِّ کلیمی ہر اک زمانے میں</misra>
+      <misra pos="2">ہَوائے دشت و شعیب و شبانیِ شب و روز!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p012" genre="nazm">
+    <heading role="title">آزادیِ فکر</heading>
+    <bayt>
+      <misra pos="1">آزادیِ افکار سے ہے اُن کی تباہی</misra>
+      <misra pos="2">رکھتے نہیں جو فکر و تدبّر کا سلیقہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہو فکر اگر خام تو آزادیِ افکار</misra>
+      <misra pos="2">انسان کو حیوان بنانے کا طریقہ!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p013" genre="nazm">
+    <heading role="title">خودی کی زندگی</heading>
+    <bayt>
+      <misra pos="1">خودی ہو زندہ تو ہے فقر بھی شہنشاہی</misra>
+      <misra pos="2">نہیں ہے سَنجر و طغرل سے کم شکوہِ فقیر</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خودی ہو زندہ تو دریائے بے کراں پایاب</misra>
+      <misra pos="2">خودی ہو زندہ تو کُہسار پرنیان و حریر</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نِہنگِ زندہ ہے اپنے مُحیط میں آزاد</misra>
+      <misra pos="2">نِہنگِ مُردہ کو موجِ سراب بھی زنجیر!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p014" genre="nazm">
+    <heading role="title">حکومت</heading>
+    <bayt>
+      <misra pos="1">ہے مُریدوں کو تو حق بات گوارا لیکن</misra>
+      <misra pos="2">شیخ و مُلّا کو بُری لگتی ہے درویش کی بات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">قوم کے ہاتھ سے جاتا ہے متاعِ کردار</misra>
+      <misra pos="2">بحث میں آتا ہے جب فلسفۀ ذات و صفات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گرچہ اس دَیرِ کُہن کا ہے یہ دستورِ قدیم</misra>
+      <misra pos="2">کہ نہیں مے کدہ و ساقی و مِینا کو ثبات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">قسمتِ بادہ مگر حق ہے اُسی ملّت کا</misra>
+      <misra pos="2">انگبیں جس کے جوانوں کو ہے تلخابِ حیات!</misra>
+    </bayt>
+    <hashiya target="zk-taleem-p014" type="historical">ریاض منزل (دولت کدٔہ سرراس مسعود)بھوپال میں لکھے گئے</hashiya>
+  </poem>
+  <poem id="zk-taleem-p015" genre="nazm">
+    <heading role="title">ہندی مکتب</heading>
+    <bayt>
+      <misra pos="1"><takhallus>اقبالؔ</takhallus>! یہاں نام نہ لے علمِ خودی کا</misra>
+      <misra pos="2">موزُوں نہیں مکتب کے لیے ایسے مقالات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بہتر ہے کہ بیچارے ممولوں کی نظر سے</misra>
+      <misra pos="2">پوشیدہ رہیں باز کے احوال و مقامات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">آزاد کی اک آن ہے محکوم کا اک سال</misra>
+      <misra pos="2">کس درجہ گراں سَیر ہیں محکوم کے اوقات!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">آزاد کا ہر لحظہ پیامِ اَبدیّت</misra>
+      <misra pos="2">محکوم کا ہر لحظہ نئی مرگِ مفاجات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">آزاد کا اندیشہ حقیقت سے منوّر</misra>
+      <misra pos="2">محکوم کا اندیشہ گرفتارِ خُرافات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">محکوم کو پِیروں کی کرامات کا سودا</misra>
+      <misra pos="2">ہے بندۀ آزاد خود اک زندہ کرامات</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">محکوم کے حق میں ہے یہی تربِیَت اچھی</misra>
+      <misra pos="2">موسیقی و صُورت گری و علمِ نباتات!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p016" genre="nazm">
+    <heading role="title">تربیت</heading>
+    <bayt>
+      <misra pos="1">زندگی کچھ اور شے ہے، علم ہے کچھ اور شے</misra>
+      <misra pos="2">زندگی سوزِ جگر ہے، علم ہے سوزِ دماغ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">علم میں دولت بھی ہے، قُدرت بھی ہے، لذّت بھی ہے</misra>
+      <misra pos="2">ایک مشکل ہے کہ ہاتھ آتا نہیں اپنا سُراغ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اہلِ دانش عام ہیں، کم یاب ہیں اہلِ نظر</misra>
+      <misra pos="2">کیا تعجب ہے کہ خالی رہ گیا تیرا ایاغ!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">شیخِ مکتب کے طریقوں سے کشادِ دل کہاں</misra>
+      <misra pos="2">کس طرح کبریت سے روشن ہو بجلی کا چراغ!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p017" genre="nazm">
+    <heading role="title">خوب و زشت</heading>
+    <bayt>
+      <misra pos="1">ستارگانِ فضاہائے نیلگوں کی طرح</misra>
+      <misra pos="2">تخیّلات بھی ہیں تابعِ طلوع و غروب</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جہاں خودی کا بھی ہے صاحبِ فراز و نشیب</misra>
+      <misra pos="2">یہاں بھی معرکہ آرا ہے خُوب سے ناخُوب</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نمود جس کی فرازِ خودی سے ہو، وہ جمیل</misra>
+      <misra pos="2">جو ہو نشیب میں پیدا، قبیح و نامحبوب!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p018" genre="nazm">
+    <heading role="title">مرگِ خودی</heading>
+    <bayt>
+      <misra pos="1">خودی کی موت سے مغرب کا اندرُوں بے نور</misra>
+      <misra pos="2">خودی کی موت سے مشرق ہے مُبتلائے جُذام</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خودی کی موت سے رُوحِ عرب ہے بے تب و تاب</misra>
+      <misra pos="2">بدن عراق و عَجم کا ہے بے عروق و عظام</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خودی کی موت سے ہِندی شکستہ بالوں پر</misra>
+      <misra pos="2">قفَس ہُوا ہے حلال اور آشیانہ حرام!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خودی کی موت سے پیرِ حرم ہُوا مجبور</misra>
+      <misra pos="2">کہ بیچ کھائے مسلماں کا جامٔہ احرام!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p019" genre="nazm">
+    <heading role="title">مہمانِ عزیز</heading>
+    <bayt>
+      <misra pos="1">پرُ ہے افکار سے ان مَدرسے والوں کا ضمیر</misra>
+      <misra pos="2">خُوب و ناخُوب کی اس دَور میں ہے کس کو تمیز!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">چاہیے خانۀ دل کی کوئی منزل خالی</misra>
+      <misra pos="2">شاید آجائے کہیں سے کوئی مہمانِ عزیز</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p020" genre="nazm">
+    <heading role="title">عصرِ حاضر</heading>
+    <bayt>
+      <misra pos="1">پُختہ افکار کہاں ڈھونڈنے جائے کوئی</misra>
+      <misra pos="2">اس زمانے کی ہوا رکھتی ہے ہر چیز کو خام</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مَدرسہ عقل کو آزاد تو کرتا ہے مگر</misra>
+      <misra pos="2">چھوڑ جاتا ہے خیالات کو بے ربط و نظام</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مُردہ، ’لا دینیِ افکار سے افرنگ میں عشق</misra>
+      <misra pos="2">عقل بے ربطیِ افکار سے مشرق میں غلام!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p021" genre="nazm">
+    <heading role="title">طالب علم</heading>
+    <bayt>
+      <misra pos="1">خدا تجھے کسی طُوفاں سے آشنا کر دے</misra>
+      <misra pos="2">کہ تیرے بحر کی موجوں میں اضطراب نہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تجھے کتاب سے ممکن نہیں فراغ کہ تُو</misra>
+      <misra pos="2">کتاب خواں ہے مگر صاحبِ کتاب نہیں!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p022" genre="nazm">
+    <heading role="title">امتحان</heading>
+    <bayt>
+      <misra pos="1">کہا پہاڑ کی ندّی نے سنگ ریزے سے</misra>
+      <misra pos="2">فتادگی و سر افگندگی تری معراج!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ترا یہ حال کہ پامال و درد مند ہے تُو</misra>
+      <misra pos="2">مری یہ شان کہ دریا بھی ہے مرا محتاج</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جہاں میں تُو کسی دیوار سے نہ ٹکرایا</misra>
+      <misra pos="2">کسے خبر کہ تُو ہے سنگِ خارہ یا کہ زُجاج!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p023" genre="nazm">
+    <heading role="title">مدرَسہ</heading>
+    <bayt>
+      <misra pos="1">عصرِ حاضر مَلک الموت ہے تیرا، جس نے</misra>
+      <misra pos="2">قبض کی رُوح تری دے کے تجھے فکرِ معاش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">دل لَرزتا ہے حریفانہ کشاکش سے ترا</misra>
+      <misra pos="2">زندگی موت ہے، کھو دیتی ہے جب ذوقِ خراش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اُس جُنوں سے تجھے تعلیم نے بیگانہ کِیا</misra>
+      <misra pos="2">جو یہ کہتا تھا خرد سے کہ بہانے نہ تراش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">فیضِ فطرت نے تجھے دیدۀ شاہیں بخشا</misra>
+      <misra pos="2">جس میں رکھ دی ہے غلامی نے نگاہِ خفّاش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مَدرسے نے تری آنکھوں سے چھُپایا جن کو</misra>
+      <misra pos="2">خلوَتِ کوہ و بیاباں میں وہ اسرار ہیں فاش</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p024" genre="nazm">
+    <heading role="title">حکیم نطشہ</heading>
+    <bayt>
+      <misra pos="1">حریفِ نکتۀ توحید ہو سکا نہ حکیم</misra>
+      <misra pos="2">نِگاہ چاہیے اسرارِ ’لا اِلہ‘ کے لیے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خدنگِ سینۀ گردُوں ہے اُس کا فکرِ بلند</misra>
+      <misra pos="2">کمند اُس کا تخّیل ہے مہرو مہ کے لیے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اگرچہ پاک ہے طینت میں راہبی اُس کی</misra>
+      <misra pos="2">ترس رہی ہے مگر لذّتِ گُنہ کے لیے</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p025" genre="nazm">
+    <heading role="title">اساتذہ</heading>
+    <bayt>
+      <misra pos="1">مقصد ہو اگر تربَیتِ لعلِ بدخشاں</misra>
+      <misra pos="2">بے سُود ہے بھٹکے ہُوئے خورشید کا پر تُو</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">دُنیا ہے روایات کے پھندوں میں گرفتار</misra>
+      <misra pos="2">کیا مَدرسہ، کیا مدرسے والوں کی تگ و دَو!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کر سکتے تھے جو اپنے زمانے کی امامت</misra>
+      <misra pos="2">وہ کُہنہ دماغ اپنے زمانے کے ہیں پَیرو!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p026" genre="nazm">
+    <heading role="title">غزل (مِلے گا منزلِ مقصود کا اُسی کو سُراغ)</heading>
+    <bayt>
+      <misra pos="1">مِلے گا منزلِ مقصود کا اُسی کو سُراغ</misra>
+      <misra pos="2">اندھیری شب میں ہے چیتے کی آنکھ جس کا چراغ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میسّر آتی ہے فُرصت فقط غلاموں کو</misra>
+      <misra pos="2">نہیں ہے بندۀ حُر کے لیے جہاں میں فراغ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">فروغِ مغربیاں خِیرہ کر رہا ہے تجھے</misra>
+      <misra pos="2">تری نظر کا نگہباں ہو صاحبِ ’مازاغ‘</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">وہ بزمِ عیش ہے مہمانِ یک نفَس دو نفَس</misra>
+      <misra pos="2">چمک رہے ہیں مثالِ ستارہ جس کے ایاغ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کِیا ہے تجھ کو کتابوں نے کور ذوق اتنا</misra>
+      <misra pos="2">صبا سے بھی نہ مِلا تجھ کو بُوئے گُل کا سُراغ!</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p027" genre="nazm">
+    <heading role="title">دین و تعلیم</heading>
+    <bayt>
+      <misra pos="1">مجھ کو معلوم ہیں پِیرانِ حرم کے انداز</misra>
+      <misra pos="2">ہو نہ اخلاص تو دعوٰئے نظر لاف و گزاف</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اور یہ اہلِ کلیسا کا نظامِ تعلیم</misra>
+      <misra pos="2">ایک سازش ہے فقط دین و مُروّت کے خلاف</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اس کی تقدیر میں محکومی و مظلومی ہے</misra>
+      <misra pos="2">قوم جو کر نہ سکی اپنی خودی سے انصاف</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">فِطرت افراد سے اغماض بھی کر لیتی ہے</misra>
+      <misra pos="2">کبھی کرتی نہیں ملّت کے گُناہوں کو معاف</misra>
+    </bayt>
+  </poem>
+  <poem id="zk-taleem-p028" genre="nazm">
+    <heading role="title">جاویدسے</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">غارت گر دیں ہے یہ زمانہ</misra>
+        <misra pos="2">ہے اس کی نہاد کافرانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">دربارِ شہنشہی سے خوشتر</misra>
+        <misra pos="2">مردانِ خدا کا آستانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">لیکن یہ دَورِ ساحری ہے</misra>
+        <misra pos="2">انداز ہیں سب کے جادُوانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">سرچشمۀ زندگی ہُوا خشک</misra>
+        <misra pos="2">باقی ہے کہاں مٔے شبانہ!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خالی اُن سے ہُوا دبِستاں</misra>
+        <misra pos="2">تھی جن کی نگاہ تازیانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جس گھر کا مگر چراغ ہے تُو</misra>
+        <misra pos="2">ہے اُس کا مذاق عارفانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جوہر میں ہو ’لااِلہ‘ تو کیا خوف</misra>
+        <misra pos="2">تعلیم ہو گو فرنگیانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">شاخِ گُل پر چہک ولیکن</misra>
+        <misra pos="2">کر اپنی خودی میں آشیانہ!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">وہ بحر ہے آدمی کہ جس کا</misra>
+        <misra pos="2">ہر قطرہ ہے بحرِ بیکرانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">دہقان اگر نہ ہو تن آساں</misra>
+        <misra pos="2">ہر دانہ ہے صد ہزار دانہ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">“غافل منشیں نہ وقتِ بازی ست</misra>
+        <misra pos="2">وقتِ ہُنر است و کارسازی ست”</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(۲)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">سینے میں اگر نہ ہو دلِ گرم</misra>
+        <misra pos="2">رہ جاتی ہے زندگی میں خامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">نخچیر اگر ہو زِیرک و چُست</misra>
+        <misra pos="2">آتی نہیں کام کُہنہ دامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے آبِ حیات اسی جہاں میں</misra>
+        <misra pos="2">شرط اس کے لیے ہے تَشنہ کامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">غیرت ہے طریقتِ حقیقی</misra>
+        <misra pos="2">غیرت سے ہے فقر کی تمامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اے جانِ پدر! نہیں ہے ممکن</misra>
+        <misra pos="2">شاہیں سے تدرَو کی غلامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">نایاب نہیں متاعِ گُفتار</misra>
+        <misra pos="2">صد انوریؔ و ہزار جامیؔ!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے میری بساط کیا جہاں میں</misra>
+        <misra pos="2">بس ایک فغانِ زیر بامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اک صدقِ مقال ہے کہ جس سے</misra>
+        <misra pos="2">مَیں چشمِ جہاں میں ہُوں گرامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اﷲ کی دین ہے، جسے دے</misra>
+        <misra pos="2">میراث نہیں بلند نامی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اپنے نورِ نظر سے کیا خوب</misra>
+        <misra pos="2">فرماتے ہیں حضرتِ نظامیؔ</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">“جاے کہ بزرگ بایدت بود</misra>
+        <misra pos="2">فرزندی من نداردت سود”</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(۳)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">مومن پہ گراں ہیں یہ شب و روز</misra>
+        <misra pos="2">دِین و دولت، قِمار بازی!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ناپید ہے بندۀ عمل مست</misra>
+        <misra pos="2">باقی ہے فقط نفَس درازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہِمّت ہو اگر تو ڈھُونڈ وہ فقر</misra>
+        <misra pos="2">جس فقر کی اصل ہے حجازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اُس فقر سے آدمی میں پیدا</misra>
+        <misra pos="2">اﷲ کی شانِ بے نیازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کُنِجشک و حمام کے لیے موت</misra>
+        <misra pos="2">ہے اُس کا مقام شاہبازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">روشن اُس سے خِرد کی آنکھیں</misra>
+        <misra pos="2">بے سُرمۀ بُوعلی و رازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">حاصل اُس کا شکوہِ محمود</misra>
+        <misra pos="2">فطرت میں اگر نہ ہو ایازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تیری دُنیا کا یہ سرافیل</misra>
+        <misra pos="2">رکھتا نہیں ذوقِ نَے نوازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے اس کی نگاہِ عالم آشوب</misra>
+        <misra pos="2">درپردہ تمام کارسازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">یہ فقرِ غیُور جس نے پایا</misra>
+        <misra pos="2">بے تیغ و سناں ہے مردِ غازی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مومن کی اسی میں ہے امیری</misra>
+        <misra pos="2">اﷲ سے مانگ یہ فقیری</misra>
+      </bayt>
+    </stanza>
+  </poem>
+</section>

@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="bd-2-ghazal" genre="ghazal-collection" xml:lang="ur">
+  <heading role="title">حصّہ دوم — غزلیات</heading>
+  <poem id="bd-2-ghazal-p001" genre="ghazal" radif="نہیں" sort-key="ں">
+    <bayt role="matla">
+      <misra pos="1">زندگی انساں کی اک دَم کے سوا کچھ بھی نہیں</misra>
+      <misra pos="2">دَم ہوا کی موج ہے، رم کے سوا کچھ بھی نہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گُل تبسّم کہہ رہا تھا زندگانی کو مگر</misra>
+      <misra pos="2">شمع بولی، گِریۀ غم کے سوا کچھ بھی نہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">رازِ ہستی راز ہے جب تک کوئی محرم نہ ہو</misra>
+      <misra pos="2">کھُل گیا جس دَم تو محرم کے سوا کچھ بھی نہیں</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">زائرانِ کعبہ سے <takhallus>اقبالؔ</takhallus> یہ پُوچھے کوئی</misra>
+      <misra pos="2">کیا حرم کا تحفہ زمزم کے سوا کچھ بھی نہیں</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-2-ghazal-p002" genre="ghazal" radif="دے" sort-key="ے">
+    <bayt role="matla">
+      <misra pos="1">الٰہی عقلِ خجستہ پے کو ذرا سی دیوانگی سِکھا دے</misra>
+      <misra pos="2">اسے ہے سودائے بخیہ کاری، مجھے سرِ پیرہن نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مِلا محبّت کا سوز مجھ کو تو بولے صبحِ ازل فرشتے</misra>
+      <misra pos="2">مثالِ شمعِ مزار ہے تُو، تری کوئی انجمن نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہاں کہاں ہم نفَس میسّر، یہ دیس نا آشنا ہے اے دل!</misra>
+      <misra pos="2">وہ چیز تُو مانگتا ہے مجھ سے کہ زیرِ چرخِ کُہن نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نرالا سارے جہاں سے اس کو عرب کے معمارؐ نے بنایا</misra>
+      <misra pos="2">بِنا ہمارے حصارِ ملّت کی اتّحادِ وطن نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کہاں کا آنا، کہاں کا جانا، فریب ہے امتیازِ عقبیٰ</misra>
+      <misra pos="2">نمُود ہر شے میں ہے ہماری، کہیں ہمارا وطن نہیں ہے</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">مُدیرِ ’مخزن‘ سے کوئی <takhallus>اقبالؔ</takhallus> جا کے میرا پیام کہہ دے</misra>
+      <misra pos="2">جو کام کچھ کر رہی ہیں قومیں، اُنھیں مذاقِ سخن نہیں ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-2-ghazal-p003" genre="ghazal" radif="کا" sort-key="ا">
+    <bayt role="matla">
+      <misra pos="1">زمانہ دیکھے گا جب مرے دل سے محشر اُٹھّے گا گفتگو کا</misra>
+      <misra pos="2">مری خموشی نہیں ہے، گویا مزار ہے حرفِ آرزو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جو موجِ دریا لگی یہ کہنے، سفر سے قائم ہے شان میری</misra>
+      <misra pos="2">گُہر یہ بولا صدف نشینی ہے مجھ کو سامان آبرو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ ہو طبیعت ہی جن کی قابل، وہ تربیت سے نہیں سنورتے</misra>
+      <misra pos="2">ہُوا نہ سرسبز رہ کے پانی میں عکس سروِ کنارِ جُو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کوئی دل ایسا نظر نہ آیا نہ جس میں خوابیدہ ہو تمنّا</misra>
+      <misra pos="2">الٰہی تیرا جہان کیا ہے، نگار خانہ ہے آرزو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کھُلا یہ مر کر کہ زندگی اپنی تھی طلسمِ ہوَس سراپا</misra>
+      <misra pos="2">جسے سمجھتے تھے جسمِ خاکی، غُبار تھا کُوئے آرزو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اگر کوئی شے نہیں ہے پنہاں تو کیوں سراپا تلاش ہوں میں</misra>
+      <misra pos="2">نِگہ کو نظّارے کی تمنا ہے، دل کو سودا ہے جُستجو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">چمن میں گُلچیں سے غنچہ کہتا تھا، اتنا بیدرد کیوں ہے انساں</misra>
+      <misra pos="2">تری نگاہوں میں ہے تبسّم شکستہ ہونا مرے سبو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ریاضِ ہستی کے ذرّے ذرّے سے ہے محبّت کا جلوہ پیدا</misra>
+      <misra pos="2">حقیقتِ گُل کو تُو جو سمجھے تو یہ بھی پیماں ہے رنگ و بو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تمام مضموں مرے پرانے، کلام میرا خطا سراپا</misra>
+      <misra pos="2">ہُنر کوئی دیکھتا ہے مجھ میں تو عیب ہے میرے عیب جُو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">سپاس شرطِ ادب ہے ورنہ کرم ترا ہے ستم سے بڑھ کر</misra>
+      <misra pos="2">ذرا سا اک دل دیا ہے، وہ بھی فریب خوردہ ہے آرزو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کمالِ وحدت عیاں ہے ایسا کہ نوکِ نشتر سے تُو جو چھیڑے</misra>
+      <misra pos="2">یقیں ہے مجھ کو گرے رگِ گُل سے قطرہ انسان کے لہُو کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گیا ہے تقلید کا زمانہ، مجاز رختِ سفر اُٹھائے</misra>
+      <misra pos="2">ہوئی حقیقت ہی جب نمایاں تو کس کو یارا ہے گفتگو کا</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">جو گھر سے <takhallus>اقبالؔ</takhallus> دور ہُوں میں، تو ہوں نہ مُحزوں عزیز میرے</misra>
+      <misra pos="2">مثالِ گوہر وطن کی فرقت کمال ہے میری آبرو کا</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-2-ghazal-p004" genre="ghazal" radif="میں" sort-key="ں">
+    <bayt role="matla">
+      <misra pos="1">چمک تیری عیاں بجلی میں، آتش میں، شرارے میں</misra>
+      <misra pos="2">جھلک تیری ہویدا چاند میں، سُورج میں، تارے میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بلندی آسمانوں میں، زمینوں میں تری پستی</misra>
+      <misra pos="2">روانی بحر میں، اُفتادگی تیری کنارے میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">شریعت کیوں گریباں گیر ہو ذوقِ تکلّم کی</misra>
+      <misra pos="2">چھُپا جاتا ہوں اپنے دل کا مطلب استعارے میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جو ہے بیدار انساں میں وہ گہری نیند سوتا ہے</misra>
+      <misra pos="2">شجر میں، پھول میں، حیواں میں، پتھّر میں، ستارے میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مجھے پھُونکا ہے سوزِ قطرۀ اشکِ محبّت نے</misra>
+      <misra pos="2">غضب کی آگ تھی پانی کے چھوٹے سے شرارے میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہیں جنسِ ثوابِ آخرت کی آرزو مجھ کو</misra>
+      <misra pos="2">وہ سوداگر ہُوں، مَیں نے نفع دیکھا ہے خسارے میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">سکوں ناآشنا رہنا اسے سامانِ ہستی ہے</misra>
+      <misra pos="2">تڑپ کس دل کی یا رب چھُپ کے آ بیٹھی ہے پارے میں</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">صدائے لن ترانی سُن کے اے <takhallus>اقبالؔ</takhallus> میں چُپ ہوں</misra>
+      <misra pos="2">تقاضوں کی کہاں طاقت ہے مجھ فُرقت کے مارے میں</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-2-ghazal-p005" genre="ghazal" radif="ترے" sort-key="ے">
+    <bayt role="matla">
+      <misra pos="1">یوں تو اے بزمِ جہاں! دِلکش تھے ہنگامے ترے</misra>
+      <misra pos="2">اک ذرا افسردگی تیرے تماشاؤں میں تھی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">پا گئی آسودگی کُوئے محبّت میں وہ خاک</misra>
+      <misra pos="2">مُدّتوں آوارہ جو حکمت کے صحراؤں میں تھی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کس قدر اے مے! تجھے رسمِ حجاب آئی پسند</misra>
+      <misra pos="2">پردۀ انگور سے نکلی تو مِیناؤں میں تھی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حُسن کی تاثیر پر غالب نہ آ سکتا تھا علم</misra>
+      <misra pos="2">اتنی نادانی جہاں کے سارے داناؤں میں تھی</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">میں نے اے <takhallus>اقبالؔ</takhallus> یورپ میں اُسے ڈھونڈا عبث</misra>
+      <misra pos="2">بات جو ہندوستاں کے ماہ سیماؤں میں تھی</misra>
+    </bayt>
+  </poem>
+  <poem id="bd-2-ghazal-p006" genre="ghazal" radif="ہیں" sort-key="ں">
+    <bayt role="matla">
+      <misra pos="1">مثالِ پرتوِ مے طوفِ جام کرتے ہیں</misra>
+      <misra pos="2">یہی نماز ادا صبح و شام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خصوصیت نہیں کچھ اس میں اے کلیم تری</misra>
+      <misra pos="2">شجر حجر بھی خدا سے کلام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نیا جہاں کوئی اے شمع! ڈھونڈیے کہ یہاں</misra>
+      <misra pos="2">ستم کشِ تپشِ ناتمام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بھلی ہے ہم نفَسو اِس چمن میں خاموشی</misra>
+      <misra pos="2">کہ خوشنواؤں کو پابندِ دام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">غرض نشاط ہے شغلِ شراب سے جن کی</misra>
+      <misra pos="2">حلال چیز کو گویا حرام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">بھلا نِبھے گی تری ہم سے کیونکر اے واعظ!</misra>
+      <misra pos="2">کہ ہم تو رسمِ محبّت کو عام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">الٰہی سِحر ہے پیرانِ خرقہ پوش میں کیا!</misra>
+      <misra pos="2">کہ اک نظر سے جوانوں کو رام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میں اُن کی محفلِ عشرت سے کانپ جاتا ہُوں</misra>
+      <misra pos="2">جو گھر کو پھونک کے دنیا میں نام کرتے ہیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہرے رہو وطنِ مازنی کے میدانو!</misra>
+      <misra pos="2">جہاز پر سے تمھیں ہم سلام کرتے ہیں</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">جو بے نماز کبھی پڑھتے ہیں نماز <takhallus>اقبالؔ</takhallus></misra>
+      <misra pos="2">بُلا کے دَیر سے مجھ کو امام کرتے ہیں</misra>
+    </bayt>
+    <subtitle role="attribution">مارچ ۱۹۰۷ء</subtitle>
+  </poem>
+  <poem id="bd-2-ghazal-p007" genre="ghazal" radif="گا" sort-key="ا">
+    <bayt role="matla">
+      <misra pos="1">زمانہ آیا ہے بے حجابی کا، عام دیدارِ یار ہو گا</misra>
+      <misra pos="2">سکُوت تھا پردہ دار جس کا، وہ راز اب آشکار ہوگا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گزر گیا اب وہ دَور ساقی کہ چھُپ کے پیتے تھے پینے والے</misra>
+      <misra pos="2">بنے گا سارا جہان مے‌خانہ ، ہر کوئی بادہ خوار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کبھی جو آوارۀ جُنوں تھے، وہ بستیوں میں پھر آ بسیں گے</misra>
+      <misra pos="2">برہنہ پائی وہی رہے گی، مگر نیا خارزار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">سُنا دیا گوشِ منتظر کو حجاز کی خامشی نے آخر</misra>
+      <misra pos="2">جو عہد صحرائیوں سے باندھا گیا تھا، پھر اُستوار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نکل کے صحرا سے جس نے روما کی سلطنت کو اُلٹ دیا تھا</misra>
+      <misra pos="2">سُنا ہے یہ قُدسیوں سے مَیں نے، وہ شیر پھر ہوشیار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کِیا مرا تذکرہ جو ساقی نے بادہ خواروں کی انجمن میں</misra>
+      <misra pos="2">تو پیرِ میخانہ سُن کے کہنے لگا کہ منہ پھٹ ہے، خوار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">دیارِ مغرب کے رہنے والو! خدا کی بستی دکاں نہیں ہے</misra>
+      <misra pos="2">کھرا جسے تم سمجھ رہے ہو، وہ اب زرِ کم عیار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تمھاری تہذیب اپنے خنجر سے آپ ہی خود کُشی کرے گی</misra>
+      <misra pos="2">جوشاخِ نازک پہ آشیانہ بنے گا، ناپائدار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">سفینۀ برگِ گُل بنا لے گا قافلہ مُورِ ناتواں کا</misra>
+      <misra pos="2">ہزار موجوں کی ہو کشاکش مگر یہ دریا سے پار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">چمن میں لالہ دِکھاتا پھرتا ہے داغ اپنا کلی کلی کو</misra>
+      <misra pos="2">یہ جانتا ہے کہ اس دِکھاوے سے دل جلوں میں شمار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جو ایک تھا اے نگاہ تُو نے ہزار کر کے ہمیں دکھایا</misra>
+      <misra pos="2">یہی اگر کیفیت ہے تیری تو پھر کسے اعتبار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کہا جو قُمری سے مَیں نے اک دن، یہاں کے آزاد پا بہ گِل ہیں</misra>
+      <misra pos="2">تو غُنچے کہنے لگے، ہمارے چمن کا یہ رازدار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خدا کے عاشق تو ہیں ہزاروں، بنوں میں پھِرتے ہیں مارے مارے</misra>
+      <misra pos="2">میں اُس کا بندہ بنوں گا جس کو خدا کے بندوں سے پیار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہ رسمِ بزمِ فنا ہے اے دل! گناہ ہے جنبشِ نظر بھی</misra>
+      <misra pos="2">رہے گی کیا آبرُو ہماری جو تُو یہاں بے قرار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">میں ظُلمتِ شب میں لے کے نکلوں گا اپنے درماندہ کارواں کو</misra>
+      <misra pos="2">شررفشاں ہوگی آہ میری، نفَس مرا شعلہ بار ہو گا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہیں ہے غیر از نمود کچھ بھی جو مدّعا تیری زندگی کا</misra>
+      <misra pos="2">تو اک نفَس میں جہاں سے مِٹنا تجھے مثالِ شرار ہو گا</misra>
+    </bayt>
+    <bayt role="maqta">
+      <misra pos="1">نہ پُوچھ <takhallus>اقبالؔ</takhallus> کا ٹھکانا، ابھی وہی کیفیت ہے اُس کی</misra>
+      <misra pos="2">کہیں سرِ رہ گزار بیٹھا ستم کشِ انتظار ہو گا</misra>
+    </bayt>
+  </poem>
+</section>

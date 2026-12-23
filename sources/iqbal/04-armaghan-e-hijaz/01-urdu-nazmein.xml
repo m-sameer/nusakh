@@ -1,0 +1,654 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="ah-nazm" genre="nazm" xml:lang="ur">
+  <heading role="title">اُردو نظمیں</heading>
+  <poem id="ah-nazm-p001" genre="nazm">
+    <heading role="title">ابلیس کی مجلسِ شُوریٰ</heading>
+    <subtitle>۱۹۳۶ء</subtitle>
+    <heading role="speaker">اِبلیس</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">یہ عناصِر کا پُرانا کھیل، یہ دُنیائے دُوں</misra>
+        <misra pos="2">ساکنانِ عرشِ اعظم کی تمنّاؤں کا خوں!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اس کی بربادی پہ آج آمادہ ہے وہ کارساز</misra>
+        <misra pos="2">جس نے اس کا نام رکھّا تھا جہانِ کاف و نوں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">میں نے دِکھلایا فرنگی کو مُلوکیّت کا خواب</misra>
+        <misra pos="2">مَیں نے توڑا مسجد و دَیر و کلیِسا کا فسوں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مَیں نے ناداروں کو سِکھلایا سبق تقدیر کا</misra>
+        <misra pos="2">مَیں نے مُنعِم کو دیا سرمایہ داری کا جُنوں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کون کر سکتا ہے اس کی آتشِ سوزاں کو سرد</misra>
+        <misra pos="2">جس کے ہنگاموں میں ہو اِبلیس کا سوزِ دروں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جس کی شاخیں ہوں ہماری آبیاری سے بلند</misra>
+        <misra pos="2">کون کر سکتا ہے اُس نخلِ کُہن کو سرنِگُوں!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">پہلامُشیر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">اس میں کیا شک ہے کہ محکم ہے یہ اِبلیسی نظام</misra>
+        <misra pos="2">پُختہ تر اس سے ہوئے خُوئے غلامی میں عوام</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے اَزل سے ان غریبوں کے مقدّر میں سجود</misra>
+        <misra pos="2">ان کی فطرت کا تقاضا ہے نمازِ بے قیام</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">آرزو اوّل تو پیدا ہو نہیں سکتی کہیں</misra>
+        <misra pos="2">ہو کہیں پیدا تو مر جاتی ہے یا رہتی ہے خام</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">یہ ہماری سعیِ پیہم کی کرامت ہے کہ آج</misra>
+        <misra pos="2">صوفی و مُلّا مُلوکیّت کے بندے ہیں تمام</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">طبعِ مشرق کے لیے موزُوں یہی افیون تھی</misra>
+        <misra pos="2">ورنہ ’قوّالی‘ سے کچھ کم تر نہیں ’علمِ کلام‘!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے طواف و حج کا ہنگامہ اگر باقی تو کیا</misra>
+        <misra pos="2">کُند ہو کر رہ گئی مومن کی تیغِ بے نیام</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کس کی نومیدی پہ حجت ہے یہ فرمانِ جدید؟</misra>
+        <misra pos="2">’ہے جہاد اس دَور میں مردِ مسلماںپر حرام!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">دُوسرا مُشیر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">خیر ہے سُلطانیِ جمہور کا غوغا کہ شر</misra>
+        <misra pos="2">تُو جہاں کے تازہ فِتنوں سے نہیں ہے با خبر!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">پہلا مُشیر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">ہُوں، مگر میری جہاں بینی بتاتی ہے مجھے</misra>
+        <misra pos="2">جو ملوکیّت کا اک پردہ ہو، کیا اُس سے خطر!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہم نے خود شاہی کو پہنایا ہے جمہُوری لباس</misra>
+        <misra pos="2">جب ذرا آدم ہُوا ہے خود شناس و خود نگر</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کاروبارِ شہریاری کی حقیقت اور ہے</misra>
+        <misra pos="2">یہ وجودِ مِیر و سُلطاں پر نہیں ہے منحصَر</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مجلسِ ملّت ہو یا پرویز کا دربار ہو</misra>
+        <misra pos="2">ہے وہ سُلطاں، غیر کی کھیتی پہ ہو جس کی نظر</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تُو نے کیا دیکھا نہیں مغرب کا جمہُوری نظام</misra>
+        <misra pos="2">چہرہ روشن، اندرُوں چنگیز سے تاریک تر!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">تیسرا مُشیر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">روحِ سُلطانی رہے باقی تو پھر کیا اضطراب</misra>
+        <misra pos="2">ہے مگر کیا اُس یہُودی کی شرارت کا جواب؟</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">وہ کلیمِ بے تجلّی، وہ مسیحِ بے صلیب</misra>
+        <misra pos="2">نیست پیغمبر و لیکن در بغل دارد کتاب</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کیا بتاؤں کیا ہے کافر کی نگاہِ پردہ سوز</misra>
+        <misra pos="2">مشرق و مغرب کی قوموں کے لیے روزِ حساب!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اس سے بڑھ کر اور کیا ہوگا طبیعت کا فساد</misra>
+        <misra pos="2">توڑ دی بندوں نے آقاؤں کے خیموں کی طناب!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">چوتھا مُشیر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">توڑ اس کا رومۃُالکُبریٰ کے ایوانوں میں دیکھ</misra>
+        <misra pos="2">آلِ سیزر کو دِکھایا ہم نے پھر سیزر کا خواب</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کون بحرِ روم کی موجوں سے ہے لِپٹا ہُوا</misra>
+        <misra pos="2">’گاہ بالد چوں صنوبر، گاہ نالد چوں رباب‘</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">تیسرا مُشیر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">مَیں تو اُس کی عاقبت بینی کا کچھ قائل نہیں</misra>
+        <misra pos="2">جس نے افرنگی سیاست کو کِیا یوں بے حجاب</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">پانچواں مُشیر</heading>
+    <heading role="rubric">( اِبلیس کو مخاطَب کرکے)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">اے ترے سوزِ نفس سے کارِ عالم اُستوار!</misra>
+        <misra pos="2">تُو نے جب چاہا، کِیا ہر پردگی کو آشکار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">آبِ و گِل تیری حرارت سے جہانِ سوز و ساز</misra>
+        <misra pos="2">ابلہِ جنّت تری تعلیم سے دانائے کار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تجھ سے بڑھ کر فطرتِ آدم کا وہ محرم نہیں</misra>
+        <misra pos="2">سادہ دل بندوں میں جو مشہور ہے پروردگار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کام تھا جن کا فقط تقدیس و تسبیح و طواف</misra>
+        <misra pos="2">تیری غیرت سے ابَد تک سرنِگون و شرمسار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">گرچہ ہیں تیرے مرید افرنگ کے ساحِر تمام</misra>
+        <misra pos="2">اب مجھے ان کی فراست پر نہیں ہے اعتبار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">وہ یہودی فِتنہ گر، وہ روحِ مزدک کا بُروز</misra>
+        <misra pos="2">ہر قبا ہونے کو ہے اس کے جُنوں سے تار تار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">زاغِ دشتی ہو رہا ہے ہمسرِ شاہین و چرغ</misra>
+        <misra pos="2">کتنی سُرعت سے بدلتا ہے مزاجِ روزگار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">چھا گئی آشُفتہ ہو کر وسعتِ افلاک پر</misra>
+        <misra pos="2">جس کو نادانی سے ہم سمجھے تھے اک مُشتِ غبار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">فِتنۀ فردا کی ہیبت کا یہ عالم ہے کہ آج</misra>
+        <misra pos="2">کانپتے ہیں کوہسار و مرغزار و جُوئبار</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">میرے آقا! وہ جہاں زیر و زبر ہونے کو ہے</misra>
+        <misra pos="2">جس جہاں کا ہے فقط تیری سیادت پر مدار</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">اِبلیس</heading>
+    <heading role="rubric">( اپنے مُشیروں سے)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">ہے مرے دستِ تصرّف میں جہانِ رنگ و بو</misra>
+        <misra pos="2">کیا زمیں، کیا مہر و مہ، کیا آسمانِ تُو بتُو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">دیکھ لیں گے اپنی آنکھوں سے تماشا غرب و شرق</misra>
+        <misra pos="2">مَیں نے جب گرما دیا اقوامِ یورپ کا لہُو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کیا امامانِ سیاست، کیا کلیسا کے شیوخ</misra>
+        <misra pos="2">سب کو دیوانہ بنا سکتی ہے میری ایک ہُو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کارگاہِ شیشہ جو ناداں سمجھتا ہے اسے</misra>
+        <misra pos="2">توڑ کر دیکھے تو اس تہذیب کے جام و سبو!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">دستِ فطرت نے کیا ہے جن گریبانوں کو چاک</misra>
+        <misra pos="2">مزدکی منطق کی سوزن سے نہیں ہوتے رفو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کب ڈرا سکتے ہیں مجھ کو اشتراکی کُوچہ گرد</misra>
+        <misra pos="2">یہ پریشاں روزگار، آشفتہ مغز، آشُفتہ مُو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے اگر مجھ کو خطر کوئی تو اُس اُمّت سے ہے</misra>
+        <misra pos="2">جس کی خاکستر میں ہے اب تک شرارِ آرزو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خال خال اس قوم میں اب تک نظر آتے ہیں وہ</misra>
+        <misra pos="2">کرتے ہیں اشکِ سحر گاہی سے جو ظالم وضُو</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جانتا ہے، جس پہ روشن باطنِ ایّام ہے</misra>
+        <misra pos="2">مزدکِیّت فتنہ فردا نہیں، اسلام ہے!</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(۲)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">جانتا ہُوں میں یہ اُمّت حاملِ قُرآں نہیں</misra>
+        <misra pos="2">ہے وہی سرمایہ داری بندۀ مومن کا دِیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جانتا ہُوں میں کہ مشرق کی اندھیری رات میں</misra>
+        <misra pos="2">بے یدِ بیضا ہے پیرانِ حرم کی آستیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">عصرِ حاضر کے تقاضاؤں سے ہے لیکن یہ خوف</misra>
+        <misra pos="2">ہو نہ جائے آشکارا شرعِ پیغمبر کہیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">الحذَر! آئینِ پیغمبر سے سَو بار الحذَر</misra>
+        <misra pos="2">حافظِ نامُوسِ زن، مرد آزما، مرد آفریں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">موت کا پیغام ہر نوعِ غلامی کے لیے</misra>
+        <misra pos="2">نے کوئی فُغفور و خاقاں، نے فقیرِ رہ نشیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کرتا ہے دولت کو ہر آلودگی سے پاک صاف</misra>
+        <misra pos="2">مُنعموں کو مال و دولت کا بناتا ہے امیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">اس سے بڑھ کر اور کیا فکر و عمل کا انقلاب</misra>
+        <misra pos="2">پادشاہوں کی نہیں، اﷲ کی ہے یہ زمیں!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">چشمِ عالم سے رہے پوشیدہ یہ آئِیں تو خوب</misra>
+        <misra pos="2">یہ غنیمت ہے کہ خود مومن ہے محرومِ یقیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے یہی بہتر الٰہیات میں اُلجھا رہے</misra>
+        <misra pos="2">یہ کتابُ اللہ کی تاویلات میں اُلجھا رہے</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(۳)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">توڑ ڈالیں جس کی تکبیریں طلسمِ شش جہات</misra>
+        <misra pos="2">ہو نہ روشن اُس خدا اندیش کی تاریک رات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ابن مریم مر گیا یا زندۀ جاوید ہے</misra>
+        <misra pos="2">ہیں صفاتِ ذاتِ حق، حق سے جُدا یا عینِ ذات؟</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">آنے والے سے مسیحِ ناصری مقصود ہے</misra>
+        <misra pos="2">یا مجدّد، جس میں ہوں فرزندِ مریم کے صفات؟</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہیں کلامُ اللہ کے الفاظ حادث یا قدیم</misra>
+        <misra pos="2">اُمّتِ مرحوم کی ہے کس عقیدے میں نجات؟</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">کیا مسلماں کے لیے کافی نہیں اس دَور میں</misra>
+        <misra pos="2">یہ الٰہیات کے ترشے ہُوئے لات و منات؟</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تم اسے بیگانہ رکھّو عالمِ کردار سے</misra>
+        <misra pos="2">تا بساطِ زندگی میں اس کے سب مُہرے ہوں مات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خیر اسی میں ہے، قیامت تک رہے مومن غلام</misra>
+        <misra pos="2">چھوڑ کر اَوروں کی خاطر یہ جہانِ بے ثبات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہے وہی شعر و تصوّف اس کے حق میں خوب تر</misra>
+        <misra pos="2">جو چھُپا دے اس کی آنکھوں سے تماشائے حیات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہر نفَس ڈرتا ہُوں اس اُمّت کی بیداری سے مَیں</misra>
+        <misra pos="2">ہے حقیقت جس کے دیں کی احتسابِ کائنات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مست رکھّو ذکر و فکرِ صُبحگاہی میں اسے</misra>
+        <misra pos="2">پختہ تر کر دو مزاجِ خانقاہی میں اسے</misra>
+      </bayt>
+    </stanza>
+  </poem>
+  <poem id="ah-nazm-p002" genre="nazm">
+    <heading role="title">بُڈھّے بلوچ کی نصیحت بیٹے کو</heading>
+    <bayt>
+      <misra pos="1">ہو تیرے بیاباں کی ہوا تجھ کو گوارا</misra>
+      <misra pos="2">اس دشت سے بہتر ہے نہ دِلّی نہ بخارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جس سمت میں چاہے صفَتِ سیلِ رواں چل</misra>
+      <misra pos="2">وادی یہ ہماری ہے، وہ صحرا بھی ہمارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">غیرت ہے بڑی چیز جہانِ تگ و دَو میں</misra>
+      <misra pos="2">پہناتی ہے درویش کو تاجِ سرِ دارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">حاصل کسی کامل سے یہ پوشیدہ ہُنَر کر</misra>
+      <misra pos="2">کہتے ہیں کہ شیشے کو بنا سکتے ہیں خارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">افراد کے ہاتھوں میں ہے اقوام کی تقدیر</misra>
+      <misra pos="2">ہر فرد ہے ملّت کے مقدّر کا ستارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">محروم رہا دولتِ دریا سے وہ غوّاص</misra>
+      <misra pos="2">کرتا نہیں جو صُحبتِ ساحل سے کنارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">دِیں ہاتھ سے دے کر اگر آزاد ہو ملّت</misra>
+      <misra pos="2">ہے ایسی تجارت میں مسلماں کا خسارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">دنیا کو ہے پھر معرکۀ رُوح و بدن پیش</misra>
+      <misra pos="2">تہذیب نے پھر اپنے درِندوں کو اُبھارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اللہ کو پامردیِ مومن پہ بھروسا</misra>
+      <misra pos="2">اِبلیس کو یورپ کی مشینوں کا سہارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تقدیرِ اُمَم کیا ہے، کوئی کہہ نہیں سکتا</misra>
+      <misra pos="2">مومن کی فراست ہو تو کافی ہے اشارا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اخلاصِ عمل مانگ نیا گانِ کُہن سے</misra>
+      <misra pos="2">’شاہاں چہ عجب گر بنوازند گدا را!‘</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-nazm-p003" genre="nazm">
+    <heading role="title">تصویر و مصوّر</heading>
+    <heading role="speaker">تصویر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">کہا تصویر نے تصویر گر سے</misra>
+        <misra pos="2">نمائش ہے مری تیرے ہُنر سے</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ولیکن کس قدر نا مُنصفی ہے</misra>
+        <misra pos="2">کہ تُو پوشیدہ ہو میری نظر سے!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">مُصوّر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">گراں ہے چشمِ بینا دیدہ وَر پر</misra>
+        <misra pos="2">جہاں بینی سے کیا گُزری شرَر پر!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">نظر، درد و غم و سوز و تب و تاب</misra>
+        <misra pos="2">تُو اے ناداں، قناعت کر خبر پر</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">تصویر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">خبر، عقل و خِرد کی ناتوانی</misra>
+        <misra pos="2">نظر، دل کی حیاتِ جاودانی</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">نہیں ہے اس زمانے کی تگ و تاز</misra>
+        <misra pos="2">سزاوارِ حدیثِ ’لن ترانی‘</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">مُصوّر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">تو ہے میرے کمالاتِ ہُنر سے</misra>
+        <misra pos="2">نہ ہو نومید اپنے نقش گر سے</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مرے دیدار کی ہے اک یہی شرط</misra>
+        <misra pos="2">کہ تُو پِنہاں نہ ہو اپنی نظر سے</misra>
+      </bayt>
+    </stanza>
+  </poem>
+  <poem id="ah-nazm-p004" genre="nazm">
+    <heading role="title">عالمِ برزخ</heading>
+    <heading role="speaker">مُردہ اپنی قبر سے</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">کیا شے ہے، کس امروز کا فردا ہے قیامت</misra>
+        <misra pos="2">اے میرے شبستاںِ کُہن! کیا ہے قیامت؟</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">قبر</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">اے مُردۀ صد سالہ! تجھے کیا نہیں معلوم؟</misra>
+        <misra pos="2">ہر موت کا پوشیدہ تقاضا ہے قیامت!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">مُردہ</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">جس موت کا پوشیدہ تقاضا ہے قیامت</misra>
+        <misra pos="2">اُس موت کے پھندے میں گرفتار نہیں مَیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہر چند کہ ہوں مُردۀ صد سالہ ولیکن</misra>
+        <misra pos="2">ظُلمت کدۀ خاک سے بیزار نہیں مَیں</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہو رُوح پھر اک بار سوارِ بدنِ زار</misra>
+        <misra pos="2">ایسی ہے قیامت تو خریدار نہیں میں</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">صدائے غیب</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">نے نصیبِ مار و کژدُم، نے نصیبِ دام و دَد</misra>
+        <misra pos="2">ہے فقط محکوم قوموں کے لیے مرگِ ابَد</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">بانگِ اسرافیل اُن کو زندہ کر سکتی نہیں</misra>
+        <misra pos="2">رُوح سے تھا زندگی میں بھی تہی جن کا جسَد</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مر کے جی اُٹھنا فقط آزاد مردوں کا ہے کام</misra>
+        <misra pos="2">گرچہ ہر ذی رُوح کی منزل ہے آغوشِ لَحد</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">قبر</heading>
+    <heading role="rubric">( اپنے مُردے سے)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">آہ، ظالم! تُو جہاں میں بندۀ محکوم تھا</misra>
+        <misra pos="2">مَیں نہ سمجھی تھی کہ ہے کیوں خاک میری سوز ناک</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">تیری مَیّت سے مری تاریکیاں تاریک تر</misra>
+        <misra pos="2">تیری مَیّت سے زمیں کا پردۀ نامُوس چاک</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">الحذَر، محکوم کی مَیّت سے سو بار الحذَر</misra>
+        <misra pos="2">اے سرافیل! اے خدائے کائنات! اے جانِ پاک!</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">صدائے غیب</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">گرچہ برہم ہے قیامت سے نظامِ ہست و بود</misra>
+        <misra pos="2">ہیں اسی آشوب سے بے پردہ اسرارِ وجود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">زلزلے سے کوہ و دَر اُڑتے ہیں مانندِ سحاب</misra>
+        <misra pos="2">زلزلے سے وادیوں میں تازہ چشموں کی نمود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہر نئی تعمیر کو لازم ہے تخریبِ تمام</misra>
+        <misra pos="2">ہے اسی میں مشکلاتِ زندگانی کی کشود</misra>
+      </bayt>
+    </stanza>
+    <heading role="speaker">زمین</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">آہ یہ مرگِ دوام، آہ یہ رزمِ حیات</misra>
+        <misra pos="2">ختم بھی ہوگی کبھی کشمکشِ کائنات!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">عقل کو ملتی نہیں اپنے بُتوں سے نجات</misra>
+        <misra pos="2">عارف و عامی تمام بندۀ لات و منات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خوار ہُوا کس قدر آدمِ یزداں صفات</misra>
+        <misra pos="2">قلب و نظر پر گراں ایسے جہاں کا ثبات</misra>
+      </bayt>
+      <bayt role="fard">
+        <misra pos="1">کیوں نہیں ہوتی سَحر حضرتِ انساں کی رات؟</misra>
+      </bayt>
+    </stanza>
+  </poem>
+  <poem id="ah-nazm-p005" genre="nazm">
+    <heading role="title">معزول شہنشاہ</heading>
+    <bayt>
+      <misra pos="1">ہو مبارک اُس شہنشاہِ نِکو فرجام کو</misra>
+      <misra pos="2">جس کی قربانی سے اسرار ملوکیّت ہیں فاش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">’شاہ‘ ہے برطانوی مندر میں اک مٹّی کا بُت</misra>
+      <misra pos="2">جس کو کر سکتے ہیں، جب چاہیں پُجاری پاش پاش</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہے یہ مُشک آمیز افیوں ہم غلاموں کے لیے</misra>
+      <misra pos="2">ساحرِ انگلیس! مارا خواجۀ دیگر تراش</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-nazm-p006" genre="nazm">
+    <heading role="title">دوزخی کی مناجات</heading>
+    <bayt>
+      <misra pos="1">اس دیرِ کُہن میں ہیں غرض مند پُجاری</misra>
+      <misra pos="2">رنجیدہ بُتوں سے ہوں تو کرتے ہیں خدا یاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">پوجا بھی ہے بے سُود، نمازیں بھی ہیں بے سُود</misra>
+      <misra pos="2">قسمت ہے غریبوں کی وہی نالہ و فریاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہیں گرچہ بلندی میں عمارات فلک بوس</misra>
+      <misra pos="2">ہر شہر حقیقت میں ہے ویرانۀ آباد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تیشے کی کوئی گردشِ تقدیر تو دیکھے</misra>
+      <misra pos="2">سیراب ہے پرویز، جِگر تَشنہ ہے فرہاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہ عِلم، یہ حکمت، یہ سیاست، یہ تجارت</misra>
+      <misra pos="2">جو کچھ ہے، وہ ہے فکرِ مُلوکانہ کی ایجاد</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اللہ! ترا شکر کہ یہ خطّۀ پُر سوز</misra>
+      <misra pos="2">سوداگرِ یورپ کی غلامی سے ہے آزاد!</misra>
+    </bayt>
+  </poem>
+  <poem id="ah-nazm-p007" genre="nazm">
+    <heading role="title">مسعود مرحوم</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">یہ مہر و مہ، یہ ستارے یہ آسمانِ کبود</misra>
+        <misra pos="2">کسے خبر کہ یہ عالم عدَم ہے یا کہ وجود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خیالِ جادہ و منزل فسانہ و افسوں</misra>
+        <misra pos="2">کہ زندگی ہے سراپا رحیلِ بے مقصود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">رہی نہ آہ، زمانے کے ہاتھ سے باقی</misra>
+        <misra pos="2">وہ یادگارِ کمالاتِ احمد و محمود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">زوالِ علم و ہُنر مرگِ ناگہاں اُس کی</misra>
+        <misra pos="2">وہ کارواں کا متاعِ گراں بہا مسعود!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مجھے رُلاتی ہے اہلِ جہاں کی بیدردی</misra>
+        <misra pos="2">فغانِ مُرغِ سَحر خواں کو جانتے ہیں سرود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">نہ کہہ کہ صبر میں پِنہاں ہے چارۀ غمِ دوست</misra>
+        <misra pos="2">نہ کہہ کہ صبر معمّائے موت کی ہے کشود</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">“دلے کہ عاشق و صابر بود مگر سنگ است</misra>
+        <misra pos="2">ز عشق تا بہ صبوری ہزار فرسنگ است”</misra>
+      </bayt>
+    </stanza>
+    <heading role="rubric">(سعدؔیؒ)</heading>
+    <stanza type="band">
+      <bayt>
+        <misra pos="1">نہ مجھ سے پُوچھ کہ عمرِ گریز پا کیا ہے</misra>
+        <misra pos="2">کسے خبر کہ یہ نیرنگ و سیمیا کیا ہے</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">ہُوا جو خاک سے پیدا، وہ خاک میں مستور</misra>
+        <misra pos="2">مگر یہ غَیبتِ صغریٰ ہے یا فنا، کیا ہے!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">غبار راہ کو بخشا گیا ہے ذوقِ جمال</misra>
+        <misra pos="2">خِرد بتا نہیں سکتی کہ مُدّعا کیا ہے</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">دِل و نظر بھی اسی آب و گِل کے ہیں اعجاز</misra>
+        <misra pos="2">نہیں تو حضرتِ انساں کی انتہا کیا ہے؟</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">جہاں کی رُوحِ رواں ’لا اِلٰہَ اِلّا ھُوْ،</misra>
+        <misra pos="2">مسیح و میخ و چلیپا، یہ ماجرا کیا ہے!</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">قصاص خُونِ تمنّا کا مانگیے کس سے</misra>
+        <misra pos="2">گُناہ گار ہے کون، اور خُوں بہا کیا ہے</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">غمیں مشو کہ بہ بندِ جہاں گرفتاریم</misra>
+        <misra pos="2">طلسم ہا شکنَد آں دلے کہ ما داریم</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خودی ہے زندہ تو ہے موت اک مقامِ حیات</misra>
+        <misra pos="2">کہ عشق موت سے کرتا ہے امتحانِ ثبات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خودی ہے زندہ تو دریا ہے بے کرانہ ترا</misra>
+        <misra pos="2">ترے فراق میں مُضطر ہے موجِ نیل و فرات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خودی ہے مُردہ تو مانندِ کاہ پیشِ نسیم</misra>
+        <misra pos="2">خودی ہے زندہ تو سلطانِ جملہ موجودات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">نگاہ ایک تجلّی سے ہے اگر محروم</misra>
+        <misra pos="2">دو صد ہزار تجلّی تلافیِ مافات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">مقام بندۀ مومن کا ہے ورائے سپہر</misra>
+        <misra pos="2">زمیں سے تا بہ ثُریّا تمام لات و منات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">حریمِ ذات ہے اس کا نشیمنِ ابدی</misra>
+        <misra pos="2">نہ تِیرہ خاکِ لحدَ ہے، نہ جلوہ گاہِ صفات</misra>
+      </bayt>
+      <bayt>
+        <misra pos="1">خود آگہاں کہ ازیں خاک داں بروں جَستند</misra>
+        <misra pos="2">طلسمِ مہر و سِپہر و ستارہ بشکستند</misra>
+      </bayt>
+    </stanza>
+  </poem>
+  <poem id="ah-nazm-p008" genre="nazm">
+    <heading role="title">آوازِ غیب</heading>
+    <bayt>
+      <misra pos="1">آتی ہے دمِ صبح صدا عرشِ بریں سے</misra>
+      <misra pos="2">کھویا گیا کس طرح ترا جوہرِ ادراک!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کس طرح ہُوا کُند ترا نشترِ تحقیق</misra>
+      <misra pos="2">ہوتے نہیں کیوں تجھ سے ستاروںکے جگر چاک</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تُو ظاہر و باطن کی خلافت کا سزاوار</misra>
+      <misra pos="2">کیا شُعلہ بھی ہوتا ہے غلامِ خس و خاشاک</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مِہر و مہ و انجم نہیں محکوم ترے کیوں</misra>
+      <misra pos="2">کیوں تیری نگاہوں سے لرزتے نہیں افلاک</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اب تک ہے رواں گرچہ لہُو تیری رگوں میں</misra>
+      <misra pos="2">نے گرمیِ افکار، نہ اندیشۀ بے باک</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">روشن تو وہ ہوتی ہے، جہاں بیں نہیں ہوتی</misra>
+      <misra pos="2">جس آنکھ کے پردوں میں نہیں ہے نگَہِ پاک</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">باقی نہ رہی تیری وہ آئینہ ضمیری</misra>
+      <misra pos="2">اے کُشتۀ سُلطانی و مُلّائی و پیری!</misra>
+    </bayt>
+  </poem>
+</section>

@@ -1,0 +1,404 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<section id="bj-rubaiyat" genre="rubaiyat" xml:lang="ur">
+  <heading role="title">رُباعیات</heading>
+  <poem id="bj-rubaiyat-p001" genre="rubai">
+    <bayt>
+      <misra pos="1">رہ و رسمِ حرم نا محرمانہ</misra>
+      <misra pos="2">کلیسا کی ادا سوداگرانہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تبّرک ہے مرا پیراہنِ چاک</misra>
+      <misra pos="2">نہیں اہلِ جُنوں کا یہ زمانہ</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p002" genre="rubai">
+    <bayt>
+      <misra pos="1">ظلامِ بحر میں کھو کر سنبھل جا</misra>
+      <misra pos="2">تڑپ جا، پیچ کھا کھا کر بدل جا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہیں ساحل تری قسمت میں اے موج</misra>
+      <misra pos="2">اُبھر کر جس طرف چاہے نکل جا!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p003" genre="rubai">
+    <bayt>
+      <misra pos="1">مکانی ہُوں کہ آزادِ مکاں ہُوں</misra>
+      <misra pos="2">جہاں بِیں ہُوں کہ خود سارا جہاں ہُوں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">وہ اپنی لامکانی میں رہیں مست</misra>
+      <misra pos="2">مجھے اتنا بتا دیں مَیں کہاں ہُوں!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p004" genre="rubai">
+    <bayt>
+      <misra pos="1">خودی کی خلوتوں میں گُم رہا مَیں</misra>
+      <misra pos="2">خدا کے سامنے گویا نہ تھا مَیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ دیکھا آنکھ اٹھا کر جلوۀ دوست</misra>
+      <misra pos="2">قیامت میں تماشا بن گیا مَیں!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p005" genre="rubai">
+    <bayt>
+      <misra pos="1">پریشاں کاروبارِ آشنائی</misra>
+      <misra pos="2">پریشاں تر مری رنگیں نوائی!</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کبھی مَیں ڈھونڈتا ہوں لذّتِ وصل</misra>
+      <misra pos="2">خوش آتا ہے کبھی سوزِ جُدائی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p006" genre="rubai">
+    <bayt>
+      <misra pos="1">یقیں، مثلِ خلیل آتش نشینی</misra>
+      <misra pos="2">یقیں، اﷲ مستی، خود گزینی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">سُن، اے تہذیبِ حاضر کے گرفتار</misra>
+      <misra pos="2">غلامی سے بَتر ہے بے یقینی</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p007" genre="rubai">
+    <bayt>
+      <misra pos="1">عرب کے سوز میں سازِ عجم ہے</misra>
+      <misra pos="2">حرم کا راز توحیدِ اُمَم ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تہی وحدت سے ہے اندیشۀ غرب</misra>
+      <misra pos="2">کہ تہذیبِ فرنگی بے حرم ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p008" genre="rubai">
+    <bayt>
+      <misra pos="1">کوئی دیکھے تو میری نَے نوازی</misra>
+      <misra pos="2">نفس ہندی، مقامِ نغمہ تازی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نِگہ آلُودۀ اندازِ افرنگ</misra>
+      <misra pos="2">طبیعت غزنوی، قسمت ایازی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p009" genre="rubai">
+    <bayt>
+      <misra pos="1">ہر اک ذرّے میں ہے شاید مکیں دل</misra>
+      <misra pos="2">اسی جلوَت میں ہے خلوَت نشیں دل</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اسیرِ دوش و فردا ہے و لیکن</misra>
+      <misra pos="2">غلامِ گردشِ دوراں نہیں دل</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p010" genre="rubai">
+    <bayt>
+      <misra pos="1">ترا اندیشہ افلاکی نہیں ہے</misra>
+      <misra pos="2">تری پرواز لولاکی نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">یہ مانا اصل شاہینی ہے تیری</misra>
+      <misra pos="2">تری آنکھوں میں بے باکی نہیں ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p011" genre="rubai">
+    <bayt>
+      <misra pos="1">نہ مومن ہے نہ مومن کی امیری</misra>
+      <misra pos="2">رہا صُوفی، گئی روشن ضمیری</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خدا سے پھر وہی قلب و نظر مانگ</misra>
+      <misra pos="2">نہیں ممکن امیری بے فقیری</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p012" genre="rubai">
+    <bayt>
+      <misra pos="1">خودی کی جلوتوں میں مُصطفائی</misra>
+      <misra pos="2">خودی کی خلوَتوں میں کبریائی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">زمین و آسمان و کُرسی و عرش</misra>
+      <misra pos="2">خودی کی زد میں ہے ساری خُدائی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p013" genre="rubai">
+    <bayt>
+      <misra pos="1">نِگہ اُلجھی ہوئی ہے رنگ و بُو میں</misra>
+      <misra pos="2">خرد کھوئی گئی ہے چار سُو میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ چھوڑ اے دِل فغانِ صُبح گاہی</misra>
+      <misra pos="2">اماں شاید مِلے، ’اﷲ ھُو‘ میں!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p014" genre="rubai">
+    <bayt>
+      <misra pos="1">جمالِ عشق و مستی نَے نوازی</misra>
+      <misra pos="2">جلالِ عشق و مستی بے نیازی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کمالِ عشق و مستی ظرفِ حیدرؓ</misra>
+      <misra pos="2">زوالِ عشق و مستی حرفِ رازی</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p015" genre="rubai">
+    <bayt>
+      <misra pos="1">وہ میرا رونقِ محفل کہاں ہے</misra>
+      <misra pos="2">مری بجلی، مرا حاصل کہاں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مقام اس کا ہے دل کی خلوَتوں میں</misra>
+      <misra pos="2">خدا جانے مقامِ دل کہاں ہے!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p016" genre="rubai">
+    <bayt>
+      <misra pos="1">سوارِ ناقہ و محمل نہیں میں</misra>
+      <misra pos="2">نشانِ جادہ ہوں، منزل نہیں میں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مری تقدیر ہے خاشاک سوزی</misra>
+      <misra pos="2">فقط بجلی ہوں مَیں، حاصل نہیں میں</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p017" genre="rubai">
+    <bayt>
+      <misra pos="1">ترے سینے میں دَم ہے، دل نہیں ہے</misra>
+      <misra pos="2">ترا دَم گرمیِ محفل نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">گزر جا عقل سے آگے کہ یہ نُور</misra>
+      <misra pos="2">چراغِ راہ ہے، منزل نہیں ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p018" genre="rubai">
+    <bayt>
+      <misra pos="1">ترا جوہر ہے نُوری، پاک ہے تُو</misra>
+      <misra pos="2">فروغِ دیدۀ افلاک ہے تُو</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ترے صیدِ زبوں افرشتہ و حُور</misra>
+      <misra pos="2">کہ شاہینِ شہِ لولاکؐ ہے تُو!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p019" genre="rubai">
+    <bayt>
+      <misra pos="1">محبت کا جُنوں باقی نہیں ہے</misra>
+      <misra pos="2">مسلمانوں میں خُوں باقی نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">صفیں کج، دل پریشاں، سجدہ بے ذوق</misra>
+      <misra pos="2">کہ جذبِ اندرُوں باقی نہیں ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p020" genre="rubai">
+    <bayt>
+      <misra pos="1">خودی کے زور سے دُنیا پہ چھا جا</misra>
+      <misra pos="2">مقامِ رنگ و بُو کا راز پا جا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">برنگِ بحر ساحل آشنا رہ</misra>
+      <misra pos="2">کفِ ساحل سے دامن کھینچتا جا</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p021" genre="rubai">
+    <bayt>
+      <misra pos="1">چمن میں رختِ گُل شبنم سے تر ہے</misra>
+      <misra pos="2">سمن ہے، سبزہ ہے، بادِ سَحر ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مگر ہنگامہ ہو سکتا نہیں گرم</misra>
+      <misra pos="2">یہاں کا لالہ بے سوزِ جگر ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p022" genre="rubai">
+    <bayt>
+      <misra pos="1">خرد سے راہرو روشن بصر ہے</misra>
+      <misra pos="2">خرد کیا ہے، چراغِ رہ گزر ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">درُونِ خانہ ہنگامے ہیں کیا کیا</misra>
+      <misra pos="2">چراغِ رہ گزر کو کیا خبر ہے!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p023" genre="rubai">
+    <bayt>
+      <misra pos="1">جوانوں کو مری آہِ سَحر دے</misra>
+      <misra pos="2">پھر ان شاہیں بچوں کو بال و پر دے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خدایا! آرزو میری یہی ہے</misra>
+      <misra pos="2">مرا نورِ بصیرت عام کر دے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p024" genre="rubai">
+    <bayt>
+      <misra pos="1">تری دنیا جہانِ مُرغ و ماہی</misra>
+      <misra pos="2">مری دنیا فُغانِ صبح گاہی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تری دنیا میں مَیں محکوم و مجبور</misra>
+      <misra pos="2">مِری دنیا میں تیری پادشاہی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p025" genre="rubai">
+    <bayt>
+      <misra pos="1">کرم تیرا کہ بے جوہر نہیں مَیں</misra>
+      <misra pos="2">غلامِ طغرل و سنجر نہیں مَیں</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">جہاں بِینی مری فطرت ہے لیکن</misra>
+      <misra pos="2">کسی جمشید کا ساغر نہیں مَیں</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p026" genre="rubai">
+    <bayt>
+      <misra pos="1">وہی اصلِ مکان و لامکاں ہے</misra>
+      <misra pos="2">مکاں کیا شے ہے، اندازِ بیاں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خِضَر کیونکر بتائے، کیا بتائے</misra>
+      <misra pos="2">اگر ماہی کہے دریا کہاں ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p027" genre="rubai">
+    <bayt>
+      <misra pos="1">کبھی آوارہ و بے خانماں عشق</misra>
+      <misra pos="2">کبھی شاہِ شہاں نوشیرواں عشق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کبھی میداں میں آتا ہے زرہ پوش</misra>
+      <misra pos="2">کبھی عُریان و بے تیغ و سناں عشق!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p028" genre="rubai">
+    <bayt>
+      <misra pos="1">کبھی تنہائیِ کوہ و دمن عشق</misra>
+      <misra pos="2">کبھی سوز و سرُور و انجمن عشق</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کبھی سرمایۀ محراب و منبر</misra>
+      <misra pos="2">کبھی مولا علیؓ خیبر شکن عشق!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p029" genre="rubai">
+    <bayt>
+      <misra pos="1">عطا اسلاف کا جذبِ دُروں کر</misra>
+      <misra pos="2">شریکِ زمرۀ ’لَا یحْزَنُوْں‘ کر</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خرد کی گُتھّیاں سُلجھا چُکا مَیں</misra>
+      <misra pos="2">مرے مَولا مجھے صاحِب جُنوں کر!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p030" genre="rubai">
+    <bayt>
+      <misra pos="1">یہ نکتہ میں نے سیکھا بُوالحسن سے</misra>
+      <misra pos="2">کہ جاں مرتی نہیں مرگِ بدن سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">چمک سورج میں کیا باقی رہے گی</misra>
+      <misra pos="2">اگر بیزار ہو اپنی کِرن سے!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p031" genre="rubai">
+    <bayt>
+      <misra pos="1">خرد واقف نہیں ہے نیک و بد سے</misra>
+      <misra pos="2">بڑھی جاتی ہے ظالم اپنی حد سے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">خدا جانے مجھے کیا ہو گیا ہے</misra>
+      <misra pos="2">خرد بیزار دل سے، دِل خرد سے!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p032" genre="rubai">
+    <bayt>
+      <misra pos="1">خدائی اہتمامِ خشک و تر ہے</misra>
+      <misra pos="2">خداوندا! خدائی دردِ سر ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ولیکن بندگی، استغفراﷲ!</misra>
+      <misra pos="2">یہ دردِ سر نہیں، دردِ جگر ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p033" genre="rubai">
+    <bayt>
+      <misra pos="1">یہی آدم ہے سُلطاں بحر و بَر کا</misra>
+      <misra pos="2">کہوں کیا ماجرا اس بے بصر کا</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نہ خود بیں، نَے خدا بیں نے جہاں بیں</misra>
+      <misra pos="2">یہی شہکار ہے تیرے ہُنر کا!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p034" genre="rubai">
+    <bayt>
+      <misra pos="1">دمِ عارف نسیمِ صبح دم ہے</misra>
+      <misra pos="2">اسی سے ریشۀ معنی میں نَم ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">اگر کوئی شعیب آئے میَسّر</misra>
+      <misra pos="2">شبانی سے کِلیمی دو قدم ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p035" genre="rubai">
+    <bayt>
+      <misra pos="1">رگوں میں وہ لہُو باقی نہیں ہے</misra>
+      <misra pos="2">وہ دل، وہ آرزو باقی نہیں ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">نماز و روزہ و قربانی و حج</misra>
+      <misra pos="2">یہ سب باقی ہیں، تُو باقی نہیں ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p036" genre="rubai">
+    <bayt>
+      <misra pos="1">کھُلے جاتے ہیں اسرارِ نہانی</misra>
+      <misra pos="2">گیا دَورِ حدیثِ ’لن ترانی‘</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">ہوئی جس کی خودی پہلے نمودار</misra>
+      <misra pos="2">وہی مہدی، وہی آخر زمانی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p037" genre="rubai">
+    <bayt>
+      <misra pos="1">زمانے کی یہ گردش جاودانہ</misra>
+      <misra pos="2">حقیقت ایک تُو، باقی فسانہ</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">کسی نے دوش دیکھا ہے نہ فردا</misra>
+      <misra pos="2">فقط امروز ہے تیرا زمانہ</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p038" genre="rubai">
+    <bayt>
+      <misra pos="1">حکیمی، نامسلمانی خودی کی</misra>
+      <misra pos="2">کلیمی، رمزِ پنہانی خودی کی</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تجھے گُر فقر و شاہی کا بتا دوں</misra>
+      <misra pos="2">غریبی میں نگہبانی خودی کی!</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p039" genre="rubai">
+    <bayt>
+      <misra pos="1">ترا تن رُوح سے ناآشنا ہے</misra>
+      <misra pos="2">عجب کیا! آہ تیری نارسا ہے</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">تنِ بے رُوح سے بیزار ہے حق</misra>
+      <misra pos="2">خدائے زندہ، زندوں کا خدا ہے</misra>
+    </bayt>
+  </poem>
+  <poem id="bj-rubaiyat-p040" genre="qita">
+    <bayt>
+      <misra pos="1"><takhallus>اقبالؔ</takhallus> نے کل اہلِ خیاباں کو سُنایا</misra>
+      <misra pos="2">یہ شعرِ نشاط آور و پُر سوز و طرب ناک</misra>
+    </bayt>
+    <bayt>
+      <misra pos="1">مَیں صُورتِ گُل دستِ صبا کا نہیں محتاج</misra>
+      <misra pos="2">کرتا ہے مرا جوشِ جُنوں میری قبا چاک</misra>
+    </bayt>
+  </poem>
+</section>

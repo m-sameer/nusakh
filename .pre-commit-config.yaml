@@ -1,14 +1,9 @@
-# Pre-commit hooks for nusakh repository
-# See https://pre-commit.com for more information
-
 repos:
   - repo: local
     hooks:
-      # Validate CITATION.cff before commit
-      - id: validate-citation
-        name: Validate CITATION.cff
-        entry: cffconvert --validate
+      - id: nusakh-validate
+        name: Validate corpora and metadata
+        entry: python -m nusakh validate --no-rebuild
         language: system
         pass_filenames: false
-        files: ^CITATION\.cff$
-        description: "Validates CITATION.cff file format"
+        always_run: true

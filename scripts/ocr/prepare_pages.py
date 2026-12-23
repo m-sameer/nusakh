@@ -3,7 +3,7 @@
 Prepare PDF pages for OCR processing.
 
 Converts scanned PDF volumes to 300 DPI PNG images with optional deskewing.
-Outputs are saved to ocr-workspace/page-images/ for import into eScriptorium.
+Outputs are saved to ocr-workspace/page-images/ for import into LAREX.
 
 Usage:
     python3 scripts/ocr/prepare_pages.py <pdf-path> [--volume <name>] [--dpi <300>] [--deskew]
@@ -413,8 +413,8 @@ Examples:
     
     if manifest:
         print("\n✓ Ready for next step:")
-        print(f"  1. Import PNGs from {manifest['output_directory']} into eScriptorium")
-        print(f"  2. Transcribe/verify pages in eScriptorium")
+        print(f"  1. Import PNGs from {manifest['output_directory']} into LAREX")
+        print(f"  2. Transcribe/verify pages in LAREX")
         print(f"  3. Export verified PAGE-XML to corpora/dagh/verified_xml/")
         sys.exit(0)
     else:

@@ -1,170 +1,59 @@
 # nusakh (نسخ)
 
-**Digital Critical Editions of Classical Urdu Poetry**
+TEI P5 corpora of Urdu poetry, with line-level JSONL derived from them. Every file can be rebuilt from its source by script.
 
-*نسخ — Preserving the Poetic Heritage of Urdu in Digital Form*
+> [!WARNING]
+> **Do not use the Iqbal corpus from version 1.0.0.** It lost text in 59 verse lines and left out 4 verse lines and 106 speaker and section labels. See the [changelog](CHANGELOG.md).
 
-A scholarly open-source corpus repository dedicated to creating deterministic, machine-readable TEI-P5 digital editions of classical Urdu poetry collections.
+## Contents
 
-## 🎯 Mission
+<!-- stats:start -->
+| Corpus | Poems | Other entries | Couplets | Verse lines | Lines with encoded variants |
+|---|---:|---:|---:|---:|---:|
+| Ghalib | 522 | 38 | 4,269 | 8,745 | 24 |
+| Iqbal | 629 | 0 | 4,732 | 9,473 | 0 |
+<!-- stats:end -->
 
-*Preserving the poetic heritage of Urdu literature in digital form — verbatim, reproducible, and open.*
+*Other entries* are fragments and stray verses that the source prints in a miscellany. How each unit is counted is defined in [`nusakh/tei.py`](nusakh/tei.py). These figures are generated from the data.
 
-This project embodies the spirit of **نسخ** (nusakh) — the traditional art of manuscript transcription — applied to the digital age. We create critical editions that:
+| Corpus | Source | What it is |
+|---|---|---|
+| Ghalib | [saadatm/ghalib](https://github.com/saadatm/ghalib), commit `03fcabc` | Text collated by Juweria Riaz Masood from earlier editions, with her notes |
+| Iqbal | [Iqbal Cyber Library e-text 2332](https://iqbalcyberlibrary.net/txt/2332.txt) | E-text of the Iqbal Academy Pakistan edition |
+| Dagh | Not yet published | OCR in progress; see [the workflow](docs/OCR-WORKFLOW.md) |
 
-- **Preserve** every diacritic, ZWNJ, and Perso-Arabic character exactly as in source manuscripts
-- **Document** variant readings through scholarly critical apparatus
-- **Enable** computational analysis through machine-readable JSONL exports
-- **Share** openly under CC0 1.0 / MIT licenses for unrestricted research use
-- **Verify** through automated validation (16 tests, all passing)
+## What this is, and is not
 
-> 🌹 **Zero LLM Transcription** — All text converted deterministically via Python scripts, preserving the integrity of centuries-old poetic tradition.
+These are encodings of texts that others edited. They are not new critical editions: nothing here has been collated afresh against manuscripts or printed books. Ghalib carries the source's notes, and only variants that could be recognised with certainty are encoded as `<app>`. Iqbal has no apparatus. Read the [known issues](docs/KNOWN-ISSUES.md) before relying on the data.
 
-## 📊 Corpus Statistics
+## Use
 
-| Corpus | Poems | Couplets | Lines | TEI Size | JSONL Size |
-|--------|-------|----------|-------|----------|------------|
-| **Ghalib** | 512 | 4,271 | 8,745 | 1.9 MB | 6.1 MB |
-| **Iqbal** | 627 | 4,741 | 9,469 | 1.9 MB | 4.6 MB |
-| **Total** | **1,139** | **9,012** | **18,214** | 3.8 MB | 10.7 MB |
+- TEI: `corpora/*/tei/*.xml`
+- JSONL: `corpora/*/derived/*.jsonl`, described in the [data dictionary](docs/DATA-DICTIONARY.md)
 
-> ✨ Statistics auto-generated from `manifest.json` — run `python3 scripts/export_jsonl.py --update-manifest` to update.
+Cite a line by its `xml:id` and the version of the dataset.
 
----
+## Rebuild and check
 
-## 📚 Current Corpora
-
-This repository currently hosts **2** digital critical editions:
-
-### Ghalib
-
-| Attribute | Details |
-|-----------|---------|
-| **Poet** | Mirza Asadullah Khan Ghalib (1797–1869) |
-| **Source** | [saadatm/ghalib](https://github.com/saadatm/ghalib) by Saadat Matin |
-| **Collation** | Juweria Riaz Masood (2019) |
-| **Poems** | 512 |
-| **Couplets** | 4,271 |
-| **Lines** | 8,745 |
-
-> Converted from Saadat Matin's Racket/Pollen web book, preserving all critical apparatus and variant readings from multiple historical editions (Nizami 1862, Raza 1995, Hamidiyah 1821 MS, etc.)
-
-### Iqbal
-
-| Attribute | Details |
-|-----------|---------|
-| **Poet** | Sir Allama Muhammad Iqbal (1877–1938) |
-| **Source** | Iqbal Academy Pakistan Standard Edition |
-| **Publisher** | Iqbal Academy Pakistan, Government of Pakistan |
-| **Diwans** | Bang-e-Dra, Bal-e-Jibril, Zarb-e-Kalim, Armaghan-e-Hijaz |
-| **Poems** | 627 |
-| **Couplets** | 4,741 |
-| **Lines** | 9,469 |
-
-> Transcribed from the official standard edition published by the Iqbal Academy Pakistan, the authoritative scholarly body for Iqbal's literary legacy.
-
----
-
-## 🔍 Data Integrity
-
-| Corpus | TEI Total | In `<note>` | Primary | JSONL | Match |
-|--------|-----------|-------------|---------|-------|-------|
-| Ghalib | 8,773 | 28 | 8,745 | 8,745 | ✅ |
-| Iqbal | 9,469 | 0 | 9,469 | 9,469 | ✅ |
-| **Total** | **18,242** | **28** | **18,214** | **18,214** | ✅ |
-
-> **Note:** Lines in `<note>` elements are editorial footnotes quoting variant couplets. They are preserved in TEI for scholarly completeness but excluded from JSONL for primary text analysis.
-
----
-
-## ✅ Validation Suite
-
-- **Total Tests:** 16
-- **Passing:** 16 ✅
-- **Failing:** 0 ❌
-
-**Tests include:**
-- XML Well-formedness (both corpora)
-- TEI-P5 RelaxNG Schema validation
-- ID Integrity checks
-- Line count verification
-- Non-empty line validation
-- No note leakage in JSONL
-- Metadata file validation (.zenodo.json, CITATION.cff)
-- Manifest checksum and count verification
-
----
-
-## 📦 Repository Metadata
-
-- **Title:** "nusakh (نسخ): Classical Urdu Poetry TEI-P5 Corpora"
-- **Version:** 1.0.0
-- **DOI:** [10.5281/zenodo.25534149](https://doi.org/10.5281/zenodo.25534149)
-- **Schema Version:** 1.0
-- **Release:** 1.0.0
-
-**Checksums:**
-- **Ghalib TEI SHA-256:** `13125424fe4a48053742384c6c628655d2f531f675b42ffc4f6f65da23bf4bfd`
-- **Ghalib JSONL SHA-256:** `60ebea4fa673853e434467e914a82252f84e482ca04a68456f85bbbc4cf66a31`
-- **Iqbal TEI SHA-256:** `fa93c0ced971e710fd2037ee1ab5142c898a7391bc48b74844feba82f3824562`
-- **Iqbal JSONL SHA-256:** `7850a04e07efecd8594def3a4e6955d7ca5d43002de9584d03a53cbdd691d5d6`
-
----
-
-## 📖 Citation
-
-```bibtex
-@dataset{nusakh-v1.0.0,
-  author    = {Sameer, Mohammad and Matin, Saadat and Iqbal Academy Pakistan},
-  title     = {nusakh (نسخ): Classical Urdu Poetry TEI-P5 Corpora},
-  year      = {2026},
-  publisher = {Zenodo},
-  version   = {v1.0.0},
-  doi       = {10.5281/zenodo.25534149},
-  url       = {https://github.com/m-sameer/nusakh}
-}
+```sh
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python -m nusakh fetch      # Ghalib source at the pinned commit
+python -m nusakh all        # rebuild TEI, JSONL, manifest and the table above
+python -m nusakh validate   # schema, references, fresh-build comparison, metadata
+python -m unittest discover -s tests
 ```
 
----
+A check that cannot run counts as a failure.
 
-## 🛠️ Development
+## Documentation
 
-```bash
-# Clone repository
-git clone https://github.com/m-sameer/nusakh.git
-cd nusakh
+- [Provenance](docs/PROVENANCE.md): where each text comes from and how it was converted
+- [Editorial decisions](docs/EDITORIAL.md): every change and interpretation
+- [Known issues](docs/KNOWN-ISSUES.md)
+- [Rights](docs/RIGHTS.md)
+- [OCR workflow](docs/OCR-WORKFLOW.md)
 
-# Setup development environment
-./setup.sh
+## Citation and licence
 
-# Or manually:
-pip install -r requirements-dev.txt
-pre-commit install
-
-# Run validation
-python3 scripts/validate_tei.py
-```
-
----
-
-## 📄 License
-
-| Component | License |
-|-----------|---------|
-| Original Poetry | Public Domain |
-| TEI XML Encoding | CC0 1.0 |
-| JSONL Data | CC0 1.0 |
-| Python Scripts | MIT License |
-
----
-
-## 🔗 Links
-
-- **GitHub:** https://github.com/m-sameer/nusakh
-- **Zenodo:** https://doi.org/10.5281/zenodo.25534149
-- **Issues:** https://github.com/m-sameer/nusakh/issues
-
----
-
-**Repository:** `m-sameer/nusakh` (نسخ)  
-**Archived:** Zenodo DOI 10.5281/zenodo.25534149
+See [`CITATION.cff`](CITATION.cff). Please also cite the source editions. Licences differ by component; see [Rights](docs/RIGHTS.md).

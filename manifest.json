@@ -1,33 +1,46 @@
 {
-  "schema_version": "1.0",
-  "release": "1.0.0",
+  "schema_version": "1.1",
+  "release": "1.1.0.dev0",
   "corpora": {
     "ghalib": {
       "corpus_id": "kulliyat-e-ghalib",
-      "tei_path": "corpora/ghalib/tei/kulliyat-e-ghalib.xml",
-      "jsonl_path": "corpora/ghalib/derived/kulliyat-e-ghalib.jsonl",
-      "tei_sha256": "13125424fe4a48053742384c6c628655d2f531f675b42ffc4f6f65da23bf4bfd",
-      "counts": {
-        "poems": 512,
-        "couplets": 4271,
-        "lines": 8745
+      "source": {
+        "description": "saadatm/ghalib, web edition of the text collated by Juweria Riaz Masood",
+        "url": "https://github.com/saadatm/ghalib",
+        "commit": "03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+        "rights": "cc0"
       },
-      "upstream_base_url": "https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c",
-      "upstream_source": "Saadat Matin (saadatm/ghalib)",
-      "jsonl_sha256": "60ebea4fa673853e434467e914a82252f84e482ca04a68456f85bbbc4cf66a31"
+      "tei_path": "corpora/ghalib/tei/kulliyat-e-ghalib.xml",
+      "tei_sha256": "2cc6d1e43a82cb771ff8836e918146ad140e2bd1483351475ede5648f6da62de",
+      "jsonl_path": "corpora/ghalib/derived/kulliyat-e-ghalib.jsonl",
+      "jsonl_sha256": "e5493ec4dcb7edc804a020a46ff9d6dce0b13cd0784199dcc757cdb194d71f49",
+      "counts": {
+        "poems": 522,
+        "entries": 38,
+        "couplets": 4269,
+        "lines": 8745,
+        "lines_with_variants": 24
+      }
     },
     "iqbal": {
       "corpus_id": "kulliyat-e-iqbal",
-      "tei_path": "corpora/iqbal/tei/kulliyat-e-iqbal.xml",
-      "jsonl_path": "corpora/iqbal/derived/kulliyat-e-iqbal.jsonl",
-      "tei_sha256": "fa93c0ced971e710fd2037ee1ab5142c898a7391bc48b74844feba82f3824562",
-      "counts": {
-        "poems": 627,
-        "couplets": 4741,
-        "lines": 9469
+      "source": {
+        "description": "Iqbal Cyber Library e-text 2332 of Kulliyat-e-Iqbal (Urdu), Iqbal Academy Pakistan",
+        "url": "https://iqbalcyberlibrary.net/txt/2332.txt",
+        "sha256": "23faf3f4bd83eec39ab0bf0e679ad3fb4da2d9430eb3ead5d41e690d9e295ea3",
+        "rights": "unresolved"
       },
-      "upstream_source": "Iqbal Academy Pakistan",
-      "jsonl_sha256": "7850a04e07efecd8594def3a4e6955d7ca5d43002de9584d03a53cbdd691d5d6"
+      "tei_path": "corpora/iqbal/tei/kulliyat-e-iqbal.xml",
+      "tei_sha256": "f9935d211a84c1237a2bdcfb1a31c78fb1d7e7a32180cceb97cfe9a3d5ac1c6d",
+      "jsonl_path": "corpora/iqbal/derived/kulliyat-e-iqbal.jsonl",
+      "jsonl_sha256": "9982c065b8f1c57e9b81de0f577431994fe91c7ed8d7914d3de390e8319b81da",
+      "counts": {
+        "poems": 629,
+        "entries": 0,
+        "couplets": 4732,
+        "lines": 9473,
+        "lines_with_variants": 0
+      }
     }
   }
 }
