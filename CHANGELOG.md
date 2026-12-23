@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 (2026-12-23)
+
+- Ghalib: credited by name everyone listed on the credits page of the web edition, in the TEI header, README, citation file and Zenodo metadata. Six of the UrduWeb.org typists had appeared only as "volunteers", and Owais Qarni, who typed the Raza edition, was missing.
+- The verse text and notes are unchanged in both corpora.
+
 ## 1.1.0 (2026-12-23)
 
 ### Corrected data: Iqbal

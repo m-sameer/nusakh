@@ -207,12 +207,23 @@ FOOTNOTE_AUTHOR_RESP: Dict[str, str] = {
     "اعجاز عبید، جویریہ مسعود": "#iu #jm",
 }
 
-# Canonical editorial/contributor agents emitted as <respStmt xml:id="..."> in <titleStmt>
-EDITORIAL_AGENTS: List[Tuple[str, str, str, str]] = [
-    ("jm", "Editor & Collator", "Juweria Riaz Masood", "جویریہ ریاض مسعود"),
-    ("iu", "Co-editor & Proofreader (UrduWeb Edition)", "Ijaz Ubaid (Ijaz Akhtar)", "اعجاز عبید"),
-    ("hak", "Source Apparatus Editor (1969 Edition)", "Hamid Ali Khan", "حامد علی خاں"),
-    ("hhk", "Editor of Nuskha-e Hamidiyah (1969)", "Prof. Hamid Ahmad Khan", "پروفیسر حمید احمد خان"),
-    ("urduweb_team", "Digitization & Proofreading Community", "Urdu Mahfil / UrduWeb.org Volunteers", "اردو محفل ٹیم"),
-    ("sm", "Pollen Web Book Author & Designer", "Saadat Mateen", "سعادت متین"),
+# People credited in <titleStmt>. Roles follow the credits page of the web edition
+# (اتحاد-عمل.html.pm). The spellings in Latin script are ours unless the source gives one.
+EDITORIAL_AGENTS: List[Tuple[str, str, List[Tuple[str, str]]]] = [
+    ("iu", "Arrangement and research, correction and additions, with Juweria Riaz Masood; typing",
+     [("Ijaz Ubaid (Ijaz Akhtar)", "اعجاز عبید (اعجاز اختر)")]),
+    ("urduweb_team", "Typing of the Diwan (UrduWeb.org team, 2006)", [
+        ("Syeda Shagufta", "سیدہ شگفتہ"),
+        ("Nabeel Naqvi", "نبیل نقوی"),
+        ("Shoaib Iftikhar", "شعیب افتخار"),
+        ("Mohib Alvi", "محب علوی"),
+        ("Rizwan", "رضوان"),
+        ("Shamshad Ahmad Khan", "شمشاد احمد خان"),
+    ]),
+    ("oq", "Typing of the Raza edition", [("Owais Qarni", "اویس قرنی")]),
+    ("sm", "Creation of the web edition (2021)", [("Saadat Mateen", "سعادت متین")]),
+    ("hak", "Editor of the 1969 Diwan whose notes the web edition includes",
+     [("Hamid Ali Khan", "حامد علی خاں")]),
+    ("hhk", "Editor of Nuskha-e Hamidiyah (1969)",
+     [("Prof. Hamid Ahmad Khan", "پروفیسر حمید احمد خان")]),
 ]

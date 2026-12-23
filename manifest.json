@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "release": "1.1.0",
+  "release": "1.1.1",
   "corpora": {
     "ghalib": {
       "corpus_id": "kulliyat-e-ghalib",
@@ -11,7 +11,7 @@
         "rights": "cc0"
       },
       "tei_path": "corpora/ghalib/tei/kulliyat-e-ghalib.xml",
-      "tei_sha256": "2cc6d1e43a82cb771ff8836e918146ad140e2bd1483351475ede5648f6da62de",
+      "tei_sha256": "1fd6bcf1bc4a4143d354faef7fe8e619b94f4f15de13a7f11879096b5af91e01",
       "jsonl_path": "corpora/ghalib/derived/kulliyat-e-ghalib.jsonl",
       "jsonl_sha256": "e5493ec4dcb7edc804a020a46ff9d6dce0b13cd0784199dcc757cdb194d71f49",
       "counts": {

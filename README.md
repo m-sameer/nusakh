@@ -26,6 +26,21 @@ TEI P5 corpora of Urdu poetry, with line-level JSONL derived from them. Every fi
 
 These are encodings of texts that others edited. They are not new critical editions: nothing here has been collated afresh against manuscripts or printed books. Ghalib carries the source's notes, and only variants that could be recognised with certainty are encoded as `<app>`. Iqbal has no apparatus. Read the [known issues](docs/KNOWN-ISSUES.md) before relying on the data.
 
+## Credits
+
+The Ghalib corpus rests on the work of the volunteers of [Urdu Mahfil](https://www.urduweb.org/mehfil/) (UrduWeb.org) and on the [web edition](https://saadatm.github.io/ghalib/) made from it. This project only encoded their text. Roles follow the edition's own credits page, [اتحادِ عمل](https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B9%D9%85%D9%84.html.pm).
+
+| Work | People |
+|---|---|
+| Arrangement and research; correction and additions | Juweria Riaz Masood (جویریہ ریاض مسعود), Ijaz Ubaid (اعجاز عبید) |
+| Typing of the *Diwan*, UrduWeb.org team | Ijaz Ubaid (also known as Ijaz Akhtar, اعجاز اختر), Syeda Shagufta (سیدہ شگفتہ), Nabeel Naqvi (نبیل نقوی), Shoaib Iftikhar (شعیب افتخار), Mohib Alvi (محب علوی), Rizwan (رضوان), Shamshad Ahmad Khan (شمشاد احمد خان) |
+| Typing of the Raza edition | Owais Qarni (اویس قرنی) |
+| Web edition, 2021 | Saadat Mateen (سعادت متین) |
+
+Most spellings in Latin script are ours; corrections are welcome.
+
+The Iqbal corpus comes from the e-text of the Iqbal Academy Pakistan edition, published by the Iqbal Cyber Library.
+
 ## Use
 
 - TEI: `corpora/*/tei/*.xml`

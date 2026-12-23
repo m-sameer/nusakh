@@ -5,7 +5,7 @@
       <titleStmt>
         <title type="main" xml:lang="ur-Arab">کُلّیاتِ غالبؔ (اردو)</title>
         <title type="main" xml:lang="en">Kulliyat-e Ghalib (Urdu)</title>
-        <title type="sub" xml:lang="en">A Collated TEI-P5 Digital Edition of Mirza Asadullah Khan Ghalib's Urdu Poetry</title>
+        <title type="sub" xml:lang="en">TEI P5 encoding of the web edition collated by Juweria Riaz Masood and Ijaz Ubaid</title>
         <author xml:id="ghalib">
           <persName xml:lang="ur-Arab">مرزا اسد اللّٰہ خان غالبؔ</persName>
           <persName xml:lang="en">Mirza Asadullah Khan Ghalib</persName>
@@ -15,12 +15,37 @@
           <persName xml:lang="en">Juweria Riaz Masood</persName>
         </editor>
         <respStmt xml:id="iu">
-          <resp xml:lang="en">Co-editor &amp; Proofreader (UrduWeb Edition)</resp>
+          <resp xml:lang="en">Arrangement and research, correction and additions, with Juweria Riaz Masood; typing</resp>
           <name xml:lang="en">Ijaz Ubaid (Ijaz Akhtar)</name>
-          <name xml:lang="ur-Arab">اعجاز عبید</name>
+          <name xml:lang="ur-Arab">اعجاز عبید (اعجاز اختر)</name>
+        </respStmt>
+        <respStmt xml:id="urduweb_team">
+          <resp xml:lang="en">Typing of the Diwan (UrduWeb.org team, 2006)</resp>
+          <name xml:lang="en">Syeda Shagufta</name>
+          <name xml:lang="ur-Arab">سیدہ شگفتہ</name>
+          <name xml:lang="en">Nabeel Naqvi</name>
+          <name xml:lang="ur-Arab">نبیل نقوی</name>
+          <name xml:lang="en">Shoaib Iftikhar</name>
+          <name xml:lang="ur-Arab">شعیب افتخار</name>
+          <name xml:lang="en">Mohib Alvi</name>
+          <name xml:lang="ur-Arab">محب علوی</name>
+          <name xml:lang="en">Rizwan</name>
+          <name xml:lang="ur-Arab">رضوان</name>
+          <name xml:lang="en">Shamshad Ahmad Khan</name>
+          <name xml:lang="ur-Arab">شمشاد احمد خان</name>
+        </respStmt>
+        <respStmt xml:id="oq">
+          <resp xml:lang="en">Typing of the Raza edition</resp>
+          <name xml:lang="en">Owais Qarni</name>
+          <name xml:lang="ur-Arab">اویس قرنی</name>
+        </respStmt>
+        <respStmt xml:id="sm">
+          <resp xml:lang="en">Creation of the web edition (2021)</resp>
+          <name xml:lang="en">Saadat Mateen</name>
+          <name xml:lang="ur-Arab">سعادت متین</name>
         </respStmt>
         <respStmt xml:id="hak">
-          <resp xml:lang="en">Source Apparatus Editor (1969 Edition)</resp>
+          <resp xml:lang="en">Editor of the 1969 Diwan whose notes the web edition includes</resp>
           <name xml:lang="en">Hamid Ali Khan</name>
           <name xml:lang="ur-Arab">حامد علی خاں</name>
         </respStmt>
@@ -29,22 +54,16 @@
           <name xml:lang="en">Prof. Hamid Ahmad Khan</name>
           <name xml:lang="ur-Arab">پروفیسر حمید احمد خان</name>
         </respStmt>
-        <respStmt xml:id="urduweb_team">
-          <resp xml:lang="en">Digitization &amp; Proofreading Community</resp>
-          <name xml:lang="en">Urdu Mahfil / UrduWeb.org Volunteers</name>
-          <name xml:lang="ur-Arab">اردو محفل ٹیم</name>
-        </respStmt>
-        <respStmt xml:id="sm">
-          <resp xml:lang="en">Pollen Web Book Author &amp; Designer</resp>
-          <name xml:lang="en">Saadat Mateen</name>
-          <name xml:lang="ur-Arab">سعادت متین</name>
+        <respStmt xml:id="ms">
+          <resp xml:lang="en">TEI encoding, from the web edition</resp>
+          <name xml:lang="en">Mohammad Sameer</name>
         </respStmt>
       </titleStmt>
       <editionStmt>
         <edition xml:lang="en">TEI P5 encoding of the collated text and notes published in saadatm/ghalib (commit 03fcabc).</edition>
       </editionStmt>
       <publicationStmt>
-        <publisher xml:lang="en">Kulliyat-e Ghalib TEI-P5 Edition Project</publisher>
+        <publisher xml:lang="en">nusakh</publisher>
         <date when="2026">2026</date>
         <availability status="free">
           <licence target="https://creativecommons.org/publicdomain/mark/1.0/" xml:lang="en">Mirza Asadullah Khan Ghalib's Urdu poetry is in the public domain.</licence>
