@@ -9,7 +9,7 @@
 | Conversion | `nusakh/ghalib/` |
 | Text checked by | `tests/test_ghalib_fidelity.py`: every verse line and all 473 notes against the source |
 
-The source is a web edition by Saadat Mateen of the text collated by Juweria Riaz Masood. That text builds on the Urdu Mahfil edition of 2006–2008. The witnesses it cites are listed in the TEI header. They are cited through the source; this project has not consulted them.
+The source is a web edition by Saadat Mateen of the text collated by Juweria Riaz Masood. That text builds on the Urdu Mahfil edition of 2006–2008. Everyone involved is named in the [README](../README.md#credits). The witnesses it cites are listed in the TEI header. They are cited through the source; this project has not consulted them.
 
 ## Iqbal
 

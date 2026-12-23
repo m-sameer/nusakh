@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this dataset and the source editions listed under references."
 type: dataset
 title: "nusakh (نسخ): TEI P5 Corpora of Urdu Poetry — Kulliyat-e-Ghalib and Kulliyat-e-Iqbal"
-version: 1.1.0
+version: 1.1.1
 date-released: 2026-12-23
 authors:
   - family-names: Sameer
@@ -10,7 +10,7 @@ authors:
     orcid: https://orcid.org/0009-0006-7954-3949
     affiliation: Universität Osnabrück
 abstract: >-
-  TEI P5 encodings, with derived line-level JSONL, of two published digital texts: Kulliyat-e-Ghalib, from the web edition saadatm/ghalib (text collated by Juweria Riaz Masood, with contributions by Ijaz Ubaid and Urdu Mahfil volunteers), and Kulliyat-e-Iqbal, from e-text no. 2332 of the Iqbal Cyber Library (Iqbal Academy Pakistan). The conversion is scripted and can be repeated from the sources. The texts have not been collated anew against printed editions or manuscripts. Version 1.0.0 of the Iqbal corpus lost text in 59 verse lines and omitted 4 verse lines and 106 labels; it should not be used.
+  TEI P5 encodings, with derived line-level JSONL, of two published digital texts: Kulliyat-e-Ghalib, from the web edition saadatm/ghalib (text collated by Juweria Riaz Masood, arranged and researched with Ijaz Ubaid, typed by the UrduWeb.org team and Owais Qarni, and published on the web by Saadat Mateen), and Kulliyat-e-Iqbal, from e-text no. 2332 of the Iqbal Cyber Library (Iqbal Academy Pakistan). The conversion is scripted and can be repeated from the sources. The texts have not been collated anew against printed editions or manuscripts. Version 1.0.0 of the Iqbal corpus lost text in 59 verse lines and omitted 4 verse lines and 106 labels; it should not be used.
 repository-code: https://github.com/m-sameer/nusakh
 license:
   - CC0-1.0
@@ -28,6 +28,11 @@ references:
     editors:
       - family-names: Masood
         given-names: Juweria Riaz
+      - family-names: Ubaid
+        given-names: Ijaz
+    notes: >-
+      Typed by the UrduWeb.org team (Ijaz Ubaid, Syeda Shagufta, Nabeel Naqvi, Shoaib Iftikhar,
+      Mohib Alvi, Rizwan, Shamshad Ahmad Khan) and Owais Qarni (Raza edition).
     url: https://saadatm.github.io/ghalib/
     repository-code: https://github.com/saadatm/ghalib
     commit: 03fcabc61d8b00dc7415aeaddc009957688e4f8c

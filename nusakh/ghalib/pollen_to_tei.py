@@ -1249,7 +1249,7 @@ class Converter:
             title_stmt,
             "title",
             {"type": "sub", XML_LANG: "en"},
-            text="A Collated TEI-P5 Digital Edition of Mirza Asadullah Khan Ghalib's Urdu Poetry",
+            text="TEI P5 encoding of the web edition collated by Juweria Riaz Masood and Ijaz Ubaid",
         )
 
         author_el = tei_sub(title_stmt, "author", {XML_ID: "ghalib"})
@@ -1260,13 +1260,15 @@ class Converter:
         tei_sub(editor_el, "persName", {XML_LANG: "ur-Arab"}, text="جویریہ ریاض مسعود")
         tei_sub(editor_el, "persName", {XML_LANG: "en"}, text="Juweria Riaz Masood")
 
-        for aid, role_en, name_en, name_ur in EDITORIAL_AGENTS:
-            if aid == "jm":
-                continue  # Already declared as <editor xml:id="jm">
+        for aid, role_en, names in EDITORIAL_AGENTS:
             rs = tei_sub(title_stmt, "respStmt", {XML_ID: aid})
             tei_sub(rs, "resp", {XML_LANG: "en"}, text=role_en)
-            tei_sub(rs, "name", {XML_LANG: "en"}, text=name_en)
-            tei_sub(rs, "name", {XML_LANG: "ur-Arab"}, text=name_ur)
+            for name_en, name_ur in names:
+                tei_sub(rs, "name", {XML_LANG: "en"}, text=name_en)
+                tei_sub(rs, "name", {XML_LANG: "ur-Arab"}, text=name_ur)
+        rs = tei_sub(title_stmt, "respStmt", {XML_ID: "ms"})
+        tei_sub(rs, "resp", {XML_LANG: "en"}, text="TEI encoding, from the web edition")
+        tei_sub(rs, "name", {XML_LANG: "en"}, text="Mohammad Sameer")
 
         # <editionStmt>
         ed_stmt = tei_sub(file_desc, "editionStmt")
@@ -1279,7 +1281,7 @@ class Converter:
 
         # <publicationStmt>
         pub_stmt = tei_sub(file_desc, "publicationStmt")
-        tei_sub(pub_stmt, "publisher", {XML_LANG: "en"}, text="Kulliyat-e Ghalib TEI-P5 Edition Project")
+        tei_sub(pub_stmt, "publisher", {XML_LANG: "en"}, text="nusakh")
         tei_sub(pub_stmt, "date", {"when": "2026"}, text="2026")
         avail = tei_sub(pub_stmt, "availability", {"status": "free"})
         tei_sub(
