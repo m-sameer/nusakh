@@ -45,7 +45,7 @@
       "scheme": "url"
     }
   ],
-  "notes": "Licences differ by component; see docs/RIGHTS.md. The rights in the Iqbal source edition are unresolved.",
+  "notes": "Licences differ by component; see docs/RIGHTS.md. The poems are in the public domain; the prefaces of the Iqbal source edition are in copyright and are not included.",
   "description": "TEI P5 encodings, with derived line-level JSONL, of two published digital texts: Kulliyat-e-Ghalib, from the web edition saadatm/ghalib (text collated by Juweria Riaz Masood, with contributions by Ijaz Ubaid and Urdu Mahfil volunteers), and Kulliyat-e-Iqbal, from e-text no. 2332 of the Iqbal Cyber Library (Iqbal Academy Pakistan). The conversion is scripted and can be repeated from the sources. The texts have not been collated anew against printed editions or manuscripts. Version 1.0.0 of the Iqbal corpus lost text in 59 verse lines and omitted 4 verse lines and 106 labels; it should not be used.",
   "license": "cc-zero"
 }

@@ -3,7 +3,6 @@ Licences differ by component. docs/RIGHTS.md is the full statement.
 - Software (nusakh/, scripts/, tests/): MIT License, see LICENSES/MIT.txt
 - Markup and data structure made by this project, and the Ghalib corpus:
   CC0 1.0 Universal, see LICENSES/CC0-1.0.txt
-- Iqbal corpus (corpora/iqbal/, sources/iqbal/): the poems are in the public
-  domain in Pakistan. Rights in the edited text and prefaces of the source
-  edition are unresolved and are NOT licensed here.
+- Iqbal corpus (corpora/iqbal/, sources/iqbal/): the text is in the public
+  domain (docs/RIGHTS.md); the markup is CC0 1.0.
 - schema/tei_all.rng: TEI Consortium, BSD 2-Clause or CC BY

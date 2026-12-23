@@ -8,11 +8,15 @@ Version 1.0.0 of this corpus is defective. The converter discarded any text that
 
 - Restored the text of 59 verse lines.
 - Restored 4 missing verse lines: a couplet in the preface to *Bang-e-Dra* and the epigraph to the ghazals of *Bal-e-Jibril*.
-- Restored 106 speaker and section labels inside poems, Iqbal's headnote to the first ghazal of the second part of *Bal-e-Jibril*, the footnote on Weimar, the signatures of the two prefaces, and the preface text that followed a footnote.
+- Restored 106 speaker and section labels inside poems, Iqbal's headnote to the first ghazal of the second part of *Bal-e-Jibril*, the footnote on Weimar, and the text in Abdul Qadir's preface to *Bang-e-Dra* that followed a footnote.
 - Removed a three-line closing colophon that was written into the script and is not in the source.
 - Restored the pen-name sign (U+0614), which had been stripped.
 - Separated two quatrains that had been joined to ghazals 2 and 5 of *Bal-e-Jibril*. The corpus now has 629 poems, not 627.
 - The file is now valid TEI. Version 1.0.0 had 43 schema errors.
+
+### Removed
+
+- Iqbal: the two prefaces of 1989, by Javid Iqbal and Muhammad Munawwar. They are in copyright and should not have been published under CC0. See `docs/RIGHTS.md`.
 
 ### Changed
 

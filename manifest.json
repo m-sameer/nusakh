@@ -28,10 +28,10 @@
         "description": "Iqbal Cyber Library e-text 2332 of Kulliyat-e-Iqbal (Urdu), Iqbal Academy Pakistan",
         "url": "https://iqbalcyberlibrary.net/txt/2332.txt",
         "sha256": "23faf3f4bd83eec39ab0bf0e679ad3fb4da2d9430eb3ead5d41e690d9e295ea3",
-        "rights": "unresolved"
+        "rights": "public-domain"
       },
       "tei_path": "corpora/iqbal/tei/kulliyat-e-iqbal.xml",
-      "tei_sha256": "f9935d211a84c1237a2bdcfb1a31c78fb1d7e7a32180cceb97cfe9a3d5ac1c6d",
+      "tei_sha256": "9805d6b51f28a745e750de4cdc28645b522990d371fa3e1470733bf274af1747",
       "jsonl_path": "corpora/iqbal/derived/kulliyat-e-iqbal.jsonl",
       "jsonl_sha256": "9982c065b8f1c57e9b81de0f577431994fe91c7ed8d7914d3de390e8319b81da",
       "counts": {

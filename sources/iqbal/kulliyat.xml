@@ -30,8 +30,6 @@
       <p>کُلیّاتِ اِقبال (اُردو)</p>
       <p>علاّمہ محمد اِقبالؒ</p>
     </shamsa-dedication>
-    <include src="00-frontmatter/01-peshguftar.xml"/>
-    <include src="00-frontmatter/02-muqaddama.xml"/>
   </frontmatter>
   <corpus>
     <book id="bang-e-dra" type="diwan">

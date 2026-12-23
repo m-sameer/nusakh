@@ -61,6 +61,11 @@ class TestIqbal(unittest.TestCase):
         self.assertEqual(poem.get("subtype"), "rubai")
         self.assertEqual(len(list(poem.iter(T + "l"))), 4)
 
+    def test_prefaces_in_copyright_are_not_published(self):
+        text = "".join(self.root.find(T + "text").itertext())
+        for signature in ("جاوید اقبال", "محمد منّور"):
+            self.assertNotIn(signature, text)
+
     def test_unknown_markup_is_an_error(self):
         from nusakh.iqbal.to_tei import Converter
 
@@ -90,7 +95,7 @@ class TestIqbalRaw(unittest.TestCase):
         missing = []
         for n, line in enumerate(raw, 1):
             key = letters(line)
-            if n < 55 or not key or any(a <= n <= b for a, b in CONTENTS) or n in ACCOUNTED:
+            if n < 73 or not key or any(a <= n <= b for a, b in CONTENTS) or n in ACCOUNTED:
                 continue
             if key.startswith("بسما") and "لرح" in key:  # repeated invocation
                 continue

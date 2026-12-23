@@ -498,22 +498,7 @@ def segment(raw: Path, out: Path) -> None:
     total_poems = 0
     total_subtitles = 0
 
-    # --- Frontmatter pieces ---
-    pesh = etree.Element("preface", id="peshguftar", role="foreword")
-    pesh.set(f"{{{XML_NS}}}lang", "ur")
-    etree.SubElement(pesh, "heading", role="title").text = "پیشگُفتار"
-    for ln in range(56, 59):
-        etree.SubElement(pesh, "p").text = clean_text(RAW_LINES[ln - 1])
-    write_xml(CONTENT / "00-frontmatter/01-peshguftar.xml", pesh)
-
-    muq = etree.Element("preface", id="muqaddama", role="introduction")
-    muq.set(f"{{{XML_NS}}}lang", "ur")
-    etree.SubElement(muq, "heading", role="title").text = "مُقدَّمہ"
-    for ln in range(62, 72):
-        st = clean_text(RAW_LINES[ln - 1])
-        if st:
-            etree.SubElement(muq, "p").text = st
-    write_xml(CONTENT / "00-frontmatter/02-muqaddama.xml", muq)
+    # The two modern prefaces (lines 54-72) are in copyright and left out: docs/RIGHTS.md.
 
     # --- Bang-e-Dra Dibacha (prose section) ---
     dib = etree.Element("section", id="bd-dibacha", genre="prose")
@@ -646,8 +631,6 @@ def segment(raw: Path, out: Path) -> None:
     p_bism.text = "بسم اللہ الرحمن الرحیم"
     etree.SubElement(sd, "p").text = "کُلیّاتِ اِقبال (اُردو)"
     etree.SubElement(sd, "p").text = "علاّمہ محمد اِقبالؒ"
-    etree.SubElement(fm, "include", src="00-frontmatter/01-peshguftar.xml")
-    etree.SubElement(fm, "include", src="00-frontmatter/02-muqaddama.xml")
 
     corpus = etree.SubElement(root, "corpus")
 

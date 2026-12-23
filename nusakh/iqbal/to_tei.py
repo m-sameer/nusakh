@@ -201,11 +201,6 @@ class Converter:
             else:
                 raise ValueError(f"unexpected <{child.tag}> in section {sid}")
 
-    def preface(self, src, parent):
-        div = sub(parent, "div", type="preface", subtype=src.get("role"), id=src.get("id"))
-        for child in src:
-            self.inline(child, sub(div, {"heading": "head", "p": "p"}[child.tag]))
-
     def book(self, src, parent):
         bid = src.get("id")
         div = sub(parent, "div", type="diwan", id=bid)
@@ -243,11 +238,12 @@ class Converter:
         ps = sub(fd, "publicationStmt")
         sub(ps, "publisher", "nusakh", lang="en")
         sub(ps, "date", "2026", when="2026")
-        av = sub(ps, "availability", status="unknown", lang="en")
-        sub(av, "p", "Iqbal died in 1938; his poems are in the public domain in Pakistan. The "
-            "rights in this particular edition, including its prefaces and editorial text, have "
-            "not been cleared with Iqbal Academy Pakistan. No licence is asserted for them here. "
+        av = sub(ps, "availability", status="free", lang="en")
+        sub(av, "p", "The poems are in the public domain in Pakistan and in countries with a term "
+            "of 70 years after death. The prefaces of 1989 are in copyright and are not included. "
             "See docs/RIGHTS.md.")
+        sub(av, "licence", "Markup and data structure: CC0 1.0 Universal.",
+            target="https://creativecommons.org/publicdomain/zero/1.0/")
 
         sd = sub(fd, "sourceDesc")
         bibl = sub(sd, "bibl", id="src-icl-2332", lang="en")
@@ -299,14 +295,13 @@ class Converter:
         text = sub(tei, "text")
         front, body = sub(text, "front"), sub(text, "body")
         for child in master.find("frontmatter"):
-            if child.tag == "include":
-                self.preface(self.load(child.get("src")), front)
-            else:
-                div = sub(front, "div", type="dedication", id="shamsa-dedication")
-                for p in child:
-                    out = sub(div, "p", p.text)
-                    if p.get(XML_LANG) == "ar":
-                        out.set(XML_LANG, "ar-Arab")
+            if child.tag != "shamsa-dedication":
+                raise ValueError(f"unexpected <{child.tag}> in the front matter")
+            div = sub(front, "div", type="dedication", id="shamsa-dedication")
+            for p in child:
+                out = sub(div, "p", p.text)
+                if p.get(XML_LANG) == "ar":
+                    out.set(XML_LANG, "ar-Arab")
         for book in master.find("corpus"):
             self.book(book, body)
         self.separate_poems(tei)

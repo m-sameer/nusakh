@@ -39,10 +39,9 @@ class TestChecks(unittest.TestCase):
         self.assertEqual(len(validate.id_errors(root)), 2)
 
     def test_release_is_blocked_while_rights_are_open(self):
-        self.assertEqual(
-            any("rights" in e for e in validate.release_errors()),
-            any(s["rights"] == "unresolved" for s in manifest.SOURCES.values()),
-        )
+        with mock.patch.dict(manifest.SOURCES["iqbal"], rights="unresolved"):
+            self.assertTrue(any("rights" in e for e in validate.release_errors()))
+        self.assertFalse(any("rights" in e for e in validate.release_errors()))
 
 
 class TestText(unittest.TestCase):

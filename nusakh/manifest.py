@@ -19,7 +19,7 @@ SOURCES = {
         "description": "Iqbal Cyber Library e-text 2332 of Kulliyat-e-Iqbal (Urdu), Iqbal Academy Pakistan",
         "url": "https://iqbalcyberlibrary.net/txt/2332.txt",
         "sha256": "23faf3f4bd83eec39ab0bf0e679ad3fb4da2d9430eb3ead5d41e690d9e295ea3",
-        "rights": "unresolved",
+        "rights": "public-domain",
     },
 }
 

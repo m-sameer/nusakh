@@ -25,4 +25,4 @@ Readings follow the source, including its apparent errors. Decisions about struc
 
 **Labels.** Speakers, part numbers and stage directions inside a poem are all `<label>`. They are not told apart, because the rules that find them cannot do so reliably.
 
-**Left out.** The editorial board, the tables of contents, repeated section headings and repeated invocations (بسم اللہ).
+**Left out.** The two prefaces of 1989, which are in copyright ([Rights](RIGHTS.md)), the editorial board, the tables of contents, repeated section headings and repeated invocations (بسم اللہ).
